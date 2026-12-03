@@ -16,7 +16,7 @@ NA
 
 Dr. Liang Zhang, Civil Engineering 220F, (520) 621-8522, [liangzhang1@arizona.edu](mailto:liangzhang1@arizona.edu)<br>Office Hours: TBD
 
-Course homepage: TBD
+Course homepage: <https://github.com/TensorBuildLab/AI-Literacy-CE-ARCE>
 
 ## Course Format and Teaching Methods
 
@@ -69,8 +69,6 @@ There are no required textbooks.
 <ins>Required Software:</ins> Anaconda, for students who prefer to run code locally. Free download at <https://www.anaconda.com>
 
 ## Assignments: Schedule/Due Dates
-
-All assignments are shown in the course schedule below.
 
 ## Final Project
 
@@ -176,7 +174,7 @@ Information contained in the course syllabus, other than the grade and absence p
 
 ## AI is Sometimes Permitted
 
-This In this course, GenAI tools may be used for some coursework.
+In this course, GenAI tools may be used for some coursework.
 
 You may use AI for:
 

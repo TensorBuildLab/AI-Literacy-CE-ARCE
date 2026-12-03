@@ -213,7 +213,7 @@ The course uses one data-classification scheme: **Public / Internal / Confidenti
 - If you are unsure, **ask before you use it.**
 
 ### Late work and missed sessions
-- **Project milestones:** no grace days; −10% per day late; not accepted after 3 days.
+- **Project milestones:** no grace days; −10% per day late; not accepted after 3 days (see the syllabus late-work table).
 - **Missed in-lab events** (your check-in, the Week 15 dry run): if your absence is excused, reschedule with the instructor within one week; otherwise those points are lost.
 - **Final presentation:** it happens in your scheduled slot. In an emergency, contact the instructor as soon as you can.
 

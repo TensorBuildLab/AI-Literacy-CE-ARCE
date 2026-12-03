@@ -82,4 +82,4 @@ One file: your completed notebook `HW1_AI_or_Not.ipynb`, run from top to bottom 
 2. **File → Download → Download .ipynb**.
 3. Upload the file to **HW1** on Brightspace by **Sunday of Week 3, 11:59 pm (Arizona time)**.
 
-Late work: two grace days per semester, then −10% per day, up to 3 days. Questions? Ask in lab or in office hours.
+Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days). Questions? Ask in lab or in office hours.

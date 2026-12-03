@@ -27,6 +27,5 @@ There is no lab in Week 7 (midterm exam) or Week 9 (spring break).
 **How labs work.** Each lab takes about one 75-minute lab day. It ends with an *exit ticket*: three short
 questions you answer alone, without AI, in the last 10 minutes. Labs are due Sunday 11:59 pm (Arizona time) at
 the end of their week. Twelve labs are graded and the lowest score is dropped; Lab 15 counts toward the project.
-Late work: two grace days per semester, then −10% per day, up to 3 days. See the
-[syllabus](../syllabus/README.md) for grading, and the [AI-use guide](../resources/ai-use-guide.md) for what AI
-help is allowed.
+See the [syllabus](../syllabus/README.md) for grading and late work, and the
+[AI-use guide](../resources/ai-use-guide.md) for what AI help is allowed.

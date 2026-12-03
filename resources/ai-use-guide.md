@@ -1,6 +1,6 @@
 # Using AI in This Course — A Practical Guide
 
-This is a course about AI, so you will use AI tools — sometimes because you must, sometimes because it helps, and sometimes not at all. This page explains the rules and how to use AI well. The official policy is in the [syllabus](../syllabus/README.md#ai-is-sometimes-permitted).
+This is a course about AI, so you will use AI tools — sometimes because you must, sometimes because it helps, and sometimes not at all. This page explains the rules and how to use AI well. The official policy is in the [syllabus](../syllabus/README.md#use-of-generative-ai-sometimes-permitted-by-assignment-label).
 
 ## The three labels
 Every lab, homework part, quiz, and project milestone shows one label.

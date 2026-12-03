@@ -36,7 +36,7 @@ AI assistants give fast, confident, nicely formatted answers — and some of the
 - The language model `Qwen/Qwen2.5-0.5B-Instruct` from Hugging Face (downloaded automatically; no account or API key needed).
 
 ## How it's graded
-Completion (all cells run, TODOs done, written answers present) + the **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. The rest of the lab is **AI-Assisted** — running the course's small model is part of the lab code, not outside help; if you also use another AI tool, say so in the AI-use acknowledgment in the last cell. Submit the downloaded `.ipynb` on Brightspace by **Sunday 11:59 pm (Arizona time) of this week**. Late work: two grace days per semester, then −10% per day, up to 3 days.
+Completion (all cells run, TODOs done, written answers present) + the **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. The rest of the lab is **AI-Assisted** — running the course's small model is part of the lab code, not outside help; if you also use another AI tool, say so in the AI-use acknowledgment in the last cell. Submit the downloaded `.ipynb` on Brightspace by **Sunday 11:59 pm (Arizona time) of this week**. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days).
 
 ## Troubleshooting
 - **The answers take a long time:** see "Time and speed" above. If Colab disconnects, reconnect and run from the top; Part 1 takes seconds.

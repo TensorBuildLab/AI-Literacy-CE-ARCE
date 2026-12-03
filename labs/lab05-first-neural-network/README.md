@@ -38,7 +38,7 @@ The notebook downloads it automatically with `get_data(...)` (about 40 kB). Noth
 - **Completion (most of the grade):** every `# TODO` cell runs, and every required ✍️ question has a thoughtful answer in your own words (optional ones are marked). The AI-use acknowledgment statement is part of completion.
 - **Exit ticket:** 3 short questions you answer alone, without AI (AI-Free), in the last 10 minutes of lab.
 - **AI-use acknowledgment:** labs are AI-Assisted — you may use AI for explanations or debugging. Fill in the last cell with the course template: *"I acknowledge the use of [tool and version] to [specific use]. Prompts I used included [paste or summarize]. I checked the output by [how I verified it]. I am responsible for this work."* — or *"I did not use AI tools for this assignment."*
-- **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. Late work: two grace days per semester, then −10% per day, up to 3 days.
+- **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days).
 
 ## Troubleshooting
 
