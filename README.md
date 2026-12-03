@@ -27,7 +27,7 @@ and dataset. Submissions, quizzes, and grades are on **[Brightspace (D2L)](https
 | **Tools** | Python in Google Colab: free, runs in a web browser, nothing to install. Labs run small open-source models, with no API keys. |
 | **Materials** | 14 slide decks with speaker notes · 12 guided labs · 5 homework assignments · a team project · a midterm study pack · 6 engineering datasets |
 | **Assessment** | Labs 25% · homework 20% · midterm 20% · final project 25% · participation and quizzes 10% |
-| **Accreditation** | 8 course learning outcomes, each mapped to ABET student outcomes ([table in the syllabus](syllabus/README.md#expected-learning-outcomes-undergraduate)) |
+| **Accreditation** | Supports ABET student outcomes 1, 3, 4, 5, 6 and 7 ([listed in the syllabus](syllabus/README.md#expected-learning-outcomes-undergraduate)) |
 
 ## What students learn
 
@@ -58,26 +58,26 @@ By the end of the course, students can:
 
 ## Schedule
 
-Click the **lecture** title for slides, readings, and self-check questions. Click the **lab** name, then the **Open in Colab** button. Everything in the last column is due **Sunday 11:59 pm (Arizona time)** at the end of that week unless it says otherwise. Late work: see the [syllabus late-work table](syllabus/README.md#assignments-scheduledue-dates) (two grace days per semester, then −10% per day, up to 3 days).
+Click the **lecture** title for slides, readings, and self-check questions. Click the **lab** name, then the **Open in Colab** button. Due dates are on each lab and homework page and on Brightspace. Late work: see the [syllabus late-work policy](syllabus/README.md#assignments-scheduledue-dates) (two grace days per semester, then −10% per day, up to 3 days).
 
-| Wk | Lecture day | Lab day | Due / notes |
-|---|---|---|---|
-| 1 | [What AI Is (and Isn't)](lectures/week01-what-is-ai/) | [Lab 01 — Python On-Ramp](labs/lab01-python-onramp/) | Lab 01 · pre-course survey (Brightspace) |
-| 2 | [Zooming In: ML, Deep Learning, and Generative AI](lectures/week02-ml-dl-genai/) | [Lab 02 — Working with Data](labs/lab02-working-with-data/) | Quiz on Wk 1 (lecture day) · Lab 02 · [HW1](homework/hw1-ai-or-not/) posted |
-| 3 | [How Machines Learn 1: Linear Regression and Cost](lectures/week03-how-machines-learn-1/) | [Lab 03 — Model and Cost](labs/lab03-model-and-cost/) | Quiz on Wk 2 · Lab 03 · **HW1 due** |
-| 4 | [How Machines Learn 2: Gradient Descent](lectures/week04-how-machines-learn-2/) | [Lab 04 — Gradient Descent](labs/lab04-gradient-descent/) | Quiz on Wk 3 · Lab 04 · [HW2](homework/hw2-fit-measure-descend/) posted |
-| 5 | [Neural Networks 1: Neurons, Layers, Training](lectures/week05-neural-networks-1/) | [Lab 05 — Your First Neural Network](labs/lab05-first-neural-network/) | Quiz on Wk 4 · Lab 05 · **HW2 due** |
-| 6 | [Neural Networks 2: CNNs and Sequence Models](lectures/week06-neural-networks-2/) | [Lab 06 — Crack Detection with a CNN](labs/lab06-cnn-crack-detection/) | Quiz on Wk 5 · Lab 06 · [HW3](homework/hw3-neural-networks/) posted |
-| 7 | [Generative AI 1: How LLMs Work](lectures/week07-generative-ai-1/) | **Midterm exam** (Weeks 1–6) — [study guide](exams/) | Quiz on Wk 6 (lecture day) · **midterm (lab day)** |
-| 8 | [Generative AI 2: Prompting, RAG, Images](lectures/week08-generative-ai-2/) | [Lab 08 — Inside an LLM, and RAG](labs/lab08-inside-llms-and-rag/) | Quiz on Wk 7 · Lab 08 · **HW3 due** · [HW4](homework/hw4-llms-under-the-microscope/) posted · mid-semester survey |
-| 9 | *Spring break* | | |
-| 10 | [AI Agents](lectures/week10-ai-agents/) | [Lab 10 — Build an Engineering Agent](labs/lab10-engineering-agent/) | Quiz on Wk 8 · Lab 10 · **HW4 due** · [**Project**](project/) assigned · **team registration due** |
-| 11 | [AI Across CE and ARCE](lectures/week11-ai-across-ce-arce/) | [Lab 11 — Arizona Bridges, End to End](labs/lab11-bridges-end-to-end/) | Quiz on Wk 10 · Lab 11 · **project proposal + team charter due** |
-| 12 | [AI Tools for Engineers](lectures/week12-ai-tools/) | [Lab 12 — Trust but Verify](labs/lab12-trust-but-verify/) · project check-ins, wave 1 | Quiz on Wk 11 · Lab 12 · [HW5](homework/hw5-responsible-ai-in-practice/) posted · check-in form due before your check-in |
-| 13 | [Responsible AI](lectures/week13-responsible-ai/) | [Lab 13 — Stress-Testing Models](labs/lab13-stress-testing-models/) · project check-ins, wave 2 | Quiz on Wk 12 · Lab 13 |
-| 14 | [AI Policy, Ethics, and Professional Practice](lectures/week14-ai-policy-ethics/) | [Lab 14 — AI Policy Workshop](labs/lab14-policy-workshop/) | Quiz on Wk 13 · Lab 14 · **HW5 due** |
-| 15 | [Synthesis: The Big Picture, Revisited](lectures/week15-synthesis/) | [Lab 15 — Project Dry Runs](labs/lab15-project-dry-runs/) (5-minute practice talks) | Quiz on Wk 14 · **dry-run slides due before lab** · course evaluations |
-| 16 | **Final project presentations** (final exam period) | | **Final notebook, report, AI-use statement, reflection, peer evaluation** |
+| Wk. | Lecture day | Lab day |
+|---|---|---|
+| 1 | [Course Introduction; What AI Is (and Isn't)](lectures/week01-what-is-ai/) | [Python On-Ramp](labs/lab01-python-onramp/) |
+| 2 | [Zooming In: Machine Learning, Deep Learning, and Generative AI](lectures/week02-ml-dl-genai/) | [Working with Data](labs/lab02-working-with-data/) |
+| 3 | [How Machines Learn, Part 1: Linear Regression and the Cost Function](lectures/week03-how-machines-learn-1/) | [Model Representation and Cost](labs/lab03-model-and-cost/) |
+| 4 | [How Machines Learn, Part 2: Gradient Descent and Generalization](lectures/week04-how-machines-learn-2/) | [Gradient Descent](labs/lab04-gradient-descent/) |
+| 5 | [Neural Networks, Part 1: Neurons, Layers, and Training](lectures/week05-neural-networks-1/) | [Your First Neural Network](labs/lab05-first-neural-network/) |
+| 6 | [Neural Networks, Part 2: CNNs and Sequence Models](lectures/week06-neural-networks-2/) | [Crack Detection with a CNN](labs/lab06-cnn-crack-detection/) |
+| 7 | [Generative AI, Part 1: How Large Language Models Work](lectures/week07-generative-ai-1/) | [Midterm Exam (covers Weeks 1–6)](exams/) |
+| 8 | [Generative AI, Part 2: Prompting, Retrieval, and Images](lectures/week08-generative-ai-2/) | [Inside an LLM, and RAG](labs/lab08-inside-llms-and-rag/) |
+| 9 | Spring Break, no class |  |
+| 10 | [AI Agents: From Answering to Acting](lectures/week10-ai-agents/) | [Build a Simple Engineering Agent](labs/lab10-engineering-agent/) |
+| 11 | [AI Across Civil and Architectural Engineering: The Big Picture](lectures/week11-ai-across-ce-arce/) | [End-to-End ML Workflow on Arizona Bridges](labs/lab11-bridges-end-to-end/) |
+| 12 | [AI Tools for Engineers: Choosing, Using, and Verifying](lectures/week12-ai-tools/) | [Trust but Verify](labs/lab12-trust-but-verify/) |
+| 13 | [Responsible AI: Reliability, Bias, and Transparency](lectures/week13-responsible-ai/) | [Stress-Testing Models](labs/lab13-stress-testing-models/) |
+| 14 | [AI Policy, Ethics, and Professional Practice](lectures/week14-ai-policy-ethics/) | [AI Policy Workshop](labs/lab14-policy-workshop/) |
+| 15 | [Synthesis: The Big Picture, Revisited](lectures/week15-synthesis/) | [Project Dry Runs](labs/lab15-project-dry-runs/) |
+| 16 | [Final Project Presentations](project/) |  |
 
 ## Grading at a glance
 

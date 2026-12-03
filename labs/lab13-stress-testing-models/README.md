@@ -36,7 +36,7 @@ A model that scores well on its test set can still fail in the field. Today you 
 See the [data README](../../data/README.md) for sources and column meanings.
 
 ## How it's graded
-Completion (all core cells run, TODOs done, written answers and model card present) + the **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. Optional parts are not graded. The rest of the lab is **AI-Assisted** — fill in the AI-use acknowledgment in the last cell. Submit the downloaded `.ipynb` on Brightspace by **Sunday 11:59 pm (Arizona time) of this week**. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days).
+Completion (all core cells run, TODOs done, written answers and model card present) + the **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. Optional parts are not graded. The rest of the lab is **AI-Assisted** — fill in the AI-use acknowledgment in the last cell. Submit the downloaded `.ipynb` on Brightspace by **Sunday 11:59 pm (Arizona time) of this week**. Late work: see the syllabus late-work policy (two grace days per semester, then −10% per day, up to 3 days).
 
 ## Troubleshooting
 - **The stress tests are slow (about a minute per setting group on Colab's CPU, ~6 minutes for Part 1 in total):** the CPU recomputes ResNet-18 features for 120 photos per setting. A GPU runtime (**Runtime → Change runtime type → T4 GPU**) is faster but not required.

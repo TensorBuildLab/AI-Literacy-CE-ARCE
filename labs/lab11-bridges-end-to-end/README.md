@@ -31,7 +31,7 @@ Every bridge on a public road in the U.S. is inspected and rated from 9 (excelle
 `arizona_bridges_nbi2024.csv` — 8,573 Arizona structures from the FHWA National Bridge Inventory (2024). We keep the 3,762 bridges that have a deck rating; only **41 (1.1%)** have a poor deck. U.S. Government work (public domain). Source: <https://www.fhwa.dot.gov/bridge/nbi/ascii.cfm>.
 
 ## How it's graded
-Completion (all cells run, TODOs done, written answers present) + the **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. The exit ticket is **AI-Free**; the rest of the lab is **AI-Assisted** — fill in the AI-use acknowledgment in the last cell. Submit the downloaded `.ipynb` on Brightspace by **Sunday 11:59 pm (Arizona time) of this week**. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days).
+Completion (all cells run, TODOs done, written answers present) + the **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. The exit ticket is **AI-Free**; the rest of the lab is **AI-Assisted** — fill in the AI-use acknowledgment in the last cell. Submit the downloaded `.ipynb` on Brightspace by **Sunday 11:59 pm (Arizona time) of this week**. Late work: see the syllabus late-work policy (two grace days per semester, then −10% per day, up to 3 days).
 
 ## Troubleshooting
 - **`NameError` (e.g., `bridges` is not defined):** you skipped a cell. Use **Runtime → Run before** or **Runtime → Restart session and run all**.

@@ -38,7 +38,7 @@ Model downloads happen on Google's computers, not on your laptop or your phone's
 - **Completion (most of the lab grade):** every `# TODO` cell runs, every ✍️ question has a short answer, and the AI-use acknowledgment at the end is filled in. A wrong guess you explain honestly still counts. Lab grading rewards real effort, not correct model output.
 - **Exit ticket:** 3 short questions at the end, AI-Free (see the table above).
 - **AI-use label: AI-Assisted.** Running the course's small model is part of the lab code. You may also ask an AI tool for explanations or debugging help. If you do, say so in the acknowledgment, using the course template: *"I acknowledge the use of [tool and version] to [specific use]. Prompts I used included [...]. I checked the output by [...]. I am responsible for this work."*
-- **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days).
+- **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. Late work: see the syllabus late-work policy (two grace days per semester, then −10% per day, up to 3 days).
 
 ## Troubleshooting
 

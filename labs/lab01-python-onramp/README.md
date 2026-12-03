@@ -22,7 +22,7 @@ No coding experience is needed.
 `concrete_cracks_sample.zip` — 1,200 photos of concrete surfaces (600 with cracks, 600 without), CC BY 4.0. Details in [`data/README.md`](../../data/README.md). The notebook downloads it for you.
 
 ## How it is graded
-Completion (all `# TODO` cells done and the notebook runs) + the **exit ticket** — three short questions you answer alone, without AI, in the last 10 minutes of lab. Submit the `.ipynb` file on Brightspace by **Sunday 11:59 pm** of Week 1. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days).
+Completion (all `# TODO` cells done and the notebook runs) + the **exit ticket** — three short questions you answer alone, without AI, in the last 10 minutes of lab. Submit the `.ipynb` file on Brightspace by **Sunday 11:59 pm** of Week 1. Late work: see the syllabus late-work policy (two grace days per semester, then −10% per day, up to 3 days).
 
 ## Troubleshooting
 - **"NameError: name ... is not defined"** — run the cells above it first (or **Runtime → Run before**).

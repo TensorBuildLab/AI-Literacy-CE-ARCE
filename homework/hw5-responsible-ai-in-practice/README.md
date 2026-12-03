@@ -87,7 +87,7 @@ The notebook runs top to bottom, and plots have titles and axis labels with unit
 2. **File → Download → Download .ipynb**.
 3. Upload the `.ipynb` to the **HW5** assignment on Brightspace by **Sunday 11:59 pm (Arizona time) at the end of Week 14**.
 
-Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days). Academic-integrity rules follow the syllabus. Remember: Part A must be your own work without AI tools.
+Late work: see the syllabus late-work policy (two grace days per semester, then −10% per day, up to 3 days). Academic-integrity rules follow the syllabus. Remember: Part A must be your own work without AI tools.
 
 ## Helpful references
 - Lab 12 (5-check workflow) and Lab 13 (stress tests, subgroups, model cards).
