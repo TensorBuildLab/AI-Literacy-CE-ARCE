@@ -1,6 +1,6 @@
 # AI Literacy for Civil and Architectural Engineering
 
-**CE/ARCE 2XX · 3 units · University of Arizona · Department of Civil & Architectural Engineering & Mechanics**
+**CE/ARCE 2XX · 3 units · University of Arizona · Department of Civil & Architectural Engineering & Mechanics**<br>
 Instructor: Dr. Liang Zhang · liangzhang1@arizona.edu · Civil Engineering 220F
 
 [![Teaching materials: CC BY-NC-SA 4.0](https://img.shields.io/badge/teaching%20materials-CC%20BY--NC--SA%204.0-0C234B)](LICENSE.md)
@@ -20,7 +20,7 @@ and dataset. Submissions, quizzes, and grades are on **[Brightspace (D2L)](https
 
 ## Course at a glance
 
-| | |
+| Item | Details |
 |---|---|
 | **Who it is for** | Sophomore civil engineering (CE) and architectural engineering (ARCE) students. No prerequisites. |
 | **Format** | 16 weeks, two 75-minute meetings per week: a **lecture day** and a **lab day** |
