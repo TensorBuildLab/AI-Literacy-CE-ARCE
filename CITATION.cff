@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use or adapt these course materials, please cite them as below."
+title: "AI Literacy for Civil and Architectural Engineering"
+abstract: >-
+  Open course materials for a 16-week, 3-unit undergraduate course on AI literacy for civil and
+  architectural engineering students with no programming background: lecture slides, guided Python labs
+  in Google Colab, homework, a team project, exam study materials and engineering datasets.
+type: dataset
+authors:
+  - family-names: Zhang
+    given-names: Liang
+    affiliation: "Department of Civil and Architectural Engineering and Mechanics, University of Arizona"
+    email: liangzhang1@arizona.edu
+version: "1.0.0"
+date-released: "2026-12-03"
+url: "https://github.com/TensorBuildLab/AI-Literacy-CE-ARCE"
+repository-code: "https://github.com/TensorBuildLab/AI-Literacy-CE-ARCE"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - AI literacy
+  - civil engineering
+  - architectural engineering
+  - engineering education
+  - machine learning
+  - generative AI
+  - responsible AI

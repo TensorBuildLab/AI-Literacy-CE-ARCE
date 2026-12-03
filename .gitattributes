@@ -1,0 +1,14 @@
+# Keep line endings consistent on every computer, and never treat Office files, PDFs or images as text.
+* text=auto
+*.md text eol=lf
+*.ipynb text eol=lf
+*.py text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.cff text eol=lf
+*.pptx binary
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
