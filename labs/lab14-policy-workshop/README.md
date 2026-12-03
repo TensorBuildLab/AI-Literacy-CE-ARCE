@@ -6,7 +6,7 @@
 > 1. **What:** your own copy of the Lab 14 notebook (`.ipynb`), with the team's policy, the scenario answers, your project plan, the exit ticket, and the AI-use acknowledgment.
 > 2. **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
 > 3. **Graded:** completion + exit ticket, like every graded lab (labs are 25% of the course; the lowest lab is dropped).
-> 4. **Late work:** see the syllabus late-work policy (two grace days per semester, then −10% per day, up to 3 days).
+> 4. **Late work:** two grace days per semester, then −10% per day, up to 3 days.
 > 5. **Allow ~5 minutes** at the end to run all cells, download, and upload (no models to download today).
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab14-policy-workshop/Lab14_Policy_Workshop.ipynb)

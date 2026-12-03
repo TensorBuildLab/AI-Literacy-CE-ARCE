@@ -13,5 +13,5 @@ label) and a starter notebook that opens in Google Colab.
 | [**HW4 — LLMs Under the Microscope**](hw4-llms-under-the-microscope/) | Week 8 | End of Week 10 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/homework/hw4-llms-under-the-microscope/HW4_LLMs_Under_the_Microscope.ipynb) |
 | [**HW5 — Responsible AI in Practice**](hw5-responsible-ai-in-practice/) | Week 12 | End of Week 14 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/homework/hw5-responsible-ai-in-practice/HW5_Responsible_AI_in_Practice.ipynb) |
 
-The lowest homework score is dropped. See the [syllabus](../syllabus/README.md) for late work (two grace days per
-semester) and the [AI-use guide](../resources/ai-use-guide.md) for the acknowledgment every assignment needs.
+The lowest homework score is dropped. Late work: two grace days per semester, then −10% per day, up to 3 days.
+See the [AI-use guide](../resources/ai-use-guide.md) for the acknowledgment every assignment needs.

@@ -2,7 +2,7 @@
 
 **CE/ARCE 2XX · AI Literacy for Civil and Architectural Engineering**
 **Posted:** Week 8 · **Due:** Sunday 11:59 pm (Arizona time) at the end of Week 10 (Week 9 is spring break) · **Points:** 100 · **Individual**
-Late work: see the syllabus late-work policy (two grace days per semester, then −10% per day, up to 3 days).
+Late work: two grace days per semester, then −10% per day, up to 3 days.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/homework/hw4-llms-under-the-microscope/HW4_LLMs_Under_the_Microscope.ipynb)
 

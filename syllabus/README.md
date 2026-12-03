@@ -16,7 +16,7 @@ NA
 
 Dr. Liang Zhang, Civil Engineering 220F, (520) 621-8522, [liangzhang1@arizona.edu](mailto:liangzhang1@arizona.edu)<br>Office Hours: TBD
 
-Course homepage: <https://github.com/TensorBuildLab/AI-Literacy-CE-ARCE>
+Course homepage: TBD
 
 ## Course Format and Teaching Methods
 
@@ -46,17 +46,17 @@ ABET Outcomes:
 
 ## Absence and Class Participation Policy
 
-The UA’s policy concerning Class Attendance, Participation, and Administrative Drops is available at: <https://catalog.arizona.edu/policy/courses-credit/courses/class-attendance-participation>
+The UA’s policy concerning Class Attendance, Participation, and Administrative Drops is available at: <http://catalog.arizona.edu/policy/class-attendance-participation-and-administrative-drop>
 
-The UA policy regarding absences for any sincerely held religious belief, observance or practice will be accommodated where reasonable, <https://policy.arizona.edu/employment-human-resources/religious-accommodation-policy>.
+The UA policy regarding absences for any sincerely held religious belief, observance or practice will be accommodated where reasonable, <http://policy.arizona.edu/human-resources/religious-accommodation-policy>.
 
-Absences pre-approved by the UA Dean of Students (or Dean Designee) will be honored. See: <https://deanofstudents.arizona.edu/student-assistance>
+Absences pre-approved by the UA Dean of Students (or Dean Designee) will be honored. See: <https://deanofstudents.arizona.edu/absences>
 
-Participating in the course and attending lectures and other course events are vital to the learning process. As such, attendance is required at all lectures and computer lab meetings. Absences may affect a student’s final course grade. If you anticipate being absent, are unexpectedly absent, or are unable to participate in class online activities, please contact me as soon as possible. To request a disability-related accommodation to this attendance policy, please contact the Disability Resource Center at (520) 621-3268 or [drc-info@arizona.edu](mailto:drc-info@arizona.edu). If you are experiencing unexpected barriers to your success in your courses, the Dean of Students Office is a central support resource for all students and may be helpful. The Dean of Students Office is located in the Robert L. Nugent Building, room 100, or call 520-621-7057.
+Participating in the course and attending lectures and other course events are vital to the learning process. As such, attendance is required at all lectures and discussion section meetings. Absences may affect a student’s final course grade. If you anticipate being absent, are unexpectedly absent, or are unable to participate in class online activities, please contact me as soon as possible. To request a disability-related accommodation to this attendance policy, please contact the Disability Resource Center at (520) 621-3268 or [drc-info@email.arizona.edu](mailto:drc-info@email.arizona.edu). If you are experiencing unexpected barriers to your success in your courses, the Dean of Students Office is a central support resource for all students and may be helpful. The Dean of Students Office is located in the Robert L. Nugent Building, room 100, or call 520-621-7057.
 
 ## Course Communications
 
-The primary source for course materials will be the course homepage, <https://github.com/TensorBuildLab/AI-Literacy-CE-ARCE>. Brightspace will be used for announcements, quizzes, submissions, and grades. Students may access Brightspace through <https://d2l.arizona.edu>. It is the students’ responsibility to check both sites regularly.
+The primary source for course materials will be Brightspace. Students may access Brightspace through <http://d2l.arizona.edu>. It is the students’ responsibility to check this site regularly.
 
 ## Required Texts or Readings
 
@@ -68,23 +68,19 @@ There are no required textbooks.
 
 <ins>Required Software:</ins> Anaconda, for students who prefer to run code locally. Free download at <https://www.anaconda.com>
 
-<ins>Required Equipment:</ins> A laptop for every computer lab session.
-
 ## Assignments: Schedule/Due Dates
 
-All assignments and their due dates are posted on Brightspace and on the course homepage. Unless stated otherwise, computer lab notebooks and homework are due on Sunday at 11:59 pm (Arizona time).
-
-Late work: Each student has two grace days per semester, which can be used on any computer lab or homework. Each grace day extends a deadline by 24 hours. After that, late computer labs and homework lose 10% per day and are not accepted more than 3 days after the deadline. Grace days do not apply to project files, which lose 10% per day and are not accepted more than 3 days late. Quizzes, the exam, and other in-class work can be made up within one week for excused absences only. Exceptions are made for documented emergencies, religious observances, and Disability Resource Center accommodations.
+All assignments are shown in the course schedule below.
 
 ## Final Project
 
-The date and time of the final project presentation are TBD but will take place during the final exam period. The Final Exam Regulations and Final Exam Schedule can be found through the following link: <https://registrar.arizona.edu/finals>
+The date and time of the final project presentation are TBD but will take place during the final exam period. The Final Exam Regulations and Final Exam Schedule can be found through the following link: <https://registrar.arizona.edu/faculty-staff-resources/room-class-%20scheduling/schedule-classes/final-exams>
 
-The final projects will consist of 1) an application of artificial intelligence to a civil or architectural engineering problem, developed in small teams using Python and/or modern AI tools, and 2) an oral presentation to demonstrate the approach and results and to reflect on the responsible use of AI in engineering practice. The project guide, milestones, and grading rubrics are posted on the course homepage.
+The final projects will consist of 1) an application of artificial intelligence to a civil or architectural engineering problem, developed in small teams using Python and/or modern AI tools, and 2) an oral presentation to demonstrate the approach and results and to reflect on the responsible use of AI in engineering practice.
 
 ## Grading Scale and Policies
 
-University policy regarding grades and grading systems is available at <https://catalog.arizona.edu/policy/courses-credit/grading/grading-system>
+University policy regarding grades and grading systems is available at <http://catalog.arizona.edu/policy/grades-and-grading-system>
 
 The instructor will assess the student outcomes by grading the following coursework, to be completed by all students:
 
@@ -99,17 +95,17 @@ The instructor will assess the student outcomes by grading the following coursew
 
 All assignments are weighted equally, although it is acknowledged they may be of varying difficulty. Students will evaluate the course and instructor at the end of the semester to provide feedback on the perceived quality of the course and the effectiveness of the instructor. Grades will be assigned as follows, although a curve may be applied: A = 90% and above; B = 80% to 89.99%; C = 70% to 79.99%; D = 60 to 69.99%; E = below 60%. Please note that there is a very clear cut between grades. For example, 89.99% is a B.
 
-*Computer Lab:* The weekly computer lab sessions, using Python and Google Colab, are evaluated on participation and completion, including saving and submitting the lab notebook and completing the end-of-class exit ticket. The lowest computer lab grade will not be included in the final grade calculation.
+*Computer Lab:* The weekly computer lab sessions, using Python and Google Colab, are evaluated on participation and completion, including saving and submitting the lab notebook and completing the end-of-class exit task.
 
 *Homework:* Homework is completed and submitted individually. Each person must turn in their own work, including any code, output, and written responses prepared by their own hand. The lowest homework grade will not be included in the final grade calculation. Extra-credit opportunities may arise throughout the semester.
 
-*Lecture Participation & Quiz:* Lecture participation, including class discussions and periodic short quizzes on key concepts and terminology, will be evaluated during class. Preparation will take the form of readings or research; these readings will not be directly evaluated, but they will be necessary for the labs, quizzes, and class discussions. The two lowest quiz grades will not be included in the final grade calculation.
+*Lecture Participation & Quiz:* Lecture participation, including class discussions and periodic short quizzes on key concepts and terminology, will be evaluated during class. Preparation will take the form of readings or research; these readings will not be directly evaluated, but they will be necessary for the labs, quizzes, and class discussions.
 
-*Exam:* The exam is a closed-book, in-class exam held in the middle of the semester. It covers the core concepts of the course, including the AI landscape, machine learning, neural networks, and emphasizes conceptual understanding rather than memorization or heavy computation. The exam is held in Week 7 and covers Weeks 1–6. A formula sheet is provided, and a non-graphing, non-programmable calculator is allowed.
+*Exam:* The exam is a closed-book, in-class exam held in the middle of the semester. It covers the core concepts of the course, including the AI landscape, machine learning, neural networks, and emphasizes conceptual understanding rather than memorization or heavy computation.
 
 *Final Project:* The final project is a small-team application of AI to a civil or architectural engineering problem, together with an oral presentation during the final exam period.
 
-**Requests for incomplete (I) or withdrawal (W)** must be made in accordance with University policies, which are available at <https://catalog.arizona.edu/policy/courses-credit/grading/grading-system>.
+**Requests for incomplete (I) or withdrawal (W)** must be made in accordance with University policies, which are available at <http://catalog.arizona.edu/policy/grades-and-grading-system#incomplete> and <http://catalog.arizona.edu/policy/grades-and-grading-system#Withdrawal> respectively.
 
 **Dispute of Grade Policy**: Grade disputes on homework or project should be brought to the attention of the course instructor no later than 7 days after a grade is received, either online or written in person.
 
@@ -150,7 +146,7 @@ At the University of Arizona, we strive to make learning experiences as accessib
 
 ## Code of Academic Integrity
 
-Students are encouraged to share intellectual views and discuss freely the principles and applications of course materials. However, graded work/exercises must be the product of independent effort unless otherwise instructed. Students are expected to adhere to the UA Code of Academic Integrity as described in the UA General Catalog. See <https://deanofstudents.arizona.edu/policies/code-academic-integrity>.
+Students are encouraged to share intellectual views and discuss freely the principles and applications of course materials. However, graded work/exercises must be the product of independent effort unless otherwise instructed. Students are expected to adhere to the UA Code of Academic Integrity as described in the UA General Catalog. See <http://deanofstudents.arizona.edu/academic-integrity/students/academic-integrity>.
 
 The University Libraries have some excellent tips for avoiding plagiarism, available at <http://new.library.arizona.edu/research/citing/plagiarism>.
 
@@ -168,11 +164,11 @@ Our classroom is a place where everyone is encouraged to express well-formed opi
 
 UA Academic policies and procedures are available at <http://catalog.arizona.edu/policies>
 
-Student Assistance and Advocacy information is available at <https://deanofstudents.arizona.edu/student-assistance>
+Student Assistance and Advocacy information is available at <http://deanofstudents.arizona.edu/student-assistance/students/student-assistance>
 
 ## Confidentiality of Student Records
 
-<https://registrar.arizona.edu/privacy-ferpa/ferpa>
+<http://www.registrar.arizona.edu/personal-information/family-educational-rights-and-privacy-act-1974-ferpa?topic=ferpa>
 
 ## Subject to Change Statement
 
@@ -180,7 +176,7 @@ Information contained in the course syllabus, other than the grade and absence p
 
 ## AI is Sometimes Permitted
 
-In this course, GenAI tools may be used for some coursework. Every assignment, or each part of it, carries one of three labels: AI-Free (do not use AI tools), AI-Assisted (AI help is allowed and must be acknowledged), or AI-Required (using an AI tool is part of the task).
+This In this course, GenAI tools may be used for some coursework.
 
 You may use AI for:
 
@@ -190,7 +186,7 @@ You may use AI for:
 
 You may NOT use AI for:
 
-- Producing the graded work you submit as your own, including computer lab notebooks, homework, quizzes, and exit tickets, unless the assignment states otherwise
+- Producing the graded work you submit as your own, including computer lab notebooks, homework, quizzes, and exit questions, unless the assignment states otherwise
 - Writing, analyzing, or interpreting the results of the team final project on your behalf, such that the work no longer reflects your team's own understanding
 - Generating answers in place of participating in class discussions, debates, or activities
 
@@ -200,6 +196,6 @@ AI support must be acknowledged per assignment expectations so as not to violate
 
 How to write an acknowledgement statement:
 
-I acknowledge the use of [insert name of AI system(s)] to [describe specific use of generative artificial intelligence]. Prompts used included [share link or copy-and-paste prompt]. I checked the output by [describe how you verified it]. I am responsible for this work.
+I acknowledge the use of [insert name of AI system(s)] to [describe specific use of generative artificial intelligence]. Prompts used included [share link or copy-and-paste prompt].
 
 See [UA Libraries Guide: How to Cite AI](https://libguides.library.arizona.edu/students-chatgpt/citing).

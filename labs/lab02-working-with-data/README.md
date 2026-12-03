@@ -31,7 +31,7 @@ There are 9 short `# TODO` cells (1–4 lines each), self-check cells that tell 
 - **Completion** of the notebook: all TODO cells run, written answers filled in, and the AI-use acknowledgment at the end.
 - **Exit ticket:** 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. If you must leave early, answer them on your own before you submit.
 - The lab is **AI-Assisted**: you may ask an AI tool for explanations or debugging help, and you write the AI-use acknowledgment at the end. You are responsible for every line.
-- **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace (instructions at the end of the notebook). Late work: see the syllabus late-work policy (two grace days per semester, then −10% per day, up to 3 days). The lowest lab score is dropped.
+- **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace (instructions at the end of the notebook). Late work: two grace days per semester, then −10% per day, up to 3 days. The lowest lab score is dropped.
 
 ## Troubleshooting
 

@@ -2,7 +2,7 @@
 
 **Posted:** Week 6 · **Due:** Sunday 11:59 pm (Arizona time) at the end of Week 8, on Brightspace · **100 points** · Individual · about 5 hours
 
-Late work: see the syllabus late-work policy (two grace days per semester, then −10% per day, up to 3 days).
+Late work: two grace days per semester, then −10% per day, up to 3 days.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/homework/hw3-neural-networks/HW3_Neural_Networks.ipynb)
 

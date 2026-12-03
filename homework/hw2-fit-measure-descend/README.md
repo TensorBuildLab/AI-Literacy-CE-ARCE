@@ -96,4 +96,4 @@ Your completed notebook `HW2_Fit_Measure_Descend.ipynb`, run from top to bottom 
 2. **File → Download → Download .ipynb**.
 3. Upload the file (and any Part A photo/PDF) to **HW2** on Brightspace by **Sunday of Week 5, 11:59 pm (Arizona time)**.
 
-Late work: see the syllabus late-work policy (two grace days per semester, then −10% per day, up to 3 days).
+Late work: two grace days per semester, then −10% per day, up to 3 days.

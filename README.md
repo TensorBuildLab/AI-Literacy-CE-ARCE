@@ -58,7 +58,7 @@ By the end of the course, students can:
 
 ## Schedule
 
-Click the **lecture** title for slides, readings, and self-check questions. Click the **lab** name, then the **Open in Colab** button. Due dates are on each lab and homework page and on Brightspace. Late work: see the [syllabus late-work policy](syllabus/README.md#assignments-scheduledue-dates) (two grace days per semester, then −10% per day, up to 3 days).
+Click the **lecture** title for slides, readings, and self-check questions. Click the **lab** name, then the **Open in Colab** button. Due dates are on each lab and homework page and on Brightspace. Late work: two grace days per semester, then −10% per day, up to 3 days.
 
 | Wk. | Lecture day | Lab day |
 |---|---|---|

@@ -42,7 +42,7 @@ A chatbot answers. An **agent** acts: it picks a tool, runs it, reads the result
 - **Completion (most of the lab grade):** every `# TODO` cell runs, every ✍️ question has a short answer, your success table has your own verdicts, and the AI-use acknowledgment is filled in. An honest table with failures earns full credit. A table edited to look better does not.
 - **Exit ticket:** 3 short questions at the end, AI-Free (see the table above).
 - **AI-use label: AI-Assisted.** Running the course's small model is part of the lab code. You may also ask an AI tool for explanations or debugging help. If you do, say so in the acknowledgment, using the course template: *"I acknowledge the use of [tool and version] to [specific use]. Prompts I used included [...]. I checked the output by [...]. I am responsible for this work."*
-- **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. Late work: see the syllabus late-work policy (two grace days per semester, then −10% per day, up to 3 days).
+- **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. Late work: two grace days per semester, then −10% per day, up to 3 days.
 
 ## Troubleshooting
 
