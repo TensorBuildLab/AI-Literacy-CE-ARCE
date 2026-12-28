@@ -1,6 +1,6 @@
 # Week 1 — What AI Is (and Isn't)
 
-**Slides:** [PDF](Week01_What-AI-Is-and-Isnt.pdf) · [PowerPoint](Week01_What-AI-Is-and-Isnt.pptx) · **Lab:** [Lab 01 — Python On-Ramp](../../labs/lab01-python-onramp/)
+**Slides:** [PDF](Week01_What-AI-Is-and-Isnt.pdf) · [PowerPoint](Week01_What-AI-Is-and-Isnt.pptx) · **In-class quiz (printable):** [PDF](Week01_Is-It-AI_Quiz.pdf) · [Word](Week01_Is-It-AI_Quiz.docx) · **Lab:** [Lab 01 — Python On-Ramp](../../labs/lab01-python-onramp/)
 
 ## Learning objectives
 By the end of this week you can:
