@@ -1,12 +1,12 @@
 # Lab 15 — Project Dry Runs
 
-**Week 15 lab · 75 minutes · no notebook today** · Printable form: [`peer-feedback-form.md`](peer-feedback-form.md)
+**Week 15 lab day (the second class of Week 15) · 75 minutes · no notebook today** · Printable form: [`peer-feedback-form.md`](peer-feedback-form.md)
 
 > **What to hand in, when, and points**
 > 1. **Before the lab starts:** your team's draft slides (PDF) on Brightspace (Arizona time).
 > 2. **In the lab:** a 5-minute practice talk (team), and a peer-feedback form for each of the two teams you are assigned to review (individual).
 > 3. **Points:** 10 project points = 5% of the final project (6 team + 4 individual — see the [dry-run rubric](../../project/rubrics.md#3-dry-run-and-peer-feedback--10-points)).
-> 4. **This is part of the project grade, not a lab grade.** Lab 15 is not one of the 12 graded labs.
+> 4. **This is part of the project grade, not a lab grade.** Lab 15 is not one of the six graded labs.
 > 5. **Missed it?** If your absence is excused, reschedule with the instructor within one week; otherwise those points are lost.
 
 Next week you give a 10-minute final presentation. Today every team gives a **dry run** — a 5-minute practice talk — and gets structured feedback from classmates and the instructor while there is still a week to act on it. The dry run is graded on **readiness, not polish**: draft slides are expected, but every part of the story should be there.

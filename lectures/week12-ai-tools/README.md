@@ -1,8 +1,10 @@
 # Week 12 — AI Tools for Engineers: Choosing, Using, and Verifying
 
-**Slides:** [PDF](Week12_AI-Tools-for-Engineers.pdf) · [PowerPoint](Week12_AI-Tools-for-Engineers.pptx) · **Lab:** [Lab 12 — Trust but Verify](../../labs/lab12-trust-but-verify/) · **Homework:** [HW5 — Responsible AI in Practice](../../homework/hw5-responsible-ai-in-practice/) (posted this week, due end of Week 14, Sunday 11:59 pm)
+- **Class 1 (lecture) — slides:** [PDF](Week12_AI-Tools-for-Engineers.pdf) · [PowerPoint](Week12_AI-Tools-for-Engineers.pptx)
+- **Class 2 (live demonstration):** *Trust but Verify, Together* — slides [PDF](Week12b_Trust-but-Verify-Together.pdf) · [PowerPoint](Week12b_Trust-but-Verify-Together.pptx) · built from the optional-practice notebook [Lab 12 — Trust but Verify](../../labs/lab12-trust-but-verify/) · project check-ins, wave 1, in the last 25 minutes
+- **Homework:** [HW3 — Responsible AI in Practice](../../homework/hw3-responsible-ai-in-practice/) (posted this week, due end of Week 14, Sunday 11:59 pm)
 
-*Project:* proposal feedback is returned this week. Progress check-ins run in two waves: half the teams in the last 25 minutes of Lab 12, the rest in Lab 13. Before your check-in, have your data loading and a **baseline** model running (the simplest reasonable model a real model must beat), and upload the check-in form and your notebook link on Brightspace.
+*Project:* proposal feedback is returned this week. Progress check-ins run in two waves: half the teams in the last 25 minutes of the second class this week, the rest in Lab 13 (Week 13). Before your check-in, have your data loading and a **baseline** model running (the simplest reasonable model a real model must beat), and upload the check-in form and your notebook link on Brightspace.
 
 ## Learning objectives
 
@@ -20,7 +22,7 @@ By the end of this week, you can:
 - **Five questions before you use a tool:** Is it the right kind of tool for the task (sometimes a spreadsheet or formula is better)? How accurate is it on *your* kind of problem — test it on cases you know? What data will it see, store, or train on? What does it cost, including your time to check it? What do its terms and license allow?
 - **Classify data before you paste it.** The course uses one scheme: **Public** (published codes, course datasets) can go into most tools. **Internal** work needs a university- or firm-approved tool. **Confidential (client)** data under a contract or NDA goes only where the contract and policy allow — often nowhere. **Restricted** data (personal information and security-sensitive infrastructure details): don't paste. Deleting a client's name does not make a report public.
 - **Match your reliance on AI to the risk.** Where an undetected error is costly and hard to check (a final foundation design), avoid AI or require expert review. Where errors are costly but easy to check (a beam calculation), use AI and verify every result.
-- **The 5-check verification workflow** — use these names in Lab 12, HW5, and your project:
+- **The 5-check verification workflow** — use these names in Lab 12, HW3, and your project:
   1. **Restate** — restate the problem, inputs, and assumptions. Did the AI solve *your* problem?
   2. **Units & magnitude** — check units and whether the size of the answer is reasonable.
   3. **Independent check** — a hand calculation, Python, or a different method (not the same chatbot again).
@@ -54,7 +56,7 @@ By the end of this week, you can:
 ### Required (≈ 37 min total)
 
 - **OSHA excavation rules, 29 CFR 1926 Subpart P (eCFR)** — <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-P>. Open Appendix B and find Table B‑1 (maximum allowable slopes). 5 minutes. This is what "go to the primary source" looks like.
-- **Python documentation: the `assert` statement** — <https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement>. 2 minutes; you will use `assert` in Lab 12.
+- **Python documentation: the `assert` statement** — <https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement>. 2 minutes; you will see `assert` at work in the second class this week (Lab 12).
 - **Course AI-use guide** — [resources/ai-use-guide.md](../../resources/ai-use-guide.md). The acknowledgment template and the 5 checks. 10 minutes.
 - **NIST AI 600-1, Generative AI Profile (2024)** — <https://doi.org/10.6028/NIST.AI.600-1>. Skim Section 2, its list of 12 risks of generative AI (confabulation, data privacy, information security, intellectual property, and more). About 20 minutes; it previews Week 13.
 
@@ -81,7 +83,7 @@ By the end of this week, you can:
 
 ## Coming up
 
-- **Lab 12 — Trust but Verify (this week's lab day):** ask a small LLM eight CE/ARCE questions (beam moment, unit conversions, Manning's equation, wall heat loss Q = U·A·ΔT, w/c ratio, OSHA slope, trip generation, rational method Q = CiA), check every answer in Python with the 5 checks, catch a bug in an AI-written Manning function with `assert` (Part 4), and write an AI-use acknowledgment. The lab ends with an **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
-- **Project check-in, wave 1:** half the teams meet the instructor in the last 25 minutes of Lab 12 (the rest in Lab 13). Upload the check-in form and notebook link on Brightspace before your check-in.
-- **HW5 — Responsible AI in Practice:** posted now, due end of Week 14 (Sunday 11:59 pm).
+- **Second class this week (live demonstration):** *Trust but Verify, Together*. It follows the [Lab 12 — Trust but Verify](../../labs/lab12-trust-but-verify/) notebook: ask a small LLM eight CE/ARCE questions (beam moment, unit conversions, Manning's equation, wall heat loss Q = U·A·ΔT, w/c ratio, OSHA slope, trip generation, rational method Q = CiA), check every answer in Python with the 5 checks, and catch a bug in an AI-written Manning function with `assert` (Part 4). A laptop is optional, and nothing is collected. Lab 12 is optional practice.
+- **Project check-in, wave 1:** half the teams meet the instructor in the last 25 minutes of the second class this week (the rest in Lab 13, Week 13). Upload the check-in form and notebook link on Brightspace before your check-in.
+- **HW3 — Responsible AI in Practice:** posted now, due end of Week 14 (Sunday 11:59 pm).
 - **Week 13 — Responsible AI:** what can go wrong with a whole model even when its test score looks good — distribution shift, bias, uncertainty, explainability, privacy, security, environmental footprint — and the NIST AI Risk Management Framework. The Week 13 lab holds the second wave of project check-ins.

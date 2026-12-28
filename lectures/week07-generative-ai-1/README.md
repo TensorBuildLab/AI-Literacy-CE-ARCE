@@ -1,6 +1,8 @@
 # Week 7 — Generative AI, Part 1: How Large Language Models Work
 
-**Slides:** [PDF](Week07_Generative-AI-1.pdf) · [PowerPoint](Week07_Generative-AI-1.pptx) · **Quiz:** Week 6 quiz at the start of this week's lecture day · **Lab:** no lab this week — the lab-day slot is the **midterm exam** (Weeks 1–6); study guide, practice exam, and formula sheet are in [`exams/`](../../exams/) · **Homework:** [HW3 — Neural Networks on Engineering Data](../../homework/hw3-neural-networks/) is due at the end of Week 8
+- **Class 1 (lecture) — slides:** [PDF](Week07_Generative-AI-1.pdf) · [PowerPoint](Week07_Generative-AI-1.pptx) · **Quiz:** Week 6 quiz at the start of class 1
+- **Class 2 (midterm exam):** no lab this week. The second class is the **midterm exam** (Weeks 1–6); study guide, practice exam, and formula sheet are in [`exams/`](../../exams/)
+- **Homework:** [HW2 — Neural Networks and Language Models](../../homework/hw2-neural-networks-and-llms/) (posted in Week 6) is due at the end of Week 10
 
 ## Learning objectives
 
@@ -49,11 +51,11 @@ By the end of this week, you can:
 
 ## Read / watch
 
-**Required (≈ 8 min total)** — it is midterm week and HW3 is open, so only one short item is required:
+**Required (≈ 8 min total)** — it is midterm week and HW2 is open, so only one short item is required:
 
 - **3Blue1Brown — [Large Language Models explained briefly](https://www.youtube.com/watch?v=LPZh9BOjkQs)** (≈ 8 min). The whole lecture in one short video.
 
-**Optional** (good for HW4, or for the week after the exam):
+**Optional** (good for HW2 Part 2, or for the week after the exam):
 
 - **3Blue1Brown — [Transformers, the tech behind LLMs (Deep Learning Ch. 5)](https://www.youtube.com/watch?v=wjZofJX0v4M)** and **[Attention in transformers (Ch. 6)](https://www.youtube.com/watch?v=eMlx5fFNoYc)** (≈ 27 min each). Visual intuition for embeddings, attention, and temperature.
 - **Jay Alammar — [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)** (≈ 30 min read). Step-by-step diagrams; skim the matrix parts if they get heavy.
@@ -78,5 +80,5 @@ By the end of this week, you can:
 
 ## Coming up
 
-- **Lab day this week: midterm exam** on Weeks 1–6 — 75 min, closed book, AI-Free, formula sheet provided, calculator allowed. Study guide and practice exam in [`exams/`](../../exams/).
-- **Week 8:** using generative AI well — prompting as specification, failure modes, retrieval-augmented generation (RAG), image generation, and evaluating outputs. Lab 08 builds a mini-RAG over the OSHA excavation rules. HW4 is posted. The Week 7 quiz (this lecture) is at the start of the Week 8 lecture day.
+- **Second class this week: midterm exam** on Weeks 1–6 — 75 min, closed book, AI-Free, formula sheet provided, calculator allowed. Study guide and practice exam in [`exams/`](../../exams/).
+- **Week 8:** using generative AI well — prompting as specification, failure modes, retrieval-augmented generation (RAG), image generation, and evaluating outputs. Lab 08 builds a mini-RAG over the OSHA excavation rules. The Week 7 quiz (this lecture) is at the start of class 1 of Week 8.

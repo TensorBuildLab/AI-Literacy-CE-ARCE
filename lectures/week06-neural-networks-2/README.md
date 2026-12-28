@@ -1,6 +1,8 @@
 # Week 6 — Neural Networks, Part 2: Seeing and Remembering — CNNs and Sequence Models
 
-**Slides:** [PDF](Week06_Neural-Networks-2.pdf) · [PowerPoint](Week06_Neural-Networks-2.pptx) · **Lab:** [Lab 06 — Crack Detection with a CNN](../../labs/lab06-cnn-crack-detection/) · **Homework:** [HW3 — Neural Networks on Engineering Data](../../homework/hw3-neural-networks/) (out this week, due end of Week 8)
+- **Class 1 (lecture) — slides:** [PDF](Week06_Neural-Networks-2.pdf) · [PowerPoint](Week06_Neural-Networks-2.pptx)
+- **Class 2 (lab day):** [Lab 06 — Crack Detection with a CNN](../../labs/lab06-cnn-crack-detection/). Bring a charged laptop.
+- **Homework:** [HW2 — Neural Networks and Language Models](../../homework/hw2-neural-networks-and-llms/) (posted this week, due end of Week 10)
 
 ## Learning objectives
 By the end of this week you can:
@@ -76,5 +78,5 @@ By the end of this week you can:
 
 ## Coming up
 - **Lab 06 (this week's lab day):** view crack photos as numbers, apply hand-made edge filters, then transfer learning with ResNet-18 features + a logistic-regression head; confusion matrix, accuracy, precision, and recall, and the mistakes; then a short **required** part: next-hour I-94 traffic forecasting with a sliding window. Model downloads happen on Google's computers, not on your laptop or phone data plan. The lab ends with an **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
-- **HW3 — Neural Networks on Engineering Data** is posted: Part A (forward pass and parameter count by hand) is AI-Free; the other parts are AI-Assisted. **Due end of Week 8, Sunday 11:59 pm** on Brightspace.
-- **Next week:** Generative AI, Part 1 — how large language models work (lecture day). **The lab day is the midterm exam** on Weeks 1–6 (closed book, formula sheet provided, calculator allowed) — see the [practice midterm](../../exams/). The quiz on this week is given at the start of the Week 7 lecture day — good practice for the midterm.
+- **HW2 — Neural Networks and Language Models** is posted: Part 1A (forward pass and parameter count by hand) is AI-Free; Parts 1B and 1C are AI-Assisted; Part 2 (language models) is AI-Required and comes after Lab 08. **Due end of Week 10, Sunday 11:59 pm** on Brightspace.
+- **Next week:** Generative AI, Part 1 — how large language models work (class 1). **Class 2 is the midterm exam** on Weeks 1–6 (closed book, formula sheet provided, calculator allowed) — see the [practice midterm](../../exams/). The quiz on this week is given at the start of class 1 of Week 7 — good practice for the midterm.

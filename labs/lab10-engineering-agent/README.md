@@ -1,11 +1,13 @@
 # Lab 10 — Build a Simple Engineering Agent
 
-**Week 10 lab day (first lab after spring break) · about 75 minutes · AI-Assisted**
-**Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
+**Week 11 lab day (the second class of Week 11; the first lab after spring break) · about 75 minutes · AI-Assisted**
+**Due:** Sunday 11:59 pm (Arizona time) of Week 11, on Brightspace.
+
+**In class:** you work on your own laptop, so bring it charged. The instructor and a teaching assistant (TA) are in the room to help.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab10-engineering-agent/Lab10_Engineering_Agent.ipynb)
 
-Notebook: [`Lab10_Engineering_Agent.ipynb`](Lab10_Engineering_Agent.ipynb) · Lecture: [Week 10 — AI Agents](../../lectures/week10-ai-agents/) · Builds on: [Lab 08 — Inside an LLM, and RAG](../lab08-inside-llms-and-rag/)
+Notebook: [`Lab10_Engineering_Agent.ipynb`](Lab10_Engineering_Agent.ipynb) · Lecture: [Week 10 — AI Agents](../../lectures/week10-ai-agents/) (the week before this lab) · Builds on: [Lab 08 — Inside an LLM, and RAG](../lab08-inside-llms-and-rag/)
 
 ## What you'll do
 
@@ -58,4 +60,4 @@ A chatbot answers. An **agent** acts: it picks a tool, runs it, reads the result
 
 ## Final project
 
-The final project is assigned this week. **Team registration is due Sunday of Week 10**, and the **team charter is due with the proposal (Sunday of Week 11)**. If your team picks the **Assist** track, this notebook is a good starting point. Whatever you build, keep the habits from Part 4: a test set with known answers, a simple **baseline** (the simplest reasonable method, used as a yardstick), and an honest success table.
+The final project was assigned last week, at the Week 10 project kickoff. The **proposal and the team charter are due this Sunday (Sunday of Week 11)**. If your team picks the **Assist** track, this notebook is a good starting point. Whatever you build, keep the habits from Part 4: a test set with known answers, a simple **baseline** (the simplest reasonable method, used as a yardstick), and an honest success table.

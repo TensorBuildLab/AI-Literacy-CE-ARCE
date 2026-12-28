@@ -30,7 +30,7 @@ Colab can suggest code with AI as you type. For AI-Free work, open **Tools → S
 **Runtime → Change runtime type → T4 GPU → Save.** Free GPU time is limited each day; if Colab says no GPU is available, every lab still works on the default CPU runtime, just more slowly. Switch back to CPU when you don't need it.
 
 ## Submitting
-Labs are due **Sunday 11:59 pm (Arizona time)** at the end of the lab's week.
+The six graded labs are due **Sunday 11:59 pm (Arizona time)** at the end of the lab's week. Optional-practice labs are not submitted.
 1. **Runtime → Restart session and run all.** Fix anything that fails. (Labs that load a model take a few extra minutes to re-run; in Lab 10, type `no` if the approval box appears.)
 2. **File → Download → Download .ipynb**.
 3. Upload that file to the matching assignment on **Brightspace**.

@@ -1,6 +1,8 @@
 # Week 8 — Generative AI, Part 2: Prompting, Retrieval, and Images
 
-**Slides:** [PDF](Week08_Generative-AI-2.pdf) · [PowerPoint](Week08_Generative-AI-2.pptx) · **Quiz:** Week 7 quiz at the start of the lecture day · **Lab:** [Lab 08 — Inside an LLM, and RAG](../../labs/lab08-inside-llms-and-rag/) · **Homework:** [HW4 — LLMs Under the Microscope](../../homework/hw4-llms-under-the-microscope/) (posted this week, due Sunday 11:59 pm at the end of Week 10; Week 9 is spring break)
+- **Class 1 (lecture) — slides:** [PDF](Week08_Generative-AI-2.pdf) · [PowerPoint](Week08_Generative-AI-2.pptx) · **Quiz:** Week 7 quiz at the start of class 1
+- **Class 2 (lab day):** [Lab 08 — Inside an LLM, and RAG](../../labs/lab08-inside-llms-and-rag/). Bring a charged laptop.
+- **Homework:** [HW2 — Neural Networks and Language Models](../../homework/hw2-neural-networks-and-llms/) (posted in Week 6, due Sunday 11:59 pm at the end of Week 10; Week 9 is spring break)
 
 ## Learning objectives
 
@@ -46,14 +48,14 @@ By the end of this week, you can:
 
 ## Read / watch
 
-**Required (≈ 30 min total)** — HW3 is due this week, so the list is short:
+**Required (≈ 30 min total)** — HW2 is open, so the list is short:
 
 - **DAIR.AI Prompt Engineering Guide — [Introduction](https://www.promptingguide.ai/introduction)** and **[Few-shot prompting](https://www.promptingguide.ai/techniques/fewshot)** (≈ 20 min). Free, vendor-neutral.
 - **DAIR.AI — [Retrieval Augmented Generation (RAG)](https://www.promptingguide.ai/techniques/rag)** (≈ 10 min). A short overview of the pipeline you build in Lab 08.
 
 **Optional:**
 
-- **3Blue1Brown — [Transformers (Deep Learning Ch. 5)](https://www.youtube.com/watch?v=wjZofJX0v4M)** and **[Attention in transformers (Ch. 6)](https://www.youtube.com/watch?v=eMlx5fFNoYc)** (≈ 27 min each). Last week's ideas, visually; helpful for HW4.
+- **3Blue1Brown — [Transformers (Deep Learning Ch. 5)](https://www.youtube.com/watch?v=wjZofJX0v4M)** and **[Attention in transformers (Ch. 6)](https://www.youtube.com/watch?v=eMlx5fFNoYc)** (≈ 27 min each). Last week's ideas, visually; helpful for HW2 Part 2.
 - **Jay Alammar — [The Illustrated Stable Diffusion](https://jalammar.github.io/illustrated-stable-diffusion/)** (≈ 30 min read). How diffusion image models work, with diagrams.
 - **NIST AI 600-1 — [Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)** (2024; skim the list of risks, ≈ 20 min). How the U.S. standards agency describes GenAI risks such as "confabulation" (hallucination); useful for Weeks 13–14.
 
@@ -77,5 +79,5 @@ By the end of this week, you can:
 ## Coming up
 
 - **Lab day:** [Lab 08 — Inside an LLM, and RAG](../../labs/lab08-inside-llms-and-rag/): tokens, next-token probabilities, temperature, embeddings, and a mini-RAG over OSHA Subpart P.
-- **Week 9:** spring break — no class. HW4 is due at the end of Week 10. The Week 8 quiz is at the start of the Week 10 lecture day.
-- **Week 10:** AI agents — from answering to acting: model + tools + memory + loop. You will reuse your Lab 08 retriever as an agent tool. Final project teams form.
+- **Week 9:** spring break — no class. HW2 is due at the end of Week 10. The Week 8 quiz is at the start of class 1 of Week 10.
+- **Week 10:** AI agents — from answering to acting: model + tools + memory + loop. You will reuse your Lab 08 retriever as an agent tool in Lab 10 (Week 11). The second class of Week 10 is the project kickoff: the final project is assigned and teams form.

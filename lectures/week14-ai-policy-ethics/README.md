@@ -1,10 +1,12 @@
 # Week 14 — AI Policy, Ethics, and Professional Practice
 
-**Slides:** [PDF](Week14_AI-Policy-Ethics.pdf) · [PowerPoint](Week14_AI-Policy-Ethics.pptx) · **Lab:** [Lab 14 — AI Policy Workshop](../../labs/lab14-policy-workshop/) · **Homework:** [HW5 — Responsible AI in Practice](../../homework/hw5-responsible-ai-in-practice/) (due Sunday 11:59 pm, Arizona time, at the end of this week)
+- **Class 1 (lecture) — slides:** [PDF](Week14_AI-Policy-Ethics.pdf) · [PowerPoint](Week14_AI-Policy-Ethics.pptx)
+- **Class 2 (workshop):** *AI Policy Workshop* — slides [PDF](Week14b_AI-Policy-Workshop.pdf) · [PowerPoint](Week14b_AI-Policy-Workshop.pptx) · workshop material: [Lab 14 — AI Policy Workshop](../../labs/lab14-policy-workshop/) (a team activity in class; nothing is submitted)
+- **Homework:** [HW3 — Responsible AI in Practice](../../homework/hw3-responsible-ai-in-practice/) (due Sunday 11:59 pm, Arizona time, at the end of this week)
 
 > Policy changes fast. The facts in this lecture were checked in November 2026. Before you rely on any date or rule, check the current version of the source.
 
-**Before the lecture day:** read the three appendix slides (A1–A3) at the end of the slide deck. They cover intellectual property, the data-classification table, and the course's AI-use labels. The lecture only summarizes them, and Lab 14 starts from the data table.
+**Before class 1:** read the three appendix slides (A1–A3) at the end of the slide deck. They cover intellectual property, the data-classification table, and the course's AI-use labels. The lecture only summarizes them, and the AI Policy Workshop (Lab 14) starts from the data table.
 
 ## Learning objectives
 
@@ -75,7 +77,7 @@ By the end of this week, you can:
 
 **Required (≈ 35 min total)**
 
-- **Appendix slides A1–A3** at the end of this week's slide deck — about 10 minutes. Read these before the lecture day.
+- **Appendix slides A1–A3** at the end of this week's slide deck — about 10 minutes. Read these before class 1.
 - **EU AI Act — High-level summary** (artificialintelligenceact.eu): <https://artificialintelligenceact.eu/high-level-summary/> — about 15 minutes.
 - **NSPE Code of Ethics for Engineers**: <https://www.nspe.org/career-growth/nspe-code-ethics-engineers> — read the Fundamental Canons and skim Section II (about 10 minutes).
 
@@ -83,7 +85,7 @@ By the end of this week, you can:
 
 - [ASCE Code of Ethics](https://www.asce.org/career-growth/ethics/code-of-ethics) and [ASCE Policy Statement 573, AI and Engineering Responsibility](https://www.asce.org/advocacy/policy-statements/ps573---artificial-intelligence-and-engineering-responsibility) — about 10 minutes together.
 - Arizona Rules of Professional Conduct, A.A.C. R4-30-301 (Cornell LII copy): <https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R4-30-301>. Item 16 is the sealing rule. The official text is on the Arizona Board of Technical Registration website (btr.az.gov).
-- NIST AI Risk Management Framework: <https://www.nist.gov/itl/ai-risk-management-framework> — skim the overview (helps with HW5 Part C).
+- NIST AI Risk Management Framework: <https://www.nist.gov/itl/ai-risk-management-framework> — skim the overview (helps with HW3 Part C).
 - EU AI Act, Annex III (the eight high-risk areas): <https://artificialintelligenceact.eu/annex/3/>
 - U.S. Copyright Office, Copyright and Artificial Intelligence: <https://www.copyright.gov/ai/> (Part 2 covers copyrightability).
 - University of Arizona student AI guidelines: <https://artificialintelligence.arizona.edu/students/student-guidelines-principles>
@@ -108,6 +110,6 @@ By the end of this week, you can:
 
 ## Coming up
 
-- **Lab day — Lab 14:** teams write a one-page AI-use policy for a small CE/ARCE firm from a nine-part template and test it on five scenarios. The second half is a final-project work session. Lab 14 is due Sunday 11:59 pm (Arizona time).
-- **Sunday 11:59 pm (Arizona time):** HW5 is due.
-- **Next week (Week 15):** synthesis — how the whole course connects, AI in your career, and final-presentation logistics. A quiz on this week opens the Week 15 lecture day.
+- **Second class this week — AI Policy Workshop (the Lab 14 activity):** teams write a one-page AI-use policy for a small CE/ARCE firm from a nine-part template and test it on five scenarios. The workshop takes the whole class. It is a team activity in class: nothing is submitted, and participation is noted.
+- **Sunday 11:59 pm (Arizona time):** HW3 is due.
+- **Next week (Week 15):** synthesis — how the whole course connects, AI in your career, and final-presentation logistics. A quiz on this week opens class 1 of Week 15. Lab 15 (project dry runs) is in the second class of Week 15.

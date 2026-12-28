@@ -2,7 +2,7 @@
 
 > **What is graded, when, and points** (all times are Arizona time)
 > 1. **Proposal + team charter** — Sunday of Week 11, 11:59 pm — 20 points (team)
-> 2. **Progress check-in** — Week 12 lab (wave A) or Week 13 lab (wave B) — 20 points (team)
+> 2. **Progress check-in** — second class of Week 12 (wave A) or Week 13 lab (wave B) — 20 points (team)
 > 3. **Dry run + peer feedback** — Week 15 lab — 10 points (6 team + 4 individual)
 > 4. **Final presentation** — Week 16 — 60 points (team) · **Notebook + report** — Week 16 — 70 points (team)
 > 5. **Reflection + peer evaluation** — Week 16 — 20 points (individual) · **Total 200 points = 25% of the course grade**
@@ -13,7 +13,7 @@ Each milestone is scored in points: **2 points for every 1% of project weight, 2
 |---|---|---|---|---|
 | Team formation (registration) | Sunday of Week 10 | – | – | required, not graded |
 | [1. Proposal (with team charter)](#1-proposal--20-points) | Sunday of Week 11 | 10% | 20 | team |
-| [2. Progress check-in](#2-progress-check-in--20-points) | Week 12 or Week 13 lab | 10% | 20 | team |
+| [2. Progress check-in](#2-progress-check-in--20-points) | Second class of Week 12 or Week 13 | 10% | 20 | team |
 | [3. Dry run and peer feedback](#3-dry-run-and-peer-feedback--10-points) | Week 15 lab | 5% | 10 | 6 team + 4 individual |
 | [4. Final presentation](#4-final-presentation--60-points) | Week 16 | 30% | 60 | team |
 | [5. Final notebook and report](#5-final-notebook-and-report--70-points) | Week 16 | 35% | 70 | team |
@@ -59,7 +59,7 @@ Template: [proposal canvas](templates/proposal-canvas.md) (two pages maximum) + 
 
 ## 2. Progress check-in — 20 points
 
-Template: [check-in form](templates/check-in.md), uploaded before your check-in lab starts; a ~5-minute conversation in the last 25 minutes of the Week 12 lab (wave A) or during the Week 13 lab (wave B). **Minimum requirement: your data loads and your baseline runs.** A missed check-in can be rescheduled within one week only if the absence is excused.
+Template: [check-in form](templates/check-in.md), uploaded before your check-in class starts; a ~5-minute conversation in the last 25 minutes of the second class of Week 12 (wave A) or during the Week 13 lab (wave B). **Minimum requirement: your data loads and your baseline runs.** A missed check-in can be rescheduled within one week only if the absence is excused.
 
 | Criterion (points) | Excellent | Good | Developing | Beginning / missing |
 |---|---|---|---|---|

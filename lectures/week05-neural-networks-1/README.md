@@ -1,6 +1,8 @@
 # Week 5 — Neural Networks, Part 1: Neurons, Layers, and Training
 
-**Slides:** [PDF](Week05_Neural-Networks-1.pdf) · [PowerPoint](Week05_Neural-Networks-1.pptx) · **Lab:** [Lab 05 — Your First Neural Network](../../labs/lab05-first-neural-network/) · **Homework:** [HW2 — Fit, Measure, Descend](../../homework/hw2-fit-measure-descend/) is due this week (Sunday 11:59 pm)
+- **Class 1 (lecture) — slides:** [PDF](Week05_Neural-Networks-1.pdf) · [PowerPoint](Week05_Neural-Networks-1.pptx)
+- **Class 2 (live demonstration):** *Train Your First Neural Network, Shown Live* — slides [PDF](Week05b_Train-a-Network-Live.pdf) · [PowerPoint](Week05b_Train-a-Network-Live.pptx) · built from the optional-practice notebook [Lab 05 — Your First Neural Network](../../labs/lab05-first-neural-network/) · ends with a 10-minute midterm preview
+- **Homework:** [HW1 — Data and Regression](../../homework/hw1-data-and-regression/) is due this week (Sunday 11:59 pm)
 
 ## Learning objectives
 By the end of this week you can:
@@ -44,11 +46,11 @@ By the end of this week you can:
 
 ## Read / watch
 **Required (≈ 30 min total)**
-- **3Blue1Brown: "But what is a neural network?" (Deep learning, chapter 1)** — <https://www.youtube.com/watch?v=aircAruvnKk> (video, about 19 minutes). Neurons, layers, weights, and biases, clearly animated. Watch before the lab.
+- **3Blue1Brown: "But what is a neural network?" (Deep learning, chapter 1)** — <https://www.youtube.com/watch?v=aircAruvnKk> (video, about 19 minutes). Neurons, layers, weights, and biases, clearly animated. Watch before the second class this week.
 - **TensorFlow Playground** — <https://playground.tensorflow.org> (about 10 minutes: try the spiral data with different numbers of layers and neurons).
 
 **Optional**
-- **3Blue1Brown: "Backpropagation, intuitively" (chapter 3)** — <https://www.youtube.com/watch?v=Ilg3gGewQ5U> (video, about 13 minutes). The "passing blame backward" idea in pictures; helpful for HW3.
+- **3Blue1Brown: "Backpropagation, intuitively" (chapter 3)** — <https://www.youtube.com/watch?v=Ilg3gGewQ5U> (video, about 13 minutes). The "passing blame backward" idea in pictures; helpful for HW2.
 - **Google ML Crash Course: "Neural networks" module** — <https://developers.google.com/machine-learning/crash-course/neural-networks> (about 1 hour, with interactive exercises on nodes, hidden layers, and activation functions).
 
 ## Check yourself
@@ -64,6 +66,6 @@ By the end of this week you can:
    <details><summary>Answer</summary>Prefer the network: it more than halves the error on buildings it never saw. Choose the linear model if (any one): you must explain each coefficient to a client or reviewer; the data set is small or the new buildings are outside the training range; 2.18 kWh/m² is already accurate enough for the decision; the simple model is easier to check and maintain.</details>
 
 ## Coming up
-- **Lab 05 (this week's lab day):** TensorFlow Playground experiments, the 2–2–1 forward pass in NumPy (check ŷ = −1.5), then train scikit-learn's `MLPRegressor` on heating load, compare with linear regression, and watch train vs test error as you change the network size. The lab ends with an **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
-- **HW2 is due Sunday 11:59 pm** on Brightspace.
-- **Next week:** Neural Networks, Part 2 — CNNs for images (crack detection) and sequence models for time series (traffic). HW3 is posted. Short quiz on this week at the start of the Week 6 lecture day.
+- **Second class this week (live demonstration):** *Train Your First Neural Network, Shown Live*. It follows the [Lab 05 — Your First Neural Network](../../labs/lab05-first-neural-network/) notebook: TensorFlow Playground experiments, the 2–2–1 forward pass in NumPy (check ŷ = −1.5), then train scikit-learn's `MLPRegressor` on heating load, compare with linear regression, and watch train vs test error as you change the network size. The class ends with a 10-minute midterm preview. A laptop is optional, and nothing is collected. Lab 05 is optional practice.
+- **HW1 is due Sunday 11:59 pm** on Brightspace.
+- **Next week:** Neural Networks, Part 2 — CNNs for images (crack detection) and sequence models for time series (traffic). HW2 is posted. Short quiz on this week at the start of class 1 of Week 6. Lab 06 is in the second class of Week 6: bring a charged laptop.

@@ -1,6 +1,8 @@
 # Lab 03 — Model Representation and Cost
 
-**Week 3 lab day · about 75 minutes · AI-Assisted** · **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
+**Optional practice · shown live in the second class of Week 3 · about 75 minutes on your own · AI-Assisted**
+
+> **Optional practice.** This lab is shown live in the second class of Week 3. It is not collected or graded. Do it yourself for extra practice: every skill here helps in the graded labs, the homework and the project.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab03-model-and-cost/Lab03_Model_and_Cost.ipynb)
 
@@ -14,11 +16,11 @@ You build the simplest machine-learning model — a straight line, f(x) = w·x +
 4. **The cost landscape** — plot J vs w (a bowl), a 3-D cost surface, and a contour map of J(w, b); find the minimum by **grid search** (trying every point on a grid).
 5. **Check and limits** — compare with `numpy.polyfit`, report MAE and R², and see why a straight line cannot follow Abrams' law (and predicts negative strength outside the data).
 
-There are 7 short `# TODO` cells, self-checks, and written questions. Questions marked 🏠 may be finished after lab; they are still part of the lab.
+There are 7 short `# TODO` cells, self-checks, and written questions. Questions marked 🏠 take longer; do them when you have time.
 
 ## Before the lab
 
-- [ ] Finish Lab 02 (you will use the water–cement ratio column again).
+- [ ] It helps to have looked at Lab 02 (optional practice, shown live in Week 1): you will use the water–cement ratio column again.
 - [ ] Review the Week 3 lecture slides on the model f(x) = w·x + b and the cost function.
 - [ ] Keep the [Python cheat sheet](../../resources/python-cheatsheet.md) open — especially the parts on loops (indentation) and common errors.
 
@@ -28,10 +30,9 @@ There are 7 short `# TODO` cells, self-checks, and written questions. Questions 
 
 ## How it's graded
 
-- **Completion** of the notebook: all TODO cells run, written answers filled in, and the AI-use acknowledgment at the end.
-- **Exit ticket:** 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. If you must leave early, answer them on your own before you submit.
-- **AI-Assisted:** AI help for explanations and debugging is fine; write the AI-use acknowledgment at the end.
-- **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days). The lowest lab score is dropped.
+- **Not collected, not graded.** This lab is optional practice. Nothing is submitted on Brightspace.
+- **Check yourself:** the notebook ends with 3 short questions. Answer them alone, without AI. They are not collected; they tell you whether the main ideas stuck.
+- **AI-Assisted:** AI help for explanations and debugging is fine. You are responsible for every line.
 
 ## Troubleshooting
 
@@ -46,5 +47,5 @@ There are 7 short `# TODO` cells, self-checks, and written questions. Questions 
 
 ## Related
 
-- Lecture: [Week 3 — How Machines Learn, Part 1](../../lectures/week03-how-machines-learn-1/)
-- Previous lab: [Lab 02 — Working with Data](../lab02-working-with-data/) · Next lab: [Lab 04 — Gradient Descent](../lab04-gradient-descent/)
+- Lecture: [Week 3 — How Machines Learn, Part 1](../../lectures/week03-how-machines-learn-1/) (this lab is shown live in the second class of the same week)
+- Previous practice notebook: [Lab 02 — Working with Data](../lab02-working-with-data/) · Next lab in class: [Lab 04 — Gradient Descent](../lab04-gradient-descent/) (Week 4)

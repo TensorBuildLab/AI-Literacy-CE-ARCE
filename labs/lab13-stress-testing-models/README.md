@@ -1,6 +1,8 @@
 # Lab 13 — Stress-Testing Models
 
-**Week 13 lab · about 75 minutes · AI-Assisted** · **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. · Lecture: [Week 13 — Responsible AI](../../lectures/week13-responsible-ai/)
+**Week 13 lab day (the second class of Week 13) · about 75 minutes · AI-Assisted** · **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. · Lecture: [Week 13 — Responsible AI](../../lectures/week13-responsible-ai/)
+
+**In class:** you work on your own laptop, so bring it charged. The instructor and a teaching assistant (TA) are in the room to help.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab13-stress-testing-models/Lab13_Stress_Testing_Models.ipynb)
 
@@ -22,7 +24,7 @@ A model that scores well on its test set can still fail in the field. Today you 
 **Why "low ≤ 5" here and "poor ≤ 4" in Lab 11?** Lab 11's poor target (deck rating ≤ 4) has only 41 rated decks — too few to split into owner or material groups. The audit uses **low deck = rating ≤ 5** (399 decks), the same definition as the Week 13 lecture. Your Lab 13 numbers will differ from the lecture slides because the lab uses cross-validation and a slightly different model; the pattern is the same.
 
 ## Before the lab
-- [ ] Have your Lab 11 notebook handy (numbers for the model card).
+- [ ] Have the Lab 11 notebook handy (numbers for the model card). Lab 11 is optional practice; it was shown at the Week 10 project kickoff.
 - [ ] Skim the Week 13 lecture slides on distribution shift, subgroup error, and the NIST AI RMF.
 - [ ] Bring a charged laptop; sign in to Google so you can save a copy in Drive.
 - [ ] Final-project teams in check-in wave 2: have your data and baseline running.

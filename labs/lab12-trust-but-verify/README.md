@@ -1,6 +1,8 @@
 # Lab 12 — Trust but Verify
 
-**Week 12 lab · about 75 minutes · AI-Assisted** · **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. · Lecture: [Week 12 — AI Tools for Engineers](../../lectures/week12-ai-tools/)
+**Optional practice · shown live in the second class of Week 12 · about 75 minutes on your own · AI-Assisted** · Lecture: [Week 12 — AI Tools for Engineers](../../lectures/week12-ai-tools/)
+
+> **Optional practice.** This lab is shown live in the second class of Week 12. It is not collected or graded. Do it yourself for extra practice: every skill here helps in the graded labs, the homework and the project.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab12-trust-but-verify/Lab12_Trust_but_Verify.ipynb)
 
@@ -29,14 +31,14 @@ AI assistants give fast, confident, nicely formatted answers — and some of the
 ## Before the lab
 - [ ] Review the Week 12 lecture's verification workflow.
 - [ ] Refresh: Manning's equation, the rational method, U·A·ΔT, and the 1.2D + 1.6L load combination (one line each is enough).
-- [ ] Bring a charged laptop; sign in to Google so you can save a copy in Drive.
+- [ ] For the live class, a laptop is optional. To work through the notebook, sign in to Google so you can save a copy in Drive.
 
 ## Data used
 - `osha/osha_1926_subpartP_excavations.txt` — 29 CFR 1926 Subpart P (Excavations), U.S. Government work, from the course [data folder](../../data/). For learning only; use the official eCFR text for real work.
 - The language model `Qwen/Qwen2.5-0.5B-Instruct` from Hugging Face (downloaded automatically; no account or API key needed).
 
 ## How it's graded
-Completion (all cells run, TODOs done, written answers present) + the **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. The rest of the lab is **AI-Assisted** — running the course's small model is part of the lab code, not outside help; if you also use another AI tool, say so in the AI-use acknowledgment in the last cell. Submit the downloaded `.ipynb` on Brightspace by **Sunday 11:59 pm (Arizona time) of this week**. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days).
+Not collected, not graded: this lab is optional practice, and nothing is submitted on Brightspace. The notebook ends with **Check yourself**: 3 short questions you answer alone, without AI. They are not collected; they tell you whether the main ideas stuck. The lab is **AI-Assisted** — running the course's small model is part of the lab code, not outside help. The AI-use acknowledgment in the last cell is good practice for graded work.
 
 ## Troubleshooting
 - **The answers take a long time:** see "Time and speed" above. If Colab disconnects, reconnect and run from the top; Part 1 takes seconds.

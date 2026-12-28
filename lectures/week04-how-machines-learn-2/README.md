@@ -1,6 +1,8 @@
 # Week 4 — How Machines Learn, Part 2: Gradient Descent and Generalization
 
-**Slides:** [PDF](Week04_How-Machines-Learn-2.pdf) · [PowerPoint](Week04_How-Machines-Learn-2.pptx) · **Lab:** [Lab 04 — Gradient Descent](../../labs/lab04-gradient-descent/) · **Homework:** [HW2 — Fit, Measure, Descend](../../homework/hw2-fit-measure-descend/) (posted this week, due end of Week 5)
+- **Class 1 (lecture) — slides:** [PDF](Week04_How-Machines-Learn-2.pdf) · [PowerPoint](Week04_How-Machines-Learn-2.pptx)
+- **Class 2 (lab day):** [Lab 04 — Gradient Descent](../../labs/lab04-gradient-descent/). Bring a charged laptop.
+- **Homework:** [HW1 — Data and Regression](../../homework/hw1-data-and-regression/) (posted in Week 3, due end of Week 5)
 
 ## Learning objectives
 By the end of this week you can:
@@ -63,5 +65,5 @@ By the end of this week you can:
 
 ## Coming up
 - **Lab 04 (this week's lab day):** code gradient descent from scratch, compare learning rates (0.001, 0.01, 0.1, 1.0, and a diverging 1.3), scale features, then use scikit-learn on all 8 concrete inputs with a train/test split. It ends with an **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab.
-- **Homework 2** is posted: Part A (by hand) is AI-Free; Parts B–D are AI-Assisted. **Due end of Week 5, Sunday 11:59 pm** on Brightspace.
-- **Next week:** Neural Networks, Part 1 — from a line to a neuron. The model changes; the recipe (model + cost + gradient descent) does not. Short quiz on this week at the start of the Week 5 lecture day.
+- **HW1 — Data and Regression** (posted in Week 3) is open: Part B (by hand) is AI-Free; the other parts are AI-Assisted. **Due end of Week 5, Sunday 11:59 pm** on Brightspace.
+- **Next week:** Neural Networks, Part 1 — from a line to a neuron. The model changes; the recipe (model + cost + gradient descent) does not. Short quiz on this week at the start of class 1 of Week 5.

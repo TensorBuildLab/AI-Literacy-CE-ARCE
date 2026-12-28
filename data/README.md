@@ -12,13 +12,13 @@ df = pd.read_csv(BASE + "concrete_strength.csv")
 
 | File | Discipline | Rows | What one row is | Used in |
 |---|---|---|---|---|
-| `concrete_strength.csv` | Structures / materials | 1,030 | One concrete mix tested at one age | Weeks 2–5, Labs 02–04 & 10, HW3, HW5, midterm, project starter |
-| `building_energy_efficiency.csv` | Building energy (ARCE) | 768 | One simulated building shape | Weeks 3, 5 & 13, Labs 05 & 13, HW1–HW2 |
-| `concrete_cracks_sample.zip` | Inspection / computer vision | 1,200 images | One 227×227 photo of a concrete surface | Week 6, Labs 01, 06 & 13, HW3 |
+| `concrete_strength.csv` | Structures / materials | 1,030 | One concrete mix tested at one age | Weeks 2–5, Labs 02–04 & 10, HW2–HW3, midterm, project starter |
+| `building_energy_efficiency.csv` | Building energy (ARCE) | 768 | One simulated building shape | Weeks 3, 5 & 13, Labs 05 & 13, HW1 |
+| `concrete_cracks_sample.zip` | Inspection / computer vision | 1,200 images | One 227×227 photo of a concrete surface | Week 6, Labs 01, 06 & 13 |
 | `metro_traffic_volume.csv` | Transportation | 40,575 | One hour of traffic on I‑94 | Week 6, Lab 06 (bonus), projects |
 | `house_energy_hourly.csv` | Building operation (ARCE) | 3,290 | One hour in a low-energy house | Projects |
 | `arizona_bridges_nbi2024.csv` | Infrastructure asset management | 8,573 | One Arizona bridge | Weeks 11 & 13, Labs 11 & 13, projects |
-| `osha/` | Construction safety (text) | 2 documents | OSHA excavation and fall-protection rules | Week 8, Labs 08, 10 & 12, HW4–HW5 |
+| `osha/` | Construction safety (text) | 2 documents | OSHA excavation and fall-protection rules | Week 8, Labs 08, 10 & 12, HW2–HW3 |
 
 ---
 

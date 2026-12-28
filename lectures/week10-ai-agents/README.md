@@ -1,6 +1,9 @@
 # Week 10 — AI Agents: From Answering to Acting
 
-**Slides:** [PDF](Week10_AI-Agents.pdf) · [PowerPoint](Week10_AI-Agents.pptx) · **Lab:** [Lab 10 — Build a Simple Engineering Agent](../../labs/lab10-engineering-agent/) · **Homework:** [HW4 — LLMs Under the Microscope](../../homework/hw4-llms-under-the-microscope/) (due this Sunday) · **Project:** [Final project guide](../../project/) (assigned this week)
+- **Class 1 (lecture) — slides:** [PDF](Week10_AI-Agents.pdf) · [PowerPoint](Week10_AI-Agents.pptx)
+- **Class 2 (workshop):** *Project Kickoff* — slides [PDF](Week10b_Project-Kickoff.pdf) · [PowerPoint](Week10b_Project-Kickoff.pptx) · worked example from the optional-practice notebook [Lab 11 — End-to-End ML Workflow on Arizona Bridges](../../labs/lab11-bridges-end-to-end/)
+- **Homework:** [HW2 — Neural Networks and Language Models](../../homework/hw2-neural-networks-and-llms/) (due this Sunday)
+- **Project:** [Final project guide](../../project/) (assigned this week)
 
 ## Learning objectives
 By the end of this week you can:
@@ -49,7 +52,7 @@ By the end of this week you can:
 - **OWASP Top 10 for LLM Applications — Prompt Injection** — <https://genai.owasp.org/llmrisk/llm01-prompt-injection/> (about 15 minutes). Real attack patterns and defenses.
 
 ### Optional
-- **Hugging Face Agents Course, Unit 1 "Introduction to Agents"** — <https://huggingface.co/learn/agents-course/unit1/introduction> (free; about 1 hour). Tools, the thought–action–observation loop, and how LLMs call tools. Good extra preparation for the lab.
+- **Hugging Face Agents Course, Unit 1 "Introduction to Agents"** — <https://huggingface.co/learn/agents-course/unit1/introduction> (free; about 1 hour). Tools, the thought–action–observation loop, and how LLMs call tools. Good extra preparation for Lab 10 (Week 11).
 - **ReAct paper (Yao et al., 2022)** — <https://arxiv.org/abs/2210.03629> (10 minutes for the abstract and Figure 1). The original "reason + act" idea.
 
 ## Check yourself
@@ -65,6 +68,6 @@ By the end of this week you can:
    <details><summary>Answer</summary>No. A spreadsheet formula or a two-line Python function (multiply by 0.3048) is exact, fast, cheap, and repeatable. Agents are worth their cost only for multi-step tasks whose path is not known in advance.</details>
 
 ## Coming up
-- **Lab 10 (this week's lab day):** build five tools — `convert_units`, `beam_max_moment_and_deflection`, `search_osha`, `predict_concrete_strength`, and `count_doors` (a BIM-style query of a building's door schedule) — then run them in an agent loop, first with a rule-based brain and then with a small LLM that writes JSON tool calls; run six test tasks (one asks how many 90-minute fire-rated doors are on Level 2); add a step limit and a human-approval step. Lab due Sunday 11:59 pm (Arizona time) on Brightspace.
-- **Due Sunday:** HW4, Lab 10, and your project team registration on Brightspace. (The team charter is due next Sunday with the proposal.)
-- **Next week:** a tour of AI across every CE and ARCE sub-discipline, digital twins, and why engineering data is hard. Short quiz on this week at the start of the lecture day. Project proposal and team charter due at the end of Week 11.
+- **Second class this week (workshop):** *Project Kickoff*. The final project is assigned: teams, ideas, and a complete worked example on Arizona bridges. The worked example is the [Lab 11 — End-to-End ML Workflow on Arizona Bridges](../../labs/lab11-bridges-end-to-end/) notebook, which is optional practice and your project template. A laptop is optional, and nothing is collected.
+- **Due Sunday:** HW2 and your project team registration on Brightspace. (The team charter is due next Sunday with the proposal.)
+- **Next week:** a tour of AI across every CE and ARCE sub-discipline, digital twins, and why engineering data is hard. Short quiz on this week at the start of class 1. Lab 10 (Build a Simple Engineering Agent) is in the second class of Week 11: bring a charged laptop. Project proposal and team charter due at the end of Week 11.

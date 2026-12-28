@@ -1,10 +1,12 @@
 # Lab 04 — Gradient Descent
 
-**Week 4 lab day · about 75 minutes · AI-Assisted** · **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
+**Week 4 lab day (the second class of Week 4) · about 75 minutes · AI-Assisted** · **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
+
+**In class:** you work on your own laptop, so bring it charged. The instructor and a teaching assistant (TA) are in the room to help.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab04-gradient-descent/Lab04_Gradient_Descent.ipynb)
 
-Grid search worked for two numbers, but it cannot work for many. Today you write **gradient descent**: start somewhere, find which way is downhill, take a step, and repeat. The same method trains neural networks and large language models. Then you fit a model with all 8 concrete inputs in **scikit-learn** and test it fairly, on mixes it has never seen.
+Grid search (shown live in Week 3, from Lab 03) worked for two numbers, but it cannot work for many. Today you write **gradient descent**: start somewhere, find which way is downhill, take a step, and repeat. The same method trains neural networks and large language models. Then you fit a model with all 8 concrete inputs in **scikit-learn** and test it fairly, on mixes it has never seen.
 
 ## What you'll do
 
@@ -18,7 +20,7 @@ There are 8 short `# TODO` cells, self-checks, and written questions. Questions 
 
 ## Before the lab
 
-- [ ] Finish Lab 03. You will use `predict` and `compute_cost` again (they are provided at the top).
+- [ ] Look back at Lab 03, which was shown live in the second class of Week 3. It is optional practice, and working through it yourself helps. You will use `predict` and `compute_cost` again (they are provided at the top).
 - [ ] Review the Week 4 lecture slides on the gradient formulas and the update rule.
 - [ ] Keep the [Python cheat sheet](../../resources/python-cheatsheet.md) open — the parts on loops and functions help most today.
 
@@ -46,5 +48,5 @@ There are 8 short `# TODO` cells, self-checks, and written questions. Questions 
 ## Related
 
 - Lecture: [Week 4 — How Machines Learn, Part 2](../../lectures/week04-how-machines-learn-2/)
-- Previous lab: [Lab 03 — Model Representation and Cost](../lab03-model-and-cost/)
-- Homework: [HW2 — Fit, Measure, Descend](../../homework/hw2-fit-measure-descend/) repeats this method on building heating loads.
+- Before this lab: [Lab 03 — Model Representation and Cost](../lab03-model-and-cost/) (optional practice, shown live in the second class of Week 3)
+- Homework: [HW1 — Data and Regression](../../homework/hw1-data-and-regression/) repeats this method on building heating loads.

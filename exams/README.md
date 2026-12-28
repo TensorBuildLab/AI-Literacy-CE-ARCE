@@ -1,6 +1,6 @@
 # Midterm Exam — Study Guide
 
-**When:** Week 7, lab day (75 minutes) · **Covers:** Weeks 1–6 · **AI-Free, closed book**
+**When:** Week 7, second class (75 minutes) · **Covers:** Weeks 1–6 · **AI-Free, closed book**
 **Provided:** the [formula sheet](formula-sheet.md) · **Bring:** pencil and any non-graphing, non-programmable calculator (no phones, laptops, smartwatches, or AI tools)
 
 ## Format (100 points)
@@ -15,7 +15,7 @@ The exam rewards **understanding** — explaining *why* — more than memorizing
 ## Practice
 - **[Practice midterm](practice-midterm.md)** — same format, different numbers. Do it timed (75 min), then check the **[solutions](practice-midterm-solutions.md)**.
 - Redo the **Check yourself** questions at the bottom of each week's lecture page (Weeks 1–6).
-- Re-run the key cells in Labs 03–06 and explain each output out loud.
+- Run the key cells in Labs 03–06 and explain each output out loud. (You did Labs 04 and 06 in class. Labs 03 and 05 were shown live and are optional practice.)
 
 ## Checklist: you should be able to…
 

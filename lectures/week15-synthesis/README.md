@@ -1,6 +1,8 @@
 # Week 15 — Synthesis: The Big Picture, Revisited
 
-**Slides:** [PDF](Week15_Synthesis.pdf) · [PowerPoint](Week15_Synthesis.pptx) · **Lab:** [Lab 15 — Project Dry Runs](../../labs/lab15-project-dry-runs/) · **Homework:** none — focus on your [final project](../../project/)
+- **Class 1 (lecture) — slides:** [PDF](Week15_Synthesis.pdf) · [PowerPoint](Week15_Synthesis.pptx)
+- **Class 2 (lab day):** [Lab 15 — Project Dry Runs](../../labs/lab15-project-dry-runs/)
+- **Homework:** none — focus on your [final project](../../project/)
 
 ## Learning objectives
 

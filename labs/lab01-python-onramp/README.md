@@ -1,6 +1,8 @@
 # Lab 01 — Python On-Ramp
 
-**Week 1 lab day · about 75 minutes · AI-Assisted** (exit ticket is AI-Free) · **Due:** Sunday 11:59 pm (Arizona time) of Week 1, on Brightspace
+**Week 2 lab day (the second class of Week 2) · about 75 minutes · AI-Assisted** (exit ticket is AI-Free) · **Due:** Sunday 11:59 pm (Arizona time) of Week 2, on Brightspace
+
+**In class:** this is the first lab of the course. It comes after the Week 2 lecture, and after the live demonstration of Colab and Python in the second class of Week 1. You work on your own laptop, so bring it charged. The instructor and a teaching assistant (TA) are in the room to help.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab01-python-onramp/Lab01_Python_OnRamp.ipynb)
 Notebook: [`Lab01_Python_OnRamp.ipynb`](Lab01_Python_OnRamp.ipynb)
@@ -22,7 +24,7 @@ No coding experience is needed.
 `concrete_cracks_sample.zip` — 1,200 photos of concrete surfaces (600 with cracks, 600 without), CC BY 4.0. Details in [`data/README.md`](../../data/README.md). The notebook downloads it for you.
 
 ## How it is graded
-Completion (all `# TODO` cells done and the notebook runs) + the **exit ticket** — three short questions you answer alone, without AI, in the last 10 minutes of lab. Submit the `.ipynb` file on Brightspace by **Sunday 11:59 pm** of Week 1. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days).
+Completion (all `# TODO` cells done and the notebook runs) + the **exit ticket** — three short questions you answer alone, without AI, in the last 10 minutes of lab. Submit the `.ipynb` file on Brightspace by **Sunday 11:59 pm** of Week 2. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days).
 
 ## Troubleshooting
 - **"NameError: name ... is not defined"** — run the cells above it first (or **Runtime → Run before**).

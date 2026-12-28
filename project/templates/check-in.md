@@ -1,6 +1,6 @@
 # Progress Check-in (Week 12 or Week 13)
 
-**When:** a ~5-minute conversation with the instructor or TA at your laptop — **wave A:** last 25 minutes of the Week 12 lab · **wave B:** during the Week 13 lab (the wave list is posted by Sunday of Week 11) · **Upload:** this form (PDF or Markdown) + a link to your notebook on Brightspace **before your check-in lab starts** (Arizona time) · **Weight:** 10% of the project (20 points; see the [check-in rubric](../rubrics.md#2-progress-check-in--20-points)) · **AI-Assisted**
+**When:** a ~5-minute conversation with the instructor or TA at your laptop — **wave A:** last 25 minutes of the second class of Week 12 · **wave B:** during the Week 13 lab (the wave list is posted by Sunday of Week 11) · **Upload:** this form (PDF or Markdown) + a link to your notebook on Brightspace **before your check-in class starts** (Arizona time) · **Weight:** 10% of the project (20 points; see the [check-in rubric](../rubrics.md#2-progress-check-in--20-points)) · **AI-Assisted**
 
 **Minimum requirement:** your **data loads** and your **baseline runs** in the notebook, with a number in real units. A first version of your main method is a bonus, not a requirement. The requirement is the same in both waves.
 

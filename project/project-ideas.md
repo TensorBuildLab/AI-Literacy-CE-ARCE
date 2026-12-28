@@ -254,4 +254,4 @@ Your own idea is welcome. Before the proposal, check it against these five quest
 4. **Does it fit?** Free Colab, about five weeks, three or four people. A small, finished project is better than a big, broken one.
 5. **Is there something to verify and something to worry about?** If there is no way to check results and no way for things to go wrong, it is probably not an engineering problem.
 
-Bring the idea to the instructor in the Week 10 or 11 lab, or to office hours, before the proposal is due (Sunday of Week 11).
+Bring the idea to the instructor in the second class of Week 10 or Week 11, or to office hours, before the proposal is due (Sunday of Week 11).

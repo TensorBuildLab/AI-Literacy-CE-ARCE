@@ -5,7 +5,7 @@
 > **What to hand in, when, and points** (all times are Arizona time, on Brightspace)
 > 1. **Team registration** — Sunday of Week 10, 11:59 pm · required, 0 points
 > 2. **Proposal canvas + team charter** — Sunday of Week 11, 11:59 pm · 20 points
-> 3. **Check-in form + notebook link** — before your check-in lab starts (Week 12 lab = wave A, Week 13 lab = wave B) · 20 points
+> 3. **Check-in form + notebook link** — before your check-in class starts (second class of Week 12 = wave A, Week 13 lab = wave B) · 20 points
 > 4. **Dry-run slides** — before the Week 15 lab starts; feedback forms in the lab · 10 points
 > 5. **Week 16:** slides before your presentation session · presentation 60 points · notebook + report + AI-use statement 70 points · reflection + peer evaluation 20 points (deadline posted on Brightspace)
 
@@ -110,7 +110,7 @@ Design a fair experiment that measures how well an AI tool does an engineering t
 
 Your proposal, notebook, report, and presentation must all cover these. The rubrics grade each one.
 
-| Element | What it means | Where you practiced it |
+| Element | What it means | Where you saw or practiced it |
 |---|---|---|
 | **Problem statement and users** | The question, who would use the answer, and what decision it supports. | Lab 11 engineering memo |
 | **Data and its limits** | Source, license, size, what one row/image/document is, units, and what the data does *not* represent (region, years, building types, missing values, bias). | Labs 02, 11 |
@@ -139,7 +139,7 @@ The project is **25% of your course grade**. Inside the project, the milestones 
 |---|---|---|---|---|
 | Team formation (registration) | Sunday of Week 10, 11:59 pm | – | – | Team |
 | Proposal (project canvas, 2 pages) + team charter | Sunday of Week 11, 11:59 pm | 10% | 20 | Team |
-| Progress check-in (data + baseline running) | Week 12 lab (wave A) or Week 13 lab (wave B) | 10% | 20 | Team |
+| Progress check-in (data + baseline running) | Second class of Week 12 (wave A) or Week 13 lab (wave B) | 10% | 20 | Team |
 | Dry run + peer feedback | Week 15 lab | 5% | 10 | Team + individual |
 | Final presentation | Week 16 (final-exam period) | 30% | 60 | Team |
 | Final notebook + report (≤ 6 pages) | Week 16 | 35% | 70 | Team |
@@ -150,15 +150,15 @@ The project is **25% of your course grade**. Inside the project, the milestones 
 
 | Week | What happens | What you hand in |
 |---|---|---|
-| **10** | Project assigned. Read this guide and the ideas list. Form a team. | Team registration (Sunday of Week 10) |
-| **11** | Lab 11 (Arizona bridges) is a full worked example of the project workflow — use it as a model. The instructor posts the **check-in wave list** (A or B). | [Proposal canvas](templates/proposal-canvas.md) (2 pages, PDF) + [team charter](templates/team-charter.md) (Sunday of Week 11) |
-| **12** | Proposal feedback returned (wave A teams first, by the Week 12 lecture day). Load your data and build the baseline. **Wave A check-ins** in the last 25 minutes of the Week 12 lab. | Wave A: [check-in form](templates/check-in.md) + notebook link, before the Week 12 lab starts |
+| **10** | Project assigned at the project kickoff (the second class of Week 10). Read this guide and the ideas list. Form a team. | Team registration (Sunday of Week 10) |
+| **11** | Lab 11 (Arizona bridges), shown at the Week 10 kickoff, is a full worked example of the project workflow — use it as a model. The instructor posts the **check-in wave list** (A or B). | [Proposal canvas](templates/proposal-canvas.md) (2 pages, PDF) + [team charter](templates/team-charter.md) (Sunday of Week 11) |
+| **12** | Proposal feedback returned (wave A teams first, by class 1 of Week 12). Load your data and build the baseline. **Wave A check-ins** in the last 25 minutes of the second class of Week 12. | Wave A: [check-in form](templates/check-in.md) + notebook link, before the second class of Week 12 starts |
 | **13** | **Wave B check-ins** during the Week 13 lab. The **Week 16 presentation schedule** is posted. | Wave B: check-in form + notebook link, before the Week 13 lab starts |
-| **14** | Lab 14: policy workshop, then a project work session with instructor check-ins. | – |
+| **14** | AI Policy Workshop in the second class (the Lab 14 activity). The Lab 14 notebook ends with a project checklist for your team to work through on its own time. | – |
 | **15** | Lab 15: 5-minute **dry run** (a practice talk) with structured peer feedback ([Lab 15 page](../labs/lab15-project-dry-runs/)). | Draft slides (PDF) before the Week 15 lab starts; peer-feedback forms in the lab |
 | **16** | Final presentations: 10 minutes + 3–5 minutes of questions. | Slides before your session; notebook, report, AI-use statement (team); reflection + peer evaluation (individual) |
 
-**Check-in waves.** Each check-in is a ~5-minute conversation with the instructor or TA at your laptop. Half the teams check in during the last 25 minutes of the Week 12 lab (wave A); the rest during the Week 13 lab (wave B). The wave list is posted by Sunday of Week 11. Two teams may swap waves if both agree — tell the instructor. The requirement is the same in both waves: **your data loads and your baseline runs.**
+**Check-in waves.** Each check-in is a ~5-minute conversation with the instructor or TA at your laptop. Half the teams check in during the last 25 minutes of the second class of Week 12 (wave A); the rest during the Week 13 lab (wave B). The wave list is posted by Sunday of Week 11. Two teams may swap waves if both agree — tell the instructor. The requirement is the same in both waves: **your data loads and your baseline runs.**
 
 **Presentation schedule.** One 2-hour final-exam slot fits **up to 8 teams** at 10 minutes + 3–5 minutes of questions + changeover. With more than 8 teams, the class uses **two parallel rooms** (instructor + TA) or **8-minute talks**. The schedule (room, order, and talk length) is posted on Brightspace **by the end of Week 13**, so you can plan around work and other exams.
 
@@ -171,7 +171,7 @@ The project is **25% of your course grade**. Inside the project, the milestones 
 | Team registration | Brightspace form | Sunday of Week 10, 11:59 pm | Names of all members. |
 | Team charter | PDF or Markdown | Sunday of Week 11, 11:59 pm (with the proposal) | Graded inside the proposal rubric. |
 | Proposal canvas | PDF, ≤ 2 pages | Sunday of Week 11, 11:59 pm | Use the [canvas template](templates/proposal-canvas.md). |
-| Check-in form | PDF or Markdown + a link to your notebook | Before your check-in lab starts (Week 12 or 13) | Use the [check-in template](templates/check-in.md). Data loads and baseline runs. |
+| Check-in form | PDF or Markdown + a link to your notebook | Before your check-in class starts (Week 12 or 13) | Use the [check-in template](templates/check-in.md). Data loads and baseline runs. |
 | Dry-run slides | Draft slides (PDF) | Before the Week 15 lab starts | Graded on readiness, not polish. |
 | Peer-feedback forms | Paper or Brightspace form | In the Week 15 lab | Each student completes forms for the two teams they are assigned in Lab 15. |
 | **Final slides** | PDF (and .pptx/Google Slides link if you like) | Before your Week 16 session starts | See the [presentation guide](templates/presentation-guide.md). |
@@ -214,7 +214,7 @@ The course uses one data-classification scheme: **Public / Internal / Confidenti
 
 ### Late work and missed sessions
 - **Project milestones:** no grace days; −10% per day late; not accepted after 3 days (see the syllabus late-work table).
-- **Missed in-lab events** (your check-in, the Week 15 dry run): if your absence is excused, reschedule with the instructor within one week; otherwise those points are lost.
+- **Missed in-class events** (your check-in, the Week 15 dry run): if your absence is excused, reschedule with the instructor within one week; otherwise those points are lost.
 - **Final presentation:** it happens in your scheduled slot. In an emergency, contact the instructor as soon as you can.
 
 ### Other rules

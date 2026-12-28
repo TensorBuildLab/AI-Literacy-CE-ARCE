@@ -8,9 +8,9 @@ Instructor: Dr. Liang Zhang · liangzhang1@arizona.edu · Civil Engineering 220F
 [![Runs in Google Colab](https://img.shields.io/badge/labs-run%20in%20Google%20Colab-AB0520?logo=googlecolab&logoColor=white)](resources/colab-setup.md)
 
 An undergraduate course that teaches engineers how AI works, how to use it well, how to **verify** it, and how to
-use it responsibly. Every week pairs a lecture with a hands-on Python lab on real civil and architectural
-engineering data: concrete mixes, building energy, crack photos, traffic, Arizona bridges, and construction-safety
-rules. **No programming experience is needed.**
+use it responsibly. Lectures alternate with live demonstrations and hands-on Python labs on real civil and
+architectural engineering data: concrete mixes, building energy, crack photos, traffic, Arizona bridges, and
+construction-safety rules. **No programming experience is needed.**
 
 This repository is the course home. It holds every slide deck, lab notebook, homework assignment, project guide,
 and dataset. Submissions, quizzes, and grades are on **[Brightspace (D2L)](https://d2l.arizona.edu)**.
@@ -23,9 +23,9 @@ and dataset. Submissions, quizzes, and grades are on **[Brightspace (D2L)](https
 | Item | Details |
 |---|---|
 | **Who it is for** | Sophomore civil engineering (CE) and architectural engineering (ARCE) students. No prerequisites. |
-| **Format** | 16 weeks, two 75-minute meetings per week: a **lecture day** and a **lab day** |
+| **Format** | 16 weeks, two 75-minute classes per week. Every two weeks: **three lectures, then one lab day** (bring a laptop; the instructor and a teaching assistant help) |
 | **Tools** | Python in Google Colab: free, runs in a web browser, nothing to install. Labs run small open-source models, with no API keys. |
-| **Materials** | 14 slide decks with speaker notes · 12 guided labs · 5 homework assignments · a team project · a midterm study pack · 6 engineering datasets |
+| **Materials** | 20 slide decks with a full speaking script (14 lectures and 6 live classes) · 6 graded labs and 6 practice notebooks · 3 homework assignments · a team project · a midterm study pack · 6 engineering datasets |
 | **Assessment** | Labs 25% · homework 20% · midterm 20% · final project 25% · participation and quizzes 10% |
 | **Accreditation** | 8 course learning outcomes, each mapped to ABET student outcomes ([table in the syllabus](syllabus/README.md#expected-learning-outcomes-undergraduate)) |
 
@@ -48,40 +48,46 @@ By the end of the course, students can:
 2. Set up **Google Colab** before the first lab: **[Colab setup guide](resources/colab-setup.md)**.
 3. Read the **[AI-use guide](resources/ai-use-guide.md)**. Every assignment is labeled AI-Free, AI-Assisted, or AI-Required.
 4. Keep the **[Python cheat sheet](resources/python-cheatsheet.md)** and the **[glossary](resources/glossary.md)** open during labs.
-5. Bookmark this page. Each week: slides → lab → homework, all linked in the schedule below.
+5. Bookmark this page. Slides, labs and homework are all linked in the schedule below.
 
-### How a week works
+### How two weeks work
 
-| Lecture day (75 min) | Lab day (75 min) | Between classes |
+| Lectures (three of every four classes) | Lab day (every other week) | Between classes |
 |---|---|---|
-| Short quiz on last week · lecture with CE/ARCE examples · activities | Guided Colab notebook (bring a laptop) · **exit ticket**: 3 short questions you answer alone, without AI, in the last 10 minutes | Short reading · finish the lab (due Sunday) · homework (about every two weeks) · project (from Week 10) |
+| Short quiz on last week at the start of each week · lecture with CE/ARCE examples · activities · in odd weeks, the second class is a **live class**: Dr. Zhang works through an example in Python on the screen | Guided Colab notebook on your own laptop · the instructor and a teaching assistant help · **exit ticket**: 3 short questions you answer alone, without AI, in the last 10 minutes | Short reading · finish the lab (due Sunday) · homework (three assignments, about one every four weeks) · project (from Week 10) |
 
 ## Schedule
 
-Click the **lecture** title for slides, readings, and self-check questions. Click the **lab** name, then the **Open in Colab** button. Everything in the last column is due **Sunday 11:59 pm (Arizona time)** at the end of that week unless it says otherwise. Late work: see the [syllabus late-work table](syllabus/README.md#assignments-scheduledue-dates) (two grace days per semester, then −10% per day, up to 3 days).
+Click the **lecture** title for slides, readings, and self-check questions. On a lab day, click the **lab** name, then the **Open in Colab** button. Labs and homework are due **Sunday 11:59 pm (Arizona time)** at the end of their week. Late work: see the [syllabus late-work table](syllabus/README.md#assignments-scheduledue-dates) (two grace days per semester, then −10% per day, up to 3 days).
 
-| Wk | Lecture day | Lab day | Due / notes |
-|---|---|---|---|
-| 1 | [What AI Is (and Isn't)](lectures/week01-what-is-ai/) | [Lab 01 — Python On-Ramp](labs/lab01-python-onramp/) | Lab 01 · pre-course survey (Brightspace) |
-| 2 | [Zooming In: ML, Deep Learning, and Generative AI](lectures/week02-ml-dl-genai/) | [Lab 02 — Working with Data](labs/lab02-working-with-data/) | Quiz on Wk 1 (lecture day) · Lab 02 · [HW1](homework/hw1-ai-or-not/) posted |
-| 3 | [How Machines Learn 1: Linear Regression and Cost](lectures/week03-how-machines-learn-1/) | [Lab 03 — Model and Cost](labs/lab03-model-and-cost/) | Quiz on Wk 2 · Lab 03 · **HW1 due** |
-| 4 | [How Machines Learn 2: Gradient Descent](lectures/week04-how-machines-learn-2/) | [Lab 04 — Gradient Descent](labs/lab04-gradient-descent/) | Quiz on Wk 3 · Lab 04 · [HW2](homework/hw2-fit-measure-descend/) posted |
-| 5 | [Neural Networks 1: Neurons, Layers, Training](lectures/week05-neural-networks-1/) | [Lab 05 — Your First Neural Network](labs/lab05-first-neural-network/) | Quiz on Wk 4 · Lab 05 · **HW2 due** |
-| 6 | [Neural Networks 2: CNNs and Sequence Models](lectures/week06-neural-networks-2/) | [Lab 06 — Crack Detection with a CNN](labs/lab06-cnn-crack-detection/) | Quiz on Wk 5 · Lab 06 · [HW3](homework/hw3-neural-networks/) posted |
-| 7 | [Generative AI 1: How LLMs Work](lectures/week07-generative-ai-1/) | **Midterm exam** (Weeks 1–6) — [study guide](exams/) | Quiz on Wk 6 (lecture day) · **midterm (lab day)** |
-| 8 | [Generative AI 2: Prompting, RAG, Images](lectures/week08-generative-ai-2/) | [Lab 08 — Inside an LLM, and RAG](labs/lab08-inside-llms-and-rag/) | Quiz on Wk 7 · Lab 08 · **HW3 due** · [HW4](homework/hw4-llms-under-the-microscope/) posted · mid-semester survey |
-| 9 | *Spring break* | | |
-| 10 | [AI Agents](lectures/week10-ai-agents/) | [Lab 10 — Build an Engineering Agent](labs/lab10-engineering-agent/) | Quiz on Wk 8 · Lab 10 · **HW4 due** · [**Project**](project/) assigned · **team registration due** |
-| 11 | [AI Across CE and ARCE](lectures/week11-ai-across-ce-arce/) | [Lab 11 — Arizona Bridges, End to End](labs/lab11-bridges-end-to-end/) | Quiz on Wk 10 · Lab 11 · **project proposal + team charter due** |
-| 12 | [AI Tools for Engineers](lectures/week12-ai-tools/) | [Lab 12 — Trust but Verify](labs/lab12-trust-but-verify/) · project check-ins, wave 1 | Quiz on Wk 11 · Lab 12 · [HW5](homework/hw5-responsible-ai-in-practice/) posted · check-in form due before your check-in |
-| 13 | [Responsible AI](lectures/week13-responsible-ai/) | [Lab 13 — Stress-Testing Models](labs/lab13-stress-testing-models/) · project check-ins, wave 2 | Quiz on Wk 12 · Lab 13 |
-| 14 | [AI Policy, Ethics, and Professional Practice](lectures/week14-ai-policy-ethics/) | [Lab 14 — AI Policy Workshop](labs/lab14-policy-workshop/) | Quiz on Wk 13 · Lab 14 · **HW5 due** |
-| 15 | [Synthesis: The Big Picture, Revisited](lectures/week15-synthesis/) | [Lab 15 — Project Dry Runs](labs/lab15-project-dry-runs/) (5-minute practice talks) | Quiz on Wk 14 · **dry-run slides due before lab** · course evaluations |
-| 16 | **Final project presentations** (final exam period) | | **Final notebook, report, AI-use statement, reflection, peer evaluation** |
+<!-- schedule:start (built by build_indexes.py; do not edit by hand) -->
+
+| Wk | Class 1: lecture | Class 2 |
+|---|---|---|
+| 1 | [What AI Is (and Isn't)](lectures/week01-what-is-ai/) | **Live class:** Python and Engineering Data, Shown Live · [PDF](lectures/week01-what-is-ai/Week01b_Python-and-Data-Live.pdf) · [PowerPoint](lectures/week01-what-is-ai/Week01b_Python-and-Data-Live.pptx)<br>Practice notebook: [Lab 02 — Working with Data](labs/lab02-working-with-data/) |
+| 2 | [Zooming In: Machine Learning, Deep Learning, and Generative AI](lectures/week02-ml-dl-genai/) | **Lab day:** [Lab 01 — Python On-Ramp](labs/lab01-python-onramp/) |
+| 3 | [How Machines Learn, Part 1: Linear regression and the cost function](lectures/week03-how-machines-learn-1/) | **Live class:** Fit a Line and Measure the Error, Shown Live · [PDF](lectures/week03-how-machines-learn-1/Week03b_Fit-a-Line-Live.pdf) · [PowerPoint](lectures/week03-how-machines-learn-1/Week03b_Fit-a-Line-Live.pptx)<br>Practice notebook: [Lab 03 — Model Representation and Cost](labs/lab03-model-and-cost/) |
+| 4 | [How Machines Learn, Part 2: Gradient descent and generalization](lectures/week04-how-machines-learn-2/) | **Lab day:** [Lab 04 — Gradient Descent](labs/lab04-gradient-descent/) |
+| 5 | [Neural Networks, Part 1: Neurons, layers, and training](lectures/week05-neural-networks-1/) | **Live class:** Train Your First Neural Network, Shown Live · [PDF](lectures/week05-neural-networks-1/Week05b_Train-a-Network-Live.pdf) · [PowerPoint](lectures/week05-neural-networks-1/Week05b_Train-a-Network-Live.pptx)<br>Practice notebook: [Lab 05 — Your First Neural Network](labs/lab05-first-neural-network/) |
+| 6 | [Neural Networks, Part 2: Seeing and remembering: CNNs and sequence models](lectures/week06-neural-networks-2/) | **Lab day:** [Lab 06 — Crack Detection with a CNN](labs/lab06-cnn-crack-detection/) |
+| 7 | [Generative AI, Part 1: How large language models work](lectures/week07-generative-ai-1/) | **Midterm exam** (Weeks 1–6) · [study guide](exams/) |
+| 8 | [Generative AI, Part 2: Prompting, retrieval, and images](lectures/week08-generative-ai-2/) | **Lab day:** [Lab 08 — Inside an LLM, and RAG](labs/lab08-inside-llms-and-rag/) |
+| 9 | *Spring break* | |
+| 10 | [AI Agents](lectures/week10-ai-agents/) | **Live class:** Project Kickoff · [PDF](lectures/week10-ai-agents/Week10b_Project-Kickoff.pdf) · [PowerPoint](lectures/week10-ai-agents/Week10b_Project-Kickoff.pptx)<br>Practice notebook: [Lab 11 — End-to-End ML Workflow on Arizona Bridges](labs/lab11-bridges-end-to-end/) |
+| 11 | [AI Across Civil and Architectural Engineering](lectures/week11-ai-across-ce-arce/) | **Lab day:** [Lab 10 — Build a Simple Engineering Agent](labs/lab10-engineering-agent/) |
+| 12 | [AI Tools for Engineers](lectures/week12-ai-tools/) | **Live class:** Trust but Verify, Together · [PDF](lectures/week12-ai-tools/Week12b_Trust-but-Verify-Together.pdf) · [PowerPoint](lectures/week12-ai-tools/Week12b_Trust-but-Verify-Together.pptx)<br>Practice notebook: [Lab 12 — Trust but Verify](labs/lab12-trust-but-verify/) |
+| 13 | [Responsible AI](lectures/week13-responsible-ai/) | **Lab day:** [Lab 13 — Stress-Testing Models](labs/lab13-stress-testing-models/) |
+| 14 | [AI Policy, Ethics, and Professional Practice](lectures/week14-ai-policy-ethics/) | **Live class:** AI Policy Workshop · [PDF](lectures/week14-ai-policy-ethics/Week14b_AI-Policy-Workshop.pdf) · [PowerPoint](lectures/week14-ai-policy-ethics/Week14b_AI-Policy-Workshop.pptx)<br>Practice notebook: [Lab 14 — AI Policy Workshop](labs/lab14-policy-workshop/) |
+| 15 | [Synthesis: The Big Picture, Revisited](lectures/week15-synthesis/) | **Lab day:** [Lab 15 — Project Dry Runs](labs/lab15-project-dry-runs/) |
+| 16 | **Final project presentations** (final exam period) · [project guide](project/) | |
+
+**Homework:** [HW1](homework/hw1-data-and-regression/) due at the end of Week 5 · [HW2](homework/hw2-neural-networks-and-llms/) due at the end of Week 10 · [HW3](homework/hw3-responsible-ai-in-practice/) due at the end of Week 14.
+
+<!-- schedule:end -->
 
 ## Grading at a glance
 
-| Labs (12, lowest dropped) | Homework (5, lowest dropped) | Midterm | Final project | Participation & quizzes |
+| Labs (6, lowest dropped) | Homework (3, lowest dropped) | Midterm | Final project | Participation & quizzes |
 |---|---|---|---|---|
 | 25% | 20% | 20% | 25% | 10% |
 
@@ -90,8 +96,8 @@ Click the **lecture** title for slides, readings, and self-check questions. Clic
 | Folder | Contents |
 |---|---|
 | [`syllabus/`](syllabus/) | Syllabus (web, Word, PDF) |
-| [`lectures/`](lectures/) | One folder per week: slides (PDF + PowerPoint), objectives, key terms, readings, self-check questions |
-| [`labs/`](labs/) | One folder per lab: Colab notebook + instructions |
+| [`lectures/`](lectures/) | One folder per week: slides for the lecture and the live class (PDF + PowerPoint), objectives, key terms, readings, self-check questions |
+| [`labs/`](labs/) | One folder per lab: Colab notebook + instructions (six done in class, six for practice) |
 | [`homework/`](homework/) | Homework handouts and starter notebooks |
 | [`project/`](project/) | Final project guide, ideas, templates, rubrics, starter notebook |
 | [`exams/`](exams/) | Midterm study guide, practice exam, formula sheet |
@@ -108,7 +114,7 @@ Click the **lecture** title for slides, readings, and self-check questions. Clic
 ## For instructors
 
 You are welcome to reuse and adapt these materials for teaching under the license below. The slides are generated
-in the University of Arizona template and include speaker notes for every slide. Solutions, answer keys, quizzes,
+in the University of Arizona template and include a full speaking script with a time for every slide. Solutions, answer keys, quizzes,
 and exams are not posted here. If you would like to adopt or adapt the course, contact Dr. Zhang.
 
 ## License and citation

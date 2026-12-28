@@ -5,7 +5,7 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 ## Week 1 — [What AI Is (and Isn't)](../lectures/week01-what-is-ai/)
 
 - **Elements of AI, Chapter 1 "What is AI?"** — <https://www.elementsofai.com/> (free; about 1 hour). It matches this week's definitions and the autonomy/adaptivity idea.
-- **Google Colab: "Welcome to Colaboratory"** — <https://colab.research.google.com/> (10 minutes). Sign in with a Google account before the lab.
+- **Google Colab: "Welcome to Colaboratory"** — <https://colab.research.google.com/> (10 minutes). Sign in with a Google account before Lab 01 (Week 2).
 
 ## Week 2 — [Zooming In: Machine Learning, Deep Learning, and Generative AI](../lectures/week02-ml-dl-genai/)
 
@@ -40,11 +40,11 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 ## Week 5 — [Neural Networks, Part 1](../lectures/week05-neural-networks-1/)
 
 **Required (≈ 30 min total)**
-- **3Blue1Brown: "But what is a neural network?" (Deep learning, chapter 1)** — <https://www.youtube.com/watch?v=aircAruvnKk> (video, about 19 minutes). Neurons, layers, weights, and biases, clearly animated. Watch before the lab.
+- **3Blue1Brown: "But what is a neural network?" (Deep learning, chapter 1)** — <https://www.youtube.com/watch?v=aircAruvnKk> (video, about 19 minutes). Neurons, layers, weights, and biases, clearly animated. Watch before the second class this week.
 - **TensorFlow Playground** — <https://playground.tensorflow.org> (about 10 minutes: try the spiral data with different numbers of layers and neurons).
 
 **Optional**
-- **3Blue1Brown: "Backpropagation, intuitively" (chapter 3)** — <https://www.youtube.com/watch?v=Ilg3gGewQ5U> (video, about 13 minutes). The "passing blame backward" idea in pictures; helpful for HW3.
+- **3Blue1Brown: "Backpropagation, intuitively" (chapter 3)** — <https://www.youtube.com/watch?v=Ilg3gGewQ5U> (video, about 13 minutes). The "passing blame backward" idea in pictures; helpful for HW2.
 - **Google ML Crash Course: "Neural networks" module** — <https://developers.google.com/machine-learning/crash-course/neural-networks> (about 1 hour, with interactive exercises on nodes, hidden layers, and activation functions).
 
 ## Week 6 — [Neural Networks, Part 2](../lectures/week06-neural-networks-2/)
@@ -59,11 +59,11 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 
 ## Week 7 — [Generative AI, Part 1](../lectures/week07-generative-ai-1/)
 
-**Required (≈ 8 min total)** — it is midterm week and HW3 is open, so only one short item is required:
+**Required (≈ 8 min total)** — it is midterm week and HW2 is open, so only one short item is required:
 
 - **3Blue1Brown — [Large Language Models explained briefly](https://www.youtube.com/watch?v=LPZh9BOjkQs)** (≈ 8 min). The whole lecture in one short video.
 
-**Optional** (good for HW4, or for the week after the exam):
+**Optional** (good for HW2 Part 2, or for the week after the exam):
 
 - **3Blue1Brown — [Transformers, the tech behind LLMs (Deep Learning Ch. 5)](https://www.youtube.com/watch?v=wjZofJX0v4M)** and **[Attention in transformers (Ch. 6)](https://www.youtube.com/watch?v=eMlx5fFNoYc)** (≈ 27 min each). Visual intuition for embeddings, attention, and temperature.
 - **Jay Alammar — [The Illustrated Transformer](https://jalammar.github.io/illustrated-transformer/)** (≈ 30 min read). Step-by-step diagrams; skim the matrix parts if they get heavy.
@@ -71,14 +71,14 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 
 ## Week 8 — [Generative AI, Part 2](../lectures/week08-generative-ai-2/)
 
-**Required (≈ 30 min total)** — HW3 is due this week, so the list is short:
+**Required (≈ 30 min total)** — HW2 is open, so the list is short:
 
 - **DAIR.AI Prompt Engineering Guide — [Introduction](https://www.promptingguide.ai/introduction)** and **[Few-shot prompting](https://www.promptingguide.ai/techniques/fewshot)** (≈ 20 min). Free, vendor-neutral.
 - **DAIR.AI — [Retrieval Augmented Generation (RAG)](https://www.promptingguide.ai/techniques/rag)** (≈ 10 min). A short overview of the pipeline you build in Lab 08.
 
 **Optional:**
 
-- **3Blue1Brown — [Transformers (Deep Learning Ch. 5)](https://www.youtube.com/watch?v=wjZofJX0v4M)** and **[Attention in transformers (Ch. 6)](https://www.youtube.com/watch?v=eMlx5fFNoYc)** (≈ 27 min each). Last week's ideas, visually; helpful for HW4.
+- **3Blue1Brown — [Transformers (Deep Learning Ch. 5)](https://www.youtube.com/watch?v=wjZofJX0v4M)** and **[Attention in transformers (Ch. 6)](https://www.youtube.com/watch?v=eMlx5fFNoYc)** (≈ 27 min each). Last week's ideas, visually; helpful for HW2 Part 2.
 - **Jay Alammar — [The Illustrated Stable Diffusion](https://jalammar.github.io/illustrated-stable-diffusion/)** (≈ 30 min read). How diffusion image models work, with diagrams.
 - **NIST AI 600-1 — [Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)** (2024; skim the list of risks, ≈ 20 min). How the U.S. standards agency describes GenAI risks such as "confabulation" (hallucination); useful for Weeks 13–14.
 
@@ -89,14 +89,14 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 - **OWASP Top 10 for LLM Applications — Prompt Injection** — <https://genai.owasp.org/llmrisk/llm01-prompt-injection/> (about 15 minutes). Real attack patterns and defenses.
 
 ### Optional
-- **Hugging Face Agents Course, Unit 1 "Introduction to Agents"** — <https://huggingface.co/learn/agents-course/unit1/introduction> (free; about 1 hour). Tools, the thought–action–observation loop, and how LLMs call tools. Good extra preparation for the lab.
+- **Hugging Face Agents Course, Unit 1 "Introduction to Agents"** — <https://huggingface.co/learn/agents-course/unit1/introduction> (free; about 1 hour). Tools, the thought–action–observation loop, and how LLMs call tools. Good extra preparation for Lab 10 (Week 11).
 - **ReAct paper (Yao et al., 2022)** — <https://arxiv.org/abs/2210.03629> (10 minutes for the abstract and Figure 1). The original "reason + act" idea.
 
 ## Week 11 — [AI Across Civil and Architectural Engineering](../lectures/week11-ai-across-ce-arce/)
 
 ### Required (≈ 35 min total)
 - **This week's slides 10 and 12 (geotechnical and water examples)** — in the [PDF](../lectures/week11-ai-across-ce-arce/Week11_AI-Across-CE-ARCE.pdf) (about 5 minutes). Read them **before class**: we cover them only briefly, and the jigsaw activity builds on them.
-- **Google Machine Learning Crash Course — "Accuracy, recall, precision, and related metrics"** — <https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall> (about 20 minutes). The metrics you will use in Lab 11.
+- **Google Machine Learning Crash Course — "Accuracy, recall, precision, and related metrics"** — <https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall> (about 20 minutes). The metrics used in Lab 11 (optional practice, shown at the Week 10 project kickoff).
 - **FHWA National Bridge Inventory** — <https://www.fhwa.dot.gov/bridge/nbi.cfm> (about 10 minutes). Where our Arizona data comes from; browse the "condition" tables to see how states compare.
 
 ### Optional
@@ -108,7 +108,7 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 ### Required (≈ 37 min total)
 
 - **OSHA excavation rules, 29 CFR 1926 Subpart P (eCFR)** — <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-P>. Open Appendix B and find Table B‑1 (maximum allowable slopes). 5 minutes. This is what "go to the primary source" looks like.
-- **Python documentation: the `assert` statement** — <https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement>. 2 minutes; you will use `assert` in Lab 12.
+- **Python documentation: the `assert` statement** — <https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement>. 2 minutes; you will see `assert` at work in the second class this week (Lab 12).
 - **Course AI-use guide** — [resources/ai-use-guide.md](../lectures/week12-ai-tools/../../resources/ai-use-guide.md). The acknowledgment template and the 5 checks. 10 minutes.
 - **NIST AI 600-1, Generative AI Profile (2024)** — <https://doi.org/10.6028/NIST.AI.600-1>. Skim Section 2, its list of 12 risks of generative AI (confabulation, data privacy, information security, intellectual property, and more). About 20 minutes; it previews Week 13.
 
@@ -133,7 +133,7 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 
 **Required (≈ 35 min total)**
 
-- **Appendix slides A1–A3** at the end of this week's slide deck — about 10 minutes. Read these before the lecture day.
+- **Appendix slides A1–A3** at the end of this week's slide deck — about 10 minutes. Read these before class 1.
 - **EU AI Act — High-level summary** (artificialintelligenceact.eu): <https://artificialintelligenceact.eu/high-level-summary/> — about 15 minutes.
 - **NSPE Code of Ethics for Engineers**: <https://www.nspe.org/career-growth/nspe-code-ethics-engineers> — read the Fundamental Canons and skim Section II (about 10 minutes).
 
@@ -141,7 +141,7 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 
 - [ASCE Code of Ethics](https://www.asce.org/career-growth/ethics/code-of-ethics) and [ASCE Policy Statement 573, AI and Engineering Responsibility](https://www.asce.org/advocacy/policy-statements/ps573---artificial-intelligence-and-engineering-responsibility) — about 10 minutes together.
 - Arizona Rules of Professional Conduct, A.A.C. R4-30-301 (Cornell LII copy): <https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R4-30-301>. Item 16 is the sealing rule. The official text is on the Arizona Board of Technical Registration website (btr.az.gov).
-- NIST AI Risk Management Framework: <https://www.nist.gov/itl/ai-risk-management-framework> — skim the overview (helps with HW5 Part C).
+- NIST AI Risk Management Framework: <https://www.nist.gov/itl/ai-risk-management-framework> — skim the overview (helps with HW3 Part C).
 - EU AI Act, Annex III (the eight high-risk areas): <https://artificialintelligenceact.eu/annex/3/>
 - U.S. Copyright Office, Copyright and Artificial Intelligence: <https://www.copyright.gov/ai/> (Part 2 covers copyrightability).
 - University of Arizona student AI guidelines: <https://artificialintelligence.arizona.edu/students/student-guidelines-principles>

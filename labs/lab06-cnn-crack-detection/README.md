@@ -1,10 +1,12 @@
 # Lab 06 — Crack Detection with a CNN
 
-**Week 6 lab day · about 75 minutes · AI-Assisted** (exit ticket is AI-Free) · **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
+**Week 6 lab day (the second class of Week 6) · about 75 minutes · AI-Assisted** (exit ticket is AI-Free) · **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
+
+**In class:** you work on your own laptop, so bring it charged. The instructor and a teaching assistant (TA) are in the room to help.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab06-cnn-crack-detection/Lab06_CNN_Crack_Detection.ipynb)
 
-Notebook: [`Lab06_CNN_Crack_Detection.ipynb`](Lab06_CNN_Crack_Detection.ipynb) · Lecture: [Week 6 — Neural Networks, Part 2](../../lectures/week06-neural-networks-2/) · Homework: [HW3 — Neural Networks on Engineering Data](../../homework/hw3-neural-networks/)
+Notebook: [`Lab06_CNN_Crack_Detection.ipynb`](Lab06_CNN_Crack_Detection.ipynb) · Lecture: [Week 6 — Neural Networks, Part 2](../../lectures/week06-neural-networks-2/) · Homework posted this week: [HW2 — Neural Networks and Language Models](../../homework/hw2-neural-networks-and-llms/)
 
 ## What you'll do
 

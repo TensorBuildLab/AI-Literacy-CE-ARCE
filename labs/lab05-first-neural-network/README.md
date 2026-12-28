@@ -1,6 +1,8 @@
 # Lab 05 — Your First Neural Network
 
-**Week 5 lab day · about 75 minutes · AI-Assisted** (exit ticket is AI-Free) · **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
+**Optional practice · shown live in the second class of Week 5 · about 75 minutes on your own · AI-Assisted**
+
+> **Optional practice.** This lab is shown live in the second class of Week 5. It is not collected or graded. Do it yourself for extra practice: every skill here helps in the graded labs, the homework and the project.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab05-first-neural-network/Lab05_First_Neural_Network.ipynb)
 
@@ -15,15 +17,15 @@ In Weeks 3–4 you trained a straight line, ŷ = w·x + b, by minimizing a cost 
 | 1. TensorFlow Playground | 15 min | Watch a network learn in your browser. **Experiments 1–3:** 0 vs. 1 hidden layer, ReLU vs. linear activation. Experiment 4 (learning rate too big or too small) and two challenges are optional. Record what you see. |
 | 2. A forward pass by hand | 20 min | Compute the 2 → 2 → 1 network from lecture in NumPy (x₁ = 1, x₂ = 2 → ŷ = −1.5), write `relu`, redo it with matrices (`W @ x + b`), and count its 9 parameters — including a network with 2 outputs. |
 | 3. A network for building energy | 30 min | Train scikit-learn's `MLPRegressor` to predict the heating load (kWh/m²) of 768 building designs. Compare it with a linear-regression **baseline** (a simple reference model the network must beat), try different network sizes, plot the learning curve, and watch a big network overfit when it gets only 40 buildings. |
-| Exit ticket | 10 min | 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. If you must leave early, answer them on your own before you submit. |
+| Check yourself | 10 min | 3 short questions you answer alone, without AI. They are not collected; they tell you whether the main ideas stuck. |
 
-Questions marked 🏠 in the notebook may be finished at home before the deadline.
+Questions marked 🏠 in the notebook take longer; do them when you have time.
 
 ## Before the lab
 
 - [ ] Review the Week 5 slides: neuron = weighted sum + activation, ReLU, forward pass, parameter counting, overfitting.
 - [ ] Keep the [Python cheat sheet](../../resources/python-cheatsheet.md) open in a tab.
-- [ ] Bring a laptop with a web browser and a Google account (for Colab).
+- [ ] For the live class, a laptop is optional. To work through the notebook you need a web browser and a Google account (for Colab).
 - [ ] Open the notebook with the **Open in Colab** button, then **File → Save a copy in Drive**.
 - [ ] Open <https://playground.tensorflow.org> in a second tab to check it loads.
 
@@ -35,10 +37,9 @@ The notebook downloads it automatically with `get_data(...)` (about 40 kB). Noth
 
 ## How it's graded
 
-- **Completion (most of the grade):** every `# TODO` cell runs, and every required ✍️ question has a thoughtful answer in your own words (optional ones are marked). The AI-use acknowledgment statement is part of completion.
-- **Exit ticket:** 3 short questions you answer alone, without AI (AI-Free), in the last 10 minutes of lab.
-- **AI-use acknowledgment:** labs are AI-Assisted — you may use AI for explanations or debugging. Fill in the last cell with the course template: *"I acknowledge the use of [tool and version] to [specific use]. Prompts I used included [paste or summarize]. I checked the output by [how I verified it]. I am responsible for this work."* — or *"I did not use AI tools for this assignment."*
-- **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days).
+- **Not collected, not graded.** This lab is optional practice. Nothing is submitted on Brightspace.
+- **Check yourself:** 3 short questions at the end of the notebook. Answer them alone, without AI. They are not collected; they tell you whether the main ideas stuck.
+- **AI use:** the lab is AI-Assisted — you may use AI for explanations or debugging. The last cell holds the course AI-use acknowledgment; filling it in is good practice for graded work.
 
 ## Troubleshooting
 

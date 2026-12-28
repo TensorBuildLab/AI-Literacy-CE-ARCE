@@ -1,8 +1,10 @@
 # Week 13 — Responsible AI: Reliability, Bias, and Transparency
 
-**Slides:** [PDF](Week13_Responsible-AI.pdf) · [PowerPoint](Week13_Responsible-AI.pptx) · **Lab:** [Lab 13 — Stress-Testing Models](../../labs/lab13-stress-testing-models/) · **Homework:** [HW5 — Responsible AI in Practice](../../homework/hw5-responsible-ai-in-practice/) (due end of Week 14, Sunday 11:59 pm)
+- **Class 1 (lecture) — slides:** [PDF](Week13_Responsible-AI.pdf) · [PowerPoint](Week13_Responsible-AI.pptx)
+- **Class 2 (lab day):** [Lab 13 — Stress-Testing Models](../../labs/lab13-stress-testing-models/). Bring a charged laptop.
+- **Homework:** [HW3 — Responsible AI in Practice](../../homework/hw3-responsible-ai-in-practice/) (due end of Week 14, Sunday 11:59 pm)
 
-*Project:* check-in wave 2 happens during the Week 13 lab (wave 1 was in the last 25 minutes of Lab 12). Upload the check-in form and notebook link on Brightspace before your check-in, and have your data loading and a baseline model running.
+*Project:* check-in wave 2 happens during the Week 13 lab (wave 1 was in the last 25 minutes of the second class of Week 12). Upload the check-in form and notebook link on Brightspace before your check-in, and have your data loading and a baseline model running.
 
 *Note:* Lab 13 repeats this week's demos with a different split/model (5-fold cross-validation for the bridges, a ResNet-18 crack model), so your numbers will differ from the slides.
 
@@ -84,6 +86,6 @@ By the end of this week, you can:
 ## Coming up
 
 - **Lab 13 — Stress-Testing Models (this week's lab day):** stress-test a ResNet-18 crack classifier with brightness, blur, and shadow changes; ask the energy model to extrapolate; analyze the Arizona bridge model's errors by subgroup (material, age, owner group) with 5-fold cross-validation; compute permutation feature importance; write a one-page model card. **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
-- **Project check-in, wave 2:** teams not checked in during Lab 12 meet the instructor during Lab 13.
-- **HW5 — Responsible AI in Practice:** due end of Week 14 (Sunday 11:59 pm).
+- **Project check-in, wave 2:** teams not checked in during Week 12 meet the instructor during Lab 13.
+- **HW3 — Responsible AI in Practice:** due end of Week 14 (Sunday 11:59 pm).
 - **Week 14 — AI Policy, Ethics, and Professional Practice:** the EU AI Act and the U.S. approach, standards, NSPE and ASCE codes of ethics, intellectual property, and the engineer's responsibility for sealed work.

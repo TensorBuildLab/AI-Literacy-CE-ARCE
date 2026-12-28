@@ -1,11 +1,13 @@
 # Lab 08 — Inside an LLM, and RAG
 
-**Week 8 lab day · about 75 minutes · AI-Assisted**
+**Week 8 lab day (the second class of Week 8) · about 75 minutes · AI-Assisted**
 **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
+
+**In class:** you work on your own laptop, so bring it charged. The instructor and a teaching assistant (TA) are in the room to help.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab08-inside-llms-and-rag/Lab08_Inside_LLMs_and_RAG.ipynb)
 
-Notebook: [`Lab08_Inside_LLMs_and_RAG.ipynb`](Lab08_Inside_LLMs_and_RAG.ipynb) · Lecture: [Week 8 — Generative AI, Part 2](../../lectures/week08-generative-ai-2/) · Homework posted this week: [HW4 — LLMs Under the Microscope](../../homework/hw4-llms-under-the-microscope/)
+Notebook: [`Lab08_Inside_LLMs_and_RAG.ipynb`](Lab08_Inside_LLMs_and_RAG.ipynb) · Lecture: [Week 8 — Generative AI, Part 2](../../lectures/week08-generative-ai-2/) · Homework: [HW2 — Neural Networks and Language Models](../../homework/hw2-neural-networks-and-llms/) (Part 2 builds on this lab; due at the end of Week 10)
 
 ## What you'll do
 

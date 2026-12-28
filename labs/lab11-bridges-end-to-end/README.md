@@ -1,6 +1,8 @@
 # Lab 11 — End-to-End ML Workflow on Arizona Bridges
 
-**Week 11 lab · about 75 minutes · AI-Assisted** · **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace. · Lecture: [Week 11 — AI Across Civil and Architectural Engineering](../../lectures/week11-ai-across-ce-arce/)
+**Optional practice · shown at the Week 10 project kickoff (the second class of Week 10) · about 75 minutes on your own · AI-Assisted** · Lecture: [Week 11 — AI Across Civil and Architectural Engineering](../../lectures/week11-ai-across-ce-arce/)
+
+> **Optional practice.** This lab is shown live at the project kickoff, in the second class of Week 10. It is not collected or graded. Do it yourself for extra practice: every skill here helps in the graded labs, the homework and the project.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab11-bridges-end-to-end/Lab11_Bridges_End_to_End.ipynb)
 
@@ -22,16 +24,16 @@ Every bridge on a public road in the U.S. is inspected and rated from 9 (excelle
 **Why predict a rating the state already has?** Fair question — the notebook answers it: the model reveals risk factors, can screen structures whose ratings are missing or out of date, and is a teaching stand-in for a real forecast (2019 features → poor by 2024), which makes a good final project (idea P5 on the [project ideas page](../../project/project-ideas.md)).
 
 ## Before the lab
-- [ ] Review recall, precision, and the confusion matrix from Week 6 (Lab 06) and HW3.
+- [ ] Review recall, precision, and the confusion matrix from Week 6 (Lab 06).
 - [ ] Skim the `arizona_bridges_nbi2024.csv` section of the [data README](../../data/README.md).
-- [ ] Bring a charged laptop; sign in to Google so you can save a copy in Drive.
-- [ ] Final-project teams: sit together — you will reuse this notebook.
+- [ ] For the live class, a laptop is optional. To work through the notebook, sign in to Google so you can save a copy in Drive.
+- [ ] Final-project teams: make a copy for your team — you will reuse this notebook.
 
 ## Data used
 `arizona_bridges_nbi2024.csv` — 8,573 Arizona structures from the FHWA National Bridge Inventory (2024). We keep the 3,762 bridges that have a deck rating; only **41 (1.1%)** have a poor deck. U.S. Government work (public domain). Source: <https://www.fhwa.dot.gov/bridge/nbi/ascii.cfm>.
 
 ## How it's graded
-Completion (all cells run, TODOs done, written answers present) + the **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. The exit ticket is **AI-Free**; the rest of the lab is **AI-Assisted** — fill in the AI-use acknowledgment in the last cell. Submit the downloaded `.ipynb` on Brightspace by **Sunday 11:59 pm (Arizona time) of this week**. Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days).
+Not collected, not graded: this lab is optional practice, and nothing is submitted on Brightspace. The notebook ends with **Check yourself**: 3 short questions you answer alone, without AI. They are not collected; they tell you whether the main ideas stuck. The lab is **AI-Assisted**; the AI-use acknowledgment in the last cell is good practice for your project.
 
 ## Troubleshooting
 - **`NameError` (e.g., `bridges` is not defined):** you skipped a cell. Use **Runtime → Run before** or **Runtime → Restart session and run all**.

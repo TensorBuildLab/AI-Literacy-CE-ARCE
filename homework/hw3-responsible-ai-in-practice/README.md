@@ -1,17 +1,25 @@
-# Homework 5 — Responsible AI in Practice
+# HW3 — Responsible AI in Practice
 
 **Posted:** Week 12 · **Due:** end of Week 14, **Sunday 11:59 pm (Arizona time)** on Brightspace · **Individual** · **100 points** · Expected time: about 5 hours
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/homework/hw5-responsible-ai-in-practice/HW5_Responsible_AI_in_Practice.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/homework/hw3-responsible-ai-in-practice/HW3_Responsible_AI_in_Practice.ipynb)
 
 ## Overview
 Three tasks a first-year engineer at a firm that uses AI could face:
 
-- **Part A — Find the errors (about 2 h).** A coworker pasted an AI-generated storm-drain calculation into the project file. It contains four planted errors. Find and fix them with the 5-check verification workflow from Lab 12.
+- **Part A — Find the errors (about 2 h).** A coworker pasted an AI-generated storm-drain calculation into the project file. It contains four planted errors. Find and fix them with the 5-check verification workflow from the Week 12 lecture.
 - **Part B — Audit a vendor's model (about 1.5 h).** A vendor claims its concrete-strength model is accurate to about 3 MPa. Test whether that holds for *your* firm's fly-ash mixes, and where it fails.
 - **Part C — Advise the firm (about 1 h).** Write a short memo (250–350 words): should the firm adopt an AI tool for a specific task? Use the NIST AI Risk Management Framework and engineering ethics.
 
 Everything happens in the starter notebook (Colab link above). Written answers go in the notebook's text cells.
+
+**When can you start each part?**
+
+| Part | You need | Optional practice |
+|---|---|---|
+| A | The Week 12 lecture (the 5 checks). You also see the checks used live in the second class of Week 12. | [Lab 12 — Trust but Verify](../../labs/lab12-trust-but-verify/) (not collected or graded) |
+| B | The Week 13 lecture (distribution shift, subgroups) and Lab 13, which you do in class in Week 13 | — |
+| C | The Week 13 lecture (NIST AI RMF) and the Week 14 lecture (professional ethics, responsible charge) | — |
 
 ## Learning goals
 1. Verify AI-generated engineering work using the 5 checks: **(1) Restate, (2) Units & magnitude, (3) Independent check, (4) Sources, (5) Test & document**.
@@ -85,12 +93,13 @@ The notebook runs top to bottom, and plots have titles and axis labels with unit
 ## Deliverables and submission
 1. In Colab: **Runtime → Restart session and run all**; fix any errors.
 2. **File → Download → Download .ipynb**.
-3. Upload the `.ipynb` to the **HW5** assignment on Brightspace by **Sunday 11:59 pm (Arizona time) at the end of Week 14**.
+3. Upload the `.ipynb` to the **HW3** assignment on Brightspace by **Sunday 11:59 pm (Arizona time) at the end of Week 14**.
 
 Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days). Academic-integrity rules follow the syllabus. Remember: Part A must be your own work without AI tools.
 
 ## Helpful references
-- Lab 12 (5-check workflow) and Lab 13 (stress tests, subgroups, model cards).
+- The 5-check workflow: the Week 12 lecture ([slides](../../lectures/week12-ai-tools/)) and the live demonstration in the second class of Week 12. [Lab 12 — Trust but Verify](../../labs/lab12-trust-but-verify/) is the optional practice notebook for it.
+- [Lab 13 — Stress-Testing Models](../../labs/lab13-stress-testing-models/) (stress tests, subgroups, model cards), done in class in Week 13.
 - NIST, *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*, 2023: <https://www.nist.gov/itl/ai-risk-management-framework>
 - NSPE Code of Ethics for Engineers: <https://www.nspe.org/career-growth/nspe-code-ethics-engineers>
 - ASCE Code of Ethics: <https://www.asce.org/career-growth/ethics/code-of-ethics>

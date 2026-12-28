@@ -1,6 +1,8 @@
 # Lab 02 — Working with Data
 
-**Week 2 lab day · about 75 minutes · AI-Assisted** · **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
+**Optional practice · shown live in the second class of Week 1 · about 75 minutes on your own · AI-Assisted**
+
+> **Optional practice.** This lab is shown live in the second class of Week 1. It is not collected or graded. Do it yourself for extra practice: every skill here helps in the graded labs, the homework and the project.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/labs/lab02-working-with-data/Lab02_Working_with_Data.ipynb)
 
@@ -14,13 +16,13 @@ Before anyone trains a model, they look at the data. In this lab you explore 1,0
 4. **Plot** — a histogram of strength and scatter plots of strength vs cement, age, and water–cement ratio.
 5. **Check the data like an engineer** — name the features (X) and the target (y), and investigate duplicate rows and extreme values.
 
-There are 9 short `# TODO` cells (1–4 lines each), self-check cells that tell you when your answer is right, and a few written questions. Questions marked 🏠 may be finished after lab; they are still part of the lab.
+There are 9 short `# TODO` cells (1–4 lines each), self-check cells that tell you when your answer is right, and a few written questions. Questions marked 🏠 take longer; do them when you have time.
 
 ## Before the lab
 
-- [ ] You can open a notebook in Colab and save a copy to your Drive (Lab 01).
-- [ ] You remember lists, `for` loops, and f-strings from Lab 01. If not, look at the [Python cheat sheet](../../resources/python-cheatsheet.md).
-- [ ] Bring a charged laptop. You do not need to install anything; everything runs in the browser.
+- [ ] You can open a notebook in Colab and save a copy to your Drive (see the [Colab setup guide](../../resources/colab-setup.md)).
+- [ ] It helps to know lists, `for` loops, and f-strings. Lab 01 (Week 2) teaches them, and the [Python cheat sheet](../../resources/python-cheatsheet.md) lists them.
+- [ ] For the live class, a laptop is optional. You do not need to install anything; everything runs in the browser.
 
 ## Data
 
@@ -28,10 +30,9 @@ There are 9 short `# TODO` cells (1–4 lines each), self-check cells that tell 
 
 ## How it's graded
 
-- **Completion** of the notebook: all TODO cells run, written answers filled in, and the AI-use acknowledgment at the end.
-- **Exit ticket:** 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. If you must leave early, answer them on your own before you submit.
-- The lab is **AI-Assisted**: you may ask an AI tool for explanations or debugging help, and you write the AI-use acknowledgment at the end. You are responsible for every line.
-- **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace (instructions at the end of the notebook). Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days). The lowest lab score is dropped.
+- **Not collected, not graded.** This lab is optional practice. Nothing is submitted on Brightspace.
+- **Check yourself:** the notebook ends with 3 short questions. Answer them alone, without AI. They are not collected; they tell you whether the main ideas stuck.
+- The lab is **AI-Assisted**: you may ask an AI tool for explanations or debugging help. You are responsible for every line.
 
 ## Troubleshooting
 
@@ -45,6 +46,7 @@ There are 9 short `# TODO` cells (1–4 lines each), self-check cells that tell 
 
 ## Related
 
+- Shown live in: the second class of [Week 1 — What AI Is (and Isn't)](../../lectures/week01-what-is-ai/)
 - Lecture: [Week 2 — Zooming In: ML, DL, and Generative AI](../../lectures/week02-ml-dl-genai/)
-- Next lab: [Lab 03 — Model Representation and Cost](../lab03-model-and-cost/)
-- Homework: [HW1 — AI or Not? Exploring Engineering Data](../../homework/hw1-ai-or-not/) uses the same pandas skills on building-energy data.
+- First lab in class: [Lab 01 — Python On-Ramp](../lab01-python-onramp/) (Week 2) · Next practice notebook: [Lab 03 — Model Representation and Cost](../lab03-model-and-cost/) (shown live in Week 3)
+- Homework: [HW1 — Data and Regression](../../homework/hw1-data-and-regression/) uses the same pandas skills on building-energy data.
