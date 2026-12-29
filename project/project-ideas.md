@@ -16,10 +16,10 @@ Twenty-two starting points across civil and architectural engineering and all fo
 | Term | Plain meaning |
 |---|---|
 | **Baseline** | The simplest reasonable approach (predict the average, "same as last week," the tool with no help) that your method must beat or be compared with. |
-| **Random forest** | Many decision trees, each trained on a slightly different sample of the data, that vote or average their answers (Lab 11). |
-| **Transfer learning** | Reusing a network trained on millions of other images and training only a small new last part (Lab 06). |
-| **Zero-shot** | Using a model on a task it was never trained for, just by describing the task in words (CLIP in Lab 01). |
-| **RAG** | Retrieval-augmented generation: your code first finds relevant passages in documents, then the LLM answers from them (Lab 08). |
+| **Random forest** | Many decision trees, each trained on a slightly different sample of the data, that vote or average their answers (Practice 4). |
+| **Transfer learning** | Reusing a network trained on millions of other images and training only a small new last part (Lab 3). |
+| **Zero-shot** | Using a model on a task it was never trained for, just by describing the task in words (CLIP in Lab 1). |
+| **RAG** | Retrieval-augmented generation: your code first finds relevant passages in documents, then the LLM answers from them (Lab 4). |
 | **Recall / precision** | Recall: of the real problems, how many the model caught. Precision: of the model's alarms, how many were real. |
 | **Group split / time-based split** | Ways to keep the test set truly new: keep all rows of one mix (or one bridge) on the same side; or train on earlier dates and test on later ones. |
 | **Persistence** | A forecast that says "the next value equals the current one." |
@@ -59,7 +59,7 @@ Twenty-two starting points across civil and architectural engineering and all fo
 - **Question:** How accurately can we predict compressive strength (MPa) of a concrete mix at a given age — and how far outside the tested mixes can we trust the prediction?
 - **Data:** `concrete_strength.csv` (1,030 lab tests; 8 inputs in kg/m³ and days; target in MPa).
 - **Methods:** multiple linear regression with engineered features (water–cement ratio, water–binder ratio where binder = cement + slag + fly ash, log of age); random forest; a small neural network (`MLPRegressor`); predicted-vs-actual plot; errors by age group.
-- **Baseline:** predict the training-set average; then a one-feature w/c-ratio line (Lab 03).
+- **Baseline:** predict the training-set average; then a one-feature w/c-ratio line (Practice 2).
 - **Watch out for:** the same mix is often tested at several ages — the file has only **428 different mixes** in 1,030 rows. A random train/test split puts the same mix on both sides and makes scores look better than they are. Split **by mix** (scikit-learn `GroupShuffleSplit`). Also: these are lab specimens, not field concrete, and there is no information on curing.
 
 ### P2. Early-design energy loads
@@ -74,7 +74,7 @@ Twenty-two starting points across civil and architectural engineering and all fo
 **Track:** Predict · **Sub-discipline:** Transportation · ★★
 - **Question:** How well can we forecast next-hour traffic volume (vehicles/h) on a freeway, and does weather add anything beyond time of day and day of week?
 - **Data:** `metro_traffic_volume.csv` (40,575 hours on westbound I‑94, Minnesota, 2012–2018).
-- **Methods:** features for hour, day of week, holiday, temperature, rain, snow; lag features (previous hour, same hour last week); random forest or `MLPRegressor`; sliding windows (Lab 06 bonus); MAE in vehicles/h by time of day.
+- **Methods:** features for hour, day of week, holiday, temperature, rain, snow; lag features (previous hour, same hour last week); random forest or `MLPRegressor`; sliding windows (Lab 3 bonus); MAE in vehicles/h by time of day.
 - **Baseline:** "same hour last week"; average volume for that hour of the week.
 - **Watch out for:** split by **time** (train on earlier years, test on the last year) — a random split lets the model peek at the future. The record has gaps (missing hours), which break lag features. The `holiday` column is filled in only for the **first hour (midnight)** of each holiday — spread it to the whole day. One station in Minnesota, before 2020: snow matters there, and patterns may differ elsewhere.
 
@@ -90,9 +90,9 @@ Twenty-two starting points across civil and architectural engineering and all fo
 **Track:** Predict · **Sub-discipline:** Infrastructure asset management · ★★
 - **Question:** A model trained on Arizona bridges flags those likely to have low condition ratings. Does it still work in another state with a different climate and bridge stock?
 - **Data:** `arizona_bridges_nbi2024.csv` plus the National Bridge Inventory file for a second state from the same source: FHWA, <https://www.fhwa.dot.gov/bridge/nbi/ascii.cfm> (U.S. Government work). Decode it with the course's [NBI decode helper](tools/nbi_decode.py), which gives the same columns as the course file.
-- **Methods:** logistic regression and random forest (Lab 11); recall and precision for the low-condition class; subgroup errors by material and design type; train on Arizona → test on the other state; compare with a model trained on the other state.
+- **Methods:** logistic regression and random forest (Practice 4); recall and precision for the low-condition class; subgroup errors by material and design type; train on Arizona → test on the other state; compare with a model trained on the other state.
 - **Baseline:** always predict the majority class; a rule such as "built before 1970 = at risk."
-- **Watch out for:** Lab 11 already did Arizona deck condition, so go further (substructure or culvert ratings, or the state-to-state test). Raw NBI files use numeric codes — the [decode helper](tools/nbi_decode.py) handles the common ones, but check a few rows against FHWA's *Recording and Coding Guide*. Low ratings are rare: only 41 of about 3,760 rated Arizona decks are rated 4 or below (Lab 11's "poor"), which is why Lab 13 uses "low = 5 or below" to get enough examples in each subgroup. For a forecasting version, see P8. Ratings are inspectors' judgments, and reconstruction changes the real age. This is a prioritization aid, never a safety decision.
+- **Watch out for:** Practice 4 already did Arizona deck condition, so go further (substructure or culvert ratings, or the state-to-state test). Raw NBI files use numeric codes — the [decode helper](tools/nbi_decode.py) handles the common ones, but check a few rows against FHWA's *Recording and Coding Guide*. Low ratings are rare: only 41 of about 3,760 rated Arizona decks are rated 4 or below (Practice 4's "poor"), which is why Lab 6 uses "low = 5 or below" to get enough examples in each subgroup. For a forecasting version, see P8. Ratings are inspectors' judgments, and reconstruction changes the real age. This is a prioritization aid, never a safety decision.
 
 ### P6. Low-cost air-quality sensor calibration
 **Track:** Predict · **Sub-discipline:** Environmental · ★★
@@ -108,13 +108,13 @@ Twenty-two starting points across civil and architectural engineering and all fo
 - **Data:** daily discharge at a USGS stream gauge near Tucson (for example on the Santa Cruz River or Rillito Creek) from USGS Water Data, <https://waterdata.usgs.gov/>, plus daily rainfall and weather from the University of Arizona's Arizona Meteorological Network (AZMet), <https://azmet.arizona.edu/>. Both are free.
 - **Methods:** logistic regression or random forest using rainfall over the last 1–3 days, day of year, and yesterday's flow; recall and precision for "flow" days; event-by-event plots.
 - **Baseline:** persistence ("flows tomorrow if it flowed today"); a simple rainfall-threshold rule.
-- **Watch out for:** these streams are dry on most days, so flow days are rare — accuracy is misleading (Lab 11). The rain gauge may be far from the watershed. USGS reports discharge in ft³/s (1 ft³/s = 0.0283 m³/s), and recent data are provisional. USGS has been modernizing its water-data website and download tools (as of 2026), so the download steps may change — budget time for data access.
+- **Watch out for:** these streams are dry on most days, so flow days are rare — accuracy is misleading (Practice 4). The rain gauge may be far from the watershed. USGS reports discharge in ft³/s (1 ft³/s = 0.0283 m³/s), and recent data are provisional. USGS has been modernizing its water-data website and download tools (as of 2026), so the download steps may change — budget time for data access.
 
 ### P8. Which bridge decks will lose a rating point by 2024?
 **Track:** Predict · **Sub-discipline:** Infrastructure asset management · ★★
-- **Question:** Using only what was known in 2019, can we predict which Arizona bridge decks will drop by at least one condition-rating point by 2024? This is a true forecast — unlike Lab 11, which predicts a rating from the same year's data.
+- **Question:** Using only what was known in 2019, can we predict which Arizona bridge decks will drop by at least one condition-rating point by 2024? This is a true forecast — unlike Practice 4, which predicts a rating from the same year's data.
 - **Data:** the 2019 Arizona National Bridge Inventory file from FHWA, <https://www.fhwa.dot.gov/bridge/nbi/2019/delimited/AZ19.txt> (U.S. Government work, about 3.4 MB; list of years at <https://www.fhwa.dot.gov/bridge/nbi/ascii.cfm>). Decode it with the course's [NBI decode helper](tools/nbi_decode.py) and join it to `arizona_bridges_nbi2024.csv` on `structure_id` (the helper reproduces the course file exactly from FHWA's 2024 file). In our check, **3,599 decks** have a rating in both years; **293 of them (8.1%) dropped by one point or more**, and 256 went up.
-- **Methods:** inputs from 2019 only (age, material, design type, traffic, 2019 deck/superstructure/substructure ratings); target = "deck rating dropped by ≥ 1 point by 2024" (or the 2024 rating itself); class-weighted logistic regression and random forest (Lab 11); cross-validated recall and precision; results by material and owner group (Lab 13).
+- **Methods:** inputs from 2019 only (age, material, design type, traffic, 2019 deck/superstructure/substructure ratings); target = "deck rating dropped by ≥ 1 point by 2024" (or the 2024 rating itself); class-weighted logistic regression and random forest (Practice 4); cross-validated recall and precision; results by material and owner group (Lab 6).
 - **Baseline:** "no change" (predict no drop for every deck); a simple rule such as "2019 rating ≤ 6 and older than 50 years → will drop."
 - **Watch out for:** **leakage** — no 2024 column may be an input (write an `assert` for it). Ratings can go *up*: only 34 of the 256 increases have a reconstruction year between 2019 and 2024, so many reflect repairs not recorded as reconstruction, or a different inspector's judgment — decide how to treat them *before* modeling. Some structures were added (360) or removed (107) between the two files. A 2019 rating may come from an inspection up to about two years earlier (most bridges are inspected every 24 months; some low-risk bridges less often). A forecast is a prioritization aid, never a reason to skip an inspection.
 
@@ -126,8 +126,8 @@ Twenty-two starting points across civil and architectural engineering and all fo
 **Track:** See · **Sub-discipline:** Structural inspection · ★★
 - **Question:** A crack classifier trained on our course photos scores near-perfect. Does it still work on harder images of bridge decks, walls, and pavements?
 - **Data:** `concrete_cracks_sample.zip` (training) and **SDNET2018** (Utah State University; 56,000+ labeled images of cracked and uncracked concrete bridge decks, walls, and pavements; CC BY 4.0): <https://digitalcommons.usu.edu/all_datasets/48/>.
-- **Methods:** ResNet-18 transfer learning (Lab 06) trained on course photos → tested on an SDNET2018 sample; then retrain with some SDNET2018 images and compare; confusion matrices; recall for cracks; results per surface type.
-- **Baseline:** CLIP zero-shot (Lab 01); "always predict no crack" (shows why accuracy misleads on imbalanced data).
+- **Methods:** ResNet-18 transfer learning (Lab 3) trained on course photos → tested on an SDNET2018 sample; then retrain with some SDNET2018 images and compare; confusion matrices; recall for cracks; results per surface type.
+- **Baseline:** CLIP zero-shot (Lab 1); "always predict no crack" (shows why accuracy misleads on imbalanced data).
 - **Watch out for:** the full download is large — use a few hundred images per class. SDNET2018 has far more uncracked than cracked images, and its images are a different size (resize them). The drop in accuracy *is* the finding: report it clearly instead of hiding it.
 
 ### S2. Pavement damage types
@@ -142,8 +142,8 @@ Twenty-two starting points across civil and architectural engineering and all fo
 **Track:** See · **Sub-discipline:** Structural inspection · ★★
 - **Question:** Does our crack classifier react to the crack itself, or to shortcuts such as dark pixels, stains, or texture?
 - **Data:** `concrete_cracks_sample.zip`.
-- **Methods:** the Lab 06 transfer-learning model; occlusion maps (slide a gray square over the image and record how much the crack score drops); planned edits (draw a dark pencil-like line on an uncracked image; add a shadow); the brightness and blur tests from Lab 13.
-- **Baseline:** a simple edge-density classifier (count strong edge pixels from a Lab 06 edge filter and pick a threshold).
+- **Methods:** the Lab 3 transfer-learning model; occlusion maps (slide a gray square over the image and record how much the crack score drops); planned edits (draw a dark pencil-like line on an uncracked image; add a shadow); the brightness and blur tests from Lab 6.
+- **Baseline:** a simple edge-density classifier (count strong edge pixels from a Lab 3 edge filter and pick a threshold).
 - **Watch out for:** saliency and occlusion maps *suggest* what matters; they do not prove it. Decide your test edits before looking at results, and show many examples, not just the prettiest one.
 
 ### S4. How much of the image is crack?
@@ -162,7 +162,7 @@ Twenty-two starting points across civil and architectural engineering and all fo
 **Track:** Assist · **Sub-discipline:** Construction safety · ★★
 - **Question:** Can a small open LLM with retrieval answer excavation and fall-protection questions correctly — and cite the right section?
 - **Data:** `osha/osha_1926_subpartP_excavations.txt` and `osha/osha_1926_subpartM_fall_protection.txt`.
-- **Methods:** split the text into chunks by section; TF-IDF or sentence-embedding retrieval (Lab 08); Qwen2.5-0.5B-Instruct (or 1.5B on a GPU) prompted with the retrieved chunks and asked to cite sections; a test set of 25+ questions with answers and section numbers written *before* you tune anything.
+- **Methods:** split the text into chunks by section; TF-IDF or sentence-embedding retrieval (Lab 4); Qwen2.5-0.5B-Instruct (or 1.5B on a GPU) prompted with the retrieved chunks and asked to cite sections; a test set of 25+ questions with answers and section numbers written *before* you tune anything.
 - **Baseline:** the same LLM without retrieval; retrieval alone (show the top chunk, no LLM).
 - **Watch out for:** if retrieval brings back the wrong section, the LLM will confidently use it — score retrieval and the final answer separately. Table B‑1 is a text transcription in our files. The assistant should say "not covered" for out-of-scope questions; test that. It is a study aid, never a substitute for a competent person on site.
 
@@ -170,7 +170,7 @@ Twenty-two starting points across civil and architectural engineering and all fo
 **Track:** Assist · **Sub-discipline:** Structures, water, building systems · ★★
 - **Question:** Does giving an LLM calculator tools make its engineering answers reliable?
 - **Data:** 30+ test tasks your team writes, with answers computed in Python. Tools to build: unit converter; simply supported beam maximum moment and deflection; Manning's equation; rational method Q = CiA; wall heat loss Q = U·A·ΔT.
-- **Methods:** the Lab 10 agent loop with JSON tool calls; a human-approval step and a step limit; a log of every tool call; success rate by task type.
+- **Methods:** the Lab 5 agent loop with JSON tool calls; a human-approval step and a step limit; a log of every tool call; success rate by task type.
 - **Baseline:** the same LLM answering directly, with no tools.
 - **Watch out for:** the model may pick the wrong tool or pass numbers in the wrong units (kN vs N, ft vs m) — put units in every tool's name or arguments. Malformed JSON is common with small models; count it as a failure. The rational method has a US form (Q in ft³/s from i in in/h and A in acres) and an SI form (Q = CiA/360 in m³/s with i in mm/h and A in hectares) — pick one and test both your tool and the agent on it.
 
@@ -186,7 +186,7 @@ Twenty-two starting points across civil and architectural engineering and all fo
 **Track:** Assist · **Sub-discipline:** Infrastructure asset management · ★★
 - **Question:** Can an LLM agent answer plain-English questions about Arizona's bridges ("How many steel bridges built before 1960 have a deck rating of 5 or lower?") and get the numbers right?
 - **Data:** `arizona_bridges_nbi2024.csv`.
-- **Methods:** give the LLM the column names and meanings; it chooses from *your* safe query tools (filter, count, average by group) using JSON tool calls (Lab 10); 25+ test questions whose answers you compute yourselves with pandas.
+- **Methods:** give the LLM the column names and meanings; it chooses from *your* safe query tools (filter, count, average by group) using JSON tool calls (Lab 5); 25+ test questions whose answers you compute yourselves with pandas.
 - **Baseline:** the LLM answering without data access; a fixed menu of pre-written queries.
 - **Watch out for:** **never run arbitrary code an LLM writes** — allow only your own query functions. Vague questions ("old bridges") need a definition; decide how the tool should ask. A blank condition rating means "not applicable" (for example, culverts have no deck rating), not zero. Check every number.
 
@@ -205,7 +205,7 @@ Twenty-two starting points across civil and architectural engineering and all fo
 ### E1. Can AI do routine engineering calculations?
 **Track:** Evaluate · **Sub-discipline:** General CE/ARCE · ★
 - **Question:** How often do LLMs get routine CE/ARCE calculations right, and which prompt style helps most?
-- **Data:** 40+ problems your team writes — beam moment M = wL²/8 (w = load, kN/m), Manning's equation, wall heat loss U·A·ΔT, rational-method runoff Q = CiA, water–cement ratio, unit conversions — with answers computed in Python (as in Lab 12).
+- **Data:** 40+ problems your team writes — beam moment M = wL²/8 (w = load, kN/m), Manning's equation, wall heat loss U·A·ΔT, rational-method runoff Q = CiA, water–cement ratio, unit conversions — with answers computed in Python (as in Practice 5).
 - **Methods:** compare Qwen2.5-0.5B-Instruct and 1.5B-Instruct (plus any free chatbot you can access); plain prompt vs structured prompt ("state the formula, show units, check the magnitude"); score "correct = within 2% with correct units"; classify each error (formula, arithmetic, units, misread problem).
 - **Baseline:** the plain prompt with the smallest model.
 - **Watch out for:** write the answer-parsing rule before testing. Use `do_sample=False` so runs repeat. Record tool versions and dates. Do not tune prompts on the test problems — keep a separate small "practice" set.
@@ -214,7 +214,7 @@ Twenty-two starting points across civil and architectural engineering and all fo
 **Track:** Evaluate · **Sub-discipline:** Codes & regulations · ★
 - **Question:** When asked which OSHA section answers a question, how often do AI tools cite a section that does not exist or does not say what they claim?
 - **Data:** 30+ questions about 29 CFR 1926 Subparts P and M, checked against the course `osha/` files and the current official text on the eCFR, <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926>.
-- **Methods:** ask each tool; check each citation: does the section exist? does it support the answer? Categories: correct, wrong section, nonexistent, too vague. Compare with a retrieval (RAG) version from Lab 08.
+- **Methods:** ask each tool; check each citation: does the section exist? does it support the answer? Categories: correct, wrong section, nonexistent, too vague. Compare with a retrieval (RAG) version from Lab 4.
 - **Baseline:** the plain prompt with no retrieval.
 - **Watch out for:** use only regulations you can check publicly. Do not paste copyrighted standards (ACI, ASCE, ASTM) into AI tools or your repo. Have two teammates judge "supports the answer" independently and report how often they agree.
 

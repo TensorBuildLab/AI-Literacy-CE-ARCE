@@ -73,7 +73,7 @@ Template: [check-in form](templates/check-in.md), uploaded before your check-in 
 
 ## 3. Dry run and peer feedback — 10 points
 
-Details: [Lab 15 page](../labs/lab15-project-dry-runs/). The dry run (a 5-minute practice talk) is graded on **readiness, not polish**: draft slides are expected. It is part of the project grade, not a lab grade. A missed dry run can be rescheduled within one week only if the absence is excused.
+Details: [Lab 7 page](../labs/lab7-project-dry-runs/). The dry run (a 5-minute practice talk) is graded on **readiness, not polish**: draft slides are expected. It is part of the project grade, not a lab grade. A missed dry run can be rescheduled within one week only if the absence is excused.
 
 | Criterion (points) | Excellent | Good | Developing | Beginning / missing |
 |---|---|---|---|---|

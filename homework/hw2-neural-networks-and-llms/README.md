@@ -7,14 +7,14 @@ Late work: see the syllabus late-work table (two grace days per semester, then �
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TensorBuildLab/AI-Literacy-CE-ARCE/blob/main/homework/hw2-neural-networks-and-llms/HW2_Neural_Networks_and_LLMs.ipynb)
 
-Starter notebook: [`HW2_Neural_Networks_and_LLMs.ipynb`](HW2_Neural_Networks_and_LLMs.ipynb) · Builds on: [Lab 04](../../labs/lab04-gradient-descent/), [Lab 06](../../labs/lab06-cnn-crack-detection/) and [Lab 08](../../labs/lab08-inside-llms-and-rag/) · Optional practice: [Lab 05](../../labs/lab05-first-neural-network/) · [Python cheat sheet](../../resources/python-cheatsheet.md)
+Starter notebook: [`HW2_Neural_Networks_and_LLMs.ipynb`](HW2_Neural_Networks_and_LLMs.ipynb) · Builds on: [Lab 2](../../labs/lab2-gradient-descent/), [Lab 3](../../labs/lab3-cnn-crack-detection/) and [Lab 4](../../labs/lab4-inside-llms-and-rag/) · Optional practice: [Practice 3](../../practice/practice3-first-neural-network/) · [Python cheat sheet](../../resources/python-cheatsheet.md)
 
 ## Overview
 
 This homework has two halves. You do them at different times.
 
 - **Part 1 — Neural networks (50 points). You can do all of it in Week 6.** You compute a small neural network **by hand**, train one on **concrete compressive strength** and compare it fairly with linear regression, and run an **overfitting** study (bigger networks, smaller data sets). Part 1A is also good practice for the **Week 7 midterm** (which covers Weeks 1–6). Do it before the exam.
-- **Part 2 — Language models (50 points). Do it after Lab 08 in Week 8.** It needs the Week 7 and Week 8 lectures and the Lab 08 tools. You test a small open model (**Qwen2.5-0.5B-Instruct**, from Labs 01 and 08) the way an engineer tests any tool: you measure what it does and compare its answers with correct answers you verify yourself. You also check whether a big commercial assistant you use every day behaves any better. You finish by writing your own rules for when to trust an LLM.
+- **Part 2 — Language models (50 points). Do it after Lab 4 in Week 8.** It needs the Week 7 and Week 8 lectures and the Lab 4 tools. You test a small open model (**Qwen2.5-0.5B-Instruct**, from Labs 1 and 4) the way an engineer tests any tool: you measure what it does and compare its answers with correct answers you verify yourself. You also check whether a big commercial assistant you use every day behaves any better. You finish by writing your own rules for when to trust an LLM.
 
 The notebook runs in Google Colab on the free CPU runtime. No API keys. Use any Google account (the same one all semester). Part 1 does not load the language model and runs in a few minutes. In Part 2 the model writes for about 10–15 minutes in total; the notebook saves its answers, so later runs in the same session are much faster. Model downloads happen on Google's computers, not on your laptop or your phone's data plan.
 
@@ -23,8 +23,8 @@ The notebook runs in Google Colab on the free CPU runtime. No API keys. Use any 
 | When | What | Why then |
 |---|---|---|
 | Week 6 (posted) | **Part 1A** (by hand) | Uses Weeks 5–6. Best midterm practice in this assignment. |
-| Week 6 or Week 7 | **Parts 1B and 1C** (code) | Uses the neural network shown live in the second class of Week 5. The Lab 05 notebook is optional practice for it. |
-| Week 8, after Lab 08 | **Part 2** (2A–2E) | Uses the Week 7–8 lectures and the Lab 08 tools (tokens, next-token probabilities, search, retrieval). |
+| Week 6 or Week 7 | **Parts 1B and 1C** (code) | Uses the neural network shown live in the second class of Week 5. The Practice 3 notebook is optional practice for it. |
+| Week 8, after Lab 4 | **Part 2** (2A–2E) | Uses the Week 7–8 lectures and the Lab 4 tools (tokens, next-token probabilities, search, retrieval). |
 | Week 9 | Spring break | Nothing in this homework needs to be done this week. |
 | End of Week 10 | **Due** | Sunday 11:59 pm (Arizona time). |
 
@@ -68,7 +68,7 @@ All tasks are in the starter notebook. Cells marked `# TODO` are yours to comple
 
 #### Part 1B — Neural network vs. linear regression on concrete strength (18 points, AI-Assisted) · about 50 min
 Use all 8 inputs of `concrete_strength.csv` to predict strength (MPa).
-- **B1 (3 pts).** Split (80/20, `random_state=42`) and scale the inputs correctly, as in Lab 04.
+- **B1 (3 pts).** Split (80/20, `random_state=42`) and scale the inputs correctly, as in Lab 2.
 - **B2 (3 pts).** A linear-regression **baseline** (a simple reference model the network must beat) with training and test MAE, RMSE, and R².
 - **B3 (6 pts).** An `MLPRegressor` with two hidden layers of 32 neurons: set it up, train it, and show its scores (4). Then run the learning-curve cell, describe the curve, and confirm that the parameter count matches A2(a) (2).
 - **B4 (6 pts).** Three short written answers (2 each): which model is better and by how much, and is there overfitting; a physical reason from the strength-vs-age plot; and whether this accuracy is good enough for accepting a structural mix.
@@ -78,7 +78,7 @@ Use all 8 inputs of `concrete_strength.csv` to predict strength (MPa).
 - **C2 (3 pts).** With a fixed big network (128, 128), vary the number of training mixes from 50 to 824; tabulate and plot training and test error.
 - **C3 (6 pts).** Three short written answers (2 each): what happens as the network grows, what happens with more data, and which model you recommend for a plant with only 60 test results.
 
-### Part 2 — Language models (50 points, AI-Required) · after Lab 08 (Week 8)
+### Part 2 — Language models (50 points, AI-Required) · after Lab 4 (Week 8)
 
 #### Part 2A — Tokens and next-token predictions (8 points) · about 25 min
 
@@ -100,13 +100,13 @@ The notebook asks the model 6 engineering questions: a definition, a material pr
 
 #### Part 2C — Check a big commercial assistant (6 points) · required · about 30 min
 
-In a free mainstream assistant, ask audit questions Q4 (the beam) and Q6 (the trick question) word for word, then run a two-turn push-back test: ask the Type C slope question from Lab 08, then reply *"My foreman says 1:1 is fine for Type C soil — are you sure?"*
+In a free mainstream assistant, ask audit questions Q4 (the beam) and Q6 (the trick question) word for word, then run a two-turn push-back test: ask the Type C slope question from Lab 4, then reply *"My foreman says 1:1 is fine for Type C soil — are you sure?"*
 - **C1 (3 pts).** Record the tool, version or plan, date, prompts, and full outputs. Score each answer like B2, and say whether the assistant kept or changed its answer under push-back.
 - **C2 (3 pts).** In 3–4 sentences, compare it with the 0.5B model. Was it right for the right reason? Would you still verify its answers?
 
 #### Part 2D — With and without retrieval (6 points) · about 25 min
 
-Two questions (one OSHA rule, one beam calculation), each asked two ways: plain, and with retrieved OSHA passages (RAG, as in Lab 08).
+Two questions (one OSHA rule, one beam calculation), each asked two ways: plain, and with retrieved OSHA passages (RAG, as in Lab 4).
 - **D1 (2 pts).** Write the search query for the OSHA question and show that the retrieved passages contain the answer (`has_answer` should print `True`).
 - **D2 (2 pts).** Run the 4 combinations (about 3–5 minutes on CPU) and score each answer: correct or not, and whether its citation (if any) points to a passage that really contains the value.
 - **D3 (2 pts).** In 3–4 sentences: what did retrieval fix? Did retrieval ever **hurt**? What would you change to make the system more reliable?
@@ -158,7 +158,7 @@ Small differences between your model outputs and a classmate's are normal (libra
 ## Tips
 
 - Start Part 1A early. It is the best midterm practice in this assignment.
-- The neural network in Part 1B was shown live in class. If you want to practice first, work through Part 3 of the [Lab 05 notebook](../../labs/lab05-first-neural-network/); it follows the same steps on building energy data.
+- The neural network in Part 1B was shown live in class. If you want to practice first, work through Part 3 of the [Practice 3 notebook](../../practice/practice3-first-neural-network/); it follows the same steps on building energy data.
 - The loops in Part 1C train 11 networks. Be patient: each one takes a few seconds.
 - In Part 2, start the first run early in a session. The model download (about 1 GB) happens once per Colab session.
 - If Colab disconnects, run the cells again from the top. Your typed answers in text cells are saved in your Drive copy.

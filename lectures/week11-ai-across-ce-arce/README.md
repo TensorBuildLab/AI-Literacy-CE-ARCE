@@ -1,7 +1,7 @@
 # Week 11 — AI Across Civil and Architectural Engineering: The Big Picture
 
 - **Class 1 (lecture) — slides:** [PDF](Week11_AI-Across-CE-ARCE.pdf) · [PowerPoint](Week11_AI-Across-CE-ARCE.pptx)
-- **Class 2 (lab day):** [Lab 10 — Build a Simple Engineering Agent](../../labs/lab10-engineering-agent/). Bring a charged laptop.
+- **Class 2 (lab day):** [Lab 5 — Build a Simple Engineering Agent](../../labs/lab5-engineering-agent/). Bring a charged laptop.
 - **Project:** [Proposal canvas](../../project/templates/proposal-canvas.md) (due this Sunday)
 
 ## Learning objectives
@@ -53,7 +53,7 @@ By the end of this week you can:
 ## Read / watch
 ### Required (≈ 35 min total)
 - **This week's slides 10 and 12 (geotechnical and water examples)** — in the [PDF](Week11_AI-Across-CE-ARCE.pdf) (about 5 minutes). Read them **before class**: we cover them only briefly, and the jigsaw activity builds on them.
-- **Google Machine Learning Crash Course — "Accuracy, recall, precision, and related metrics"** — <https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall> (about 20 minutes). The metrics used in Lab 11 (optional practice, shown at the Week 10 project kickoff).
+- **Google Machine Learning Crash Course — "Accuracy, recall, precision, and related metrics"** — <https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall> (about 20 minutes). The metrics used in Practice 4 (optional practice, shown at the Week 10 project kickoff).
 - **FHWA National Bridge Inventory** — <https://www.fhwa.dot.gov/bridge/nbi.cfm> (about 10 minutes). Where our Arizona data comes from; browse the "condition" tables to see how states compare.
 
 ### Optional
@@ -73,7 +73,7 @@ By the end of this week you can:
    <details><summary>Answer</summary>Recall = 25 ÷ 41 ≈ 61% (share of the real poor decks it found). Precision = 25 ÷ 50 = 50% (share of its alarms that were right).</details>
 
 ## Coming up
-- **Lab 10 (this week's lab day, the second class):** build five tools — `convert_units`, `beam_max_moment_and_deflection`, `search_osha`, `predict_concrete_strength`, and `count_doors` (a BIM-style query of a building's door schedule) — then run them in an agent loop, first with a rule-based brain and then with a small LLM that writes JSON tool calls; run six test tasks (one asks how many 90-minute fire-rated doors are on Level 2); add a step limit and a human-approval step. Lab due Sunday 11:59 pm (Arizona time) on Brightspace.
-- **Optional practice — [Lab 11 — End-to-End ML Workflow on Arizona Bridges](../../labs/lab11-bridges-end-to-end/):** an end-to-end ML project on the 8,573 Arizona bridges — frame the question, explore a map and age vs condition, build features, compare a baseline with logistic regression and a random forest, look at accuracy vs recall and feature importance, and write a short engineering memo. Use it as your project template. It was shown at the Week 10 project kickoff and is not collected.
-- **Due Sunday:** your team's two-page [project proposal canvas](../../project/templates/proposal-canvas.md) **and** your [team charter](../../project/templates/team-charter.md), plus Lab 10.
+- **Lab 5 (this week's lab day, the second class):** build five tools — `convert_units`, `beam_max_moment_and_deflection`, `search_osha`, `predict_concrete_strength`, and `count_doors` (a BIM-style query of a building's door schedule) — then run them in an agent loop, first with a rule-based brain and then with a small LLM that writes JSON tool calls; run six test tasks (one asks how many 90-minute fire-rated doors are on Level 2); add a step limit and a human-approval step. Lab due Sunday 11:59 pm (Arizona time) on Brightspace.
+- **Optional practice — [Practice 4 — End-to-End ML Workflow on Arizona Bridges](../../practice/practice4-bridges-end-to-end/):** an end-to-end ML project on the 8,573 Arizona bridges — frame the question, explore a map and age vs condition, build features, compare a baseline with logistic regression and a random forest, look at accuracy vs recall and feature importance, and write a short engineering memo. Use it as your project template. It was shown at the Week 10 project kickoff and is not collected.
+- **Due Sunday:** your team's two-page [project proposal canvas](../../project/templates/proposal-canvas.md) **and** your [team charter](../../project/templates/team-charter.md), plus Lab 5.
 - **Next week:** AI tools for engineers — choosing, using, and verifying them. Short quiz on this week at the start of class 1. HW3 is posted.

@@ -2,7 +2,7 @@
 
 **Due:** **Sunday of Week 11, 11:59 pm (Arizona time)**, on Brightspace, together with your [team charter](team-charter.md) · **Weight:** 10% of the project (20 points, charter included; see the [proposal rubric](../rubrics.md#1-proposal--20-points)) · **Length:** at most **2 pages** as a PDF · **AI-Assisted** (add an AI-use acknowledgment at the bottom) · **Late work:** project milestones have no grace days; −10% per day late, not accepted after 3 days
 
-Copy this file into a document, fill in every box, and delete the grey guidance text. Bullet points are fine. Aim for the word counts shown — short and specific is better than long and vague. Lab 11's engineering memo is a good model for the tone.
+Copy this file into a document, fill in every box, and delete the grey guidance text. Bullet points are fine. Aim for the word counts shown — short and specific is better than long and vague. Practice 4's engineering memo is a good model for the tone.
 
 ---
 

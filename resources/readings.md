@@ -5,7 +5,7 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 ## Week 1 — [What AI Is (and Isn't)](../lectures/week01-what-is-ai/)
 
 - **Elements of AI, Chapter 1 "What is AI?"** — <https://www.elementsofai.com/> (free; about 1 hour). It matches this week's definitions and the autonomy/adaptivity idea.
-- **Google Colab: "Welcome to Colaboratory"** — <https://colab.research.google.com/> (10 minutes). Sign in with a Google account before Lab 01 (Week 2).
+- **Google Colab: "Welcome to Colaboratory"** — <https://colab.research.google.com/> (10 minutes). Sign in with a Google account before Lab 1 (Week 2).
 
 ## Week 2 — [Zooming In: Machine Learning, Deep Learning, and Generative AI](../lectures/week02-ml-dl-genai/)
 
@@ -50,7 +50,7 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 ## Week 6 — [Neural Networks, Part 2](../lectures/week06-neural-networks-2/)
 
 **Required (≈ 40 min total)**
-- **CNN Explainer (Georgia Tech Polo Club)** — <https://poloclub.github.io/cnn-explainer/> (interactive, about 15 minutes). Click through a small CNN and watch filters, ReLU, and pooling at work. Best preparation for Lab 06.
+- **CNN Explainer (Georgia Tech Polo Club)** — <https://poloclub.github.io/cnn-explainer/> (interactive, about 15 minutes). Click through a small CNN and watch filters, ReLU, and pooling at work. Best preparation for Lab 3.
 - **3Blue1Brown: "But what is a convolution?"** — <https://www.youtube.com/watch?v=KuXjwB4LzSA> (video, about 23 minutes). Convolution explained with pictures; the image-processing section (blurring and edge detection) matches this week.
 
 **Optional**
@@ -74,7 +74,7 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 **Required (≈ 30 min total)** — HW2 is open, so the list is short:
 
 - **DAIR.AI Prompt Engineering Guide — [Introduction](https://www.promptingguide.ai/introduction)** and **[Few-shot prompting](https://www.promptingguide.ai/techniques/fewshot)** (≈ 20 min). Free, vendor-neutral.
-- **DAIR.AI — [Retrieval Augmented Generation (RAG)](https://www.promptingguide.ai/techniques/rag)** (≈ 10 min). A short overview of the pipeline you build in Lab 08.
+- **DAIR.AI — [Retrieval Augmented Generation (RAG)](https://www.promptingguide.ai/techniques/rag)** (≈ 10 min). A short overview of the pipeline you build in Lab 4.
 
 **Optional:**
 
@@ -89,14 +89,14 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 - **OWASP Top 10 for LLM Applications — Prompt Injection** — <https://genai.owasp.org/llmrisk/llm01-prompt-injection/> (about 15 minutes). Real attack patterns and defenses.
 
 ### Optional
-- **Hugging Face Agents Course, Unit 1 "Introduction to Agents"** — <https://huggingface.co/learn/agents-course/unit1/introduction> (free; about 1 hour). Tools, the thought–action–observation loop, and how LLMs call tools. Good extra preparation for Lab 10 (Week 11).
+- **Hugging Face Agents Course, Unit 1 "Introduction to Agents"** — <https://huggingface.co/learn/agents-course/unit1/introduction> (free; about 1 hour). Tools, the thought–action–observation loop, and how LLMs call tools. Good extra preparation for Lab 5 (Week 11).
 - **ReAct paper (Yao et al., 2022)** — <https://arxiv.org/abs/2210.03629> (10 minutes for the abstract and Figure 1). The original "reason + act" idea.
 
 ## Week 11 — [AI Across Civil and Architectural Engineering](../lectures/week11-ai-across-ce-arce/)
 
 ### Required (≈ 35 min total)
 - **This week's slides 10 and 12 (geotechnical and water examples)** — in the [PDF](../lectures/week11-ai-across-ce-arce/Week11_AI-Across-CE-ARCE.pdf) (about 5 minutes). Read them **before class**: we cover them only briefly, and the jigsaw activity builds on them.
-- **Google Machine Learning Crash Course — "Accuracy, recall, precision, and related metrics"** — <https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall> (about 20 minutes). The metrics used in Lab 11 (optional practice, shown at the Week 10 project kickoff).
+- **Google Machine Learning Crash Course — "Accuracy, recall, precision, and related metrics"** — <https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall> (about 20 minutes). The metrics used in Practice 4 (optional practice, shown at the Week 10 project kickoff).
 - **FHWA National Bridge Inventory** — <https://www.fhwa.dot.gov/bridge/nbi.cfm> (about 10 minutes). Where our Arizona data comes from; browse the "condition" tables to see how states compare.
 
 ### Optional
@@ -108,7 +108,7 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 ### Required (≈ 37 min total)
 
 - **OSHA excavation rules, 29 CFR 1926 Subpart P (eCFR)** — <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-P>. Open Appendix B and find Table B‑1 (maximum allowable slopes). 5 minutes. This is what "go to the primary source" looks like.
-- **Python documentation: the `assert` statement** — <https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement>. 2 minutes; you will see `assert` at work in the second class this week (Lab 12).
+- **Python documentation: the `assert` statement** — <https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement>. 2 minutes; you will see `assert` at work in the second class this week (Practice 5).
 - **Course AI-use guide** — [resources/ai-use-guide.md](../lectures/week12-ai-tools/../../resources/ai-use-guide.md). The acknowledgment template and the 5 checks. 10 minutes.
 - **NIST AI 600-1, Generative AI Profile (2024)** — <https://doi.org/10.6028/NIST.AI.600-1>. Skim Section 2, its list of 12 risks of generative AI (confabulation, data privacy, information security, intellectual property, and more). About 20 minutes; it previews Week 13.
 
@@ -121,8 +121,8 @@ Each week's reading list in one place. Required items are short (≤ 45 minutes 
 ### Required (≈ 45 min total)
 
 - **NIST AI Risk Management Framework** — <https://www.nist.gov/itl/ai-risk-management-framework>. Overview page with links to AI RMF 1.0 and the Generative AI Profile (NIST AI 600-1, July 2024). Skim the four functions; about 20 minutes. NIST updates its guidance — check for the current version.
-- **Mitchell et al., "Model Cards for Model Reporting" (2019)** — <https://arxiv.org/abs/1810.03993>. Read the list of model-card sections and one example card; about 15 minutes. You will write a model card in Lab 13.
-- **scikit-learn: Permutation feature importance** — <https://scikit-learn.org/stable/modules/permutation_importance.html>. How the importance tool in Lab 13 works, including its caution about correlated features; about 10 minutes.
+- **Mitchell et al., "Model Cards for Model Reporting" (2019)** — <https://arxiv.org/abs/1810.03993>. Read the list of model-card sections and one example card; about 15 minutes. You will write a model card in Lab 6.
+- **scikit-learn: Permutation feature importance** — <https://scikit-learn.org/stable/modules/permutation_importance.html>. How the importance tool in Lab 6 works, including its caution about correlated features; about 10 minutes.
 
 ### Optional
 

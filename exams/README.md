@@ -15,7 +15,7 @@ The exam rewards **understanding** — explaining *why* — more than memorizing
 ## Practice
 - **[Practice midterm](practice-midterm.md)** — same format, different numbers. Do it timed (75 min), then check the **[solutions](practice-midterm-solutions.md)**.
 - Redo the **Check yourself** questions at the bottom of each week's lecture page (Weeks 1–6).
-- Run the key cells in Labs 03–06 and explain each output out loud. (You did Labs 04 and 06 in class. Labs 03 and 05 were shown live and are optional practice.)
+- Run the key cells in Labs 2 and 3 and in Practice 2 and 3, and explain each output out loud. (You did Labs 2 and 3 in class. Practice 2 and 3 were shown live and are optional practice.)
 
 ## Checklist: you should be able to…
 

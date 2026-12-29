@@ -1,7 +1,7 @@
 # Week 2 — Zooming In: Machine Learning, Deep Learning, and Generative AI
 
 - **Class 1 (lecture) — slides:** [PDF](Week02_Zooming-In-ML-DL-GenAI.pdf) · [PowerPoint](Week02_Zooming-In-ML-DL-GenAI.pptx)
-- **Class 2 (lab day):** [Lab 01 — Python On-Ramp](../../labs/lab01-python-onramp/). Bring a charged laptop.
+- **Class 2 (lab day):** [Lab 1 — Python On-Ramp](../../labs/lab1-python-onramp/). Bring a charged laptop.
 - **Homework:** none this week. HW1 is posted in Week 3.
 
 ## Learning objectives
@@ -63,6 +63,6 @@ By the end of this week you can:
    <details><summary>Answer</summary>The new photos are not represented in the training data (different lighting, moisture, surface texture, staining), so the patterns the model learned may not apply and accuracy can drop. Before using it, collect and label a set of bridge-pier photos and test the model on them; retrain or fine-tune with such photos if needed, and keep an inspector in the loop.</details>
 
 ## Coming up
-- **Lab 01 (this week's lab day, the second class):** open Google Colab, learn just enough Python, and run a vision model and a small language model. The instructor and a TA are in the room to help. It ends with an **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. Bring a charged laptop. **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
+- **Lab 1 (this week's lab day, the second class):** open Google Colab, learn just enough Python, and run a vision model and a small language model. The instructor and a TA are in the room to help. It ends with an **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab. Bring a charged laptop. **Due:** Sunday 11:59 pm (Arizona time) of this week, on Brightspace.
 - **Homework:** none this week. HW1 is posted next week.
 - **Next week:** How Machines Learn, Part 1 — the simplest model (a straight line), its notation, and the cost function. Short quiz on this week at the start of class 1 of Week 3.

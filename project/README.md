@@ -61,7 +61,7 @@ The project is also where the course measures ABET student outcomes 3 (communica
 Every project belongs to one of four tracks. Pick the one that fits your question — not the one that sounds hardest. The [project ideas](project-ideas.md) page has 22 concrete starting points and a short list of key terms.
 
 ### Predict — machine learning on tabular or time-series data
-Train a model to predict an engineering quantity from data: linear or logistic regression, a **random forest** (many decision trees that vote — Lab 11), or a small neural network.
+Train a model to predict an engineering quantity from data: linear or logistic regression, a **random forest** (many decision trees that vote — Practice 4), or a small neural network.
 *Example:* predict 28-day concrete strength (MPa) from mix proportions; forecast next-hour traffic volume (vehicles/h).
 
 **A strong Predict project:**
@@ -73,17 +73,17 @@ Train a model to predict an engineering quantity from data: linear or logistic r
 
 ### See — computer vision
 Classify, detect, or measure something in images.
-*Example:* crack / no-crack classification with **transfer learning** (reusing a network trained on millions of other photos, as in Lab 06); pavement-damage types from road photos.
+*Example:* crack / no-crack classification with **transfer learning** (reusing a network trained on millions of other photos, as in Lab 3); pavement-damage types from road photos.
 
 **A strong See project:**
 - uses transfer learning or another method that fits a laptop or free Colab;
 - reports accuracy **and** a confusion matrix, with recall for the class that matters (missing a crack is worse than a false alarm);
 - shows and discusses the model's mistakes (real images, not just numbers);
-- tests robustness (blur, brightness, shadows, images from a different source) as in Lab 13;
+- tests robustness (blur, brightness, shadows, images from a different source) as in Lab 6;
 - respects privacy (no identifiable faces or license plates) and image licenses.
 
 ### Assist — a generative-AI tool for an engineering workflow
-Build a small LLM-based helper: a **retrieval-augmented generation (RAG)** assistant (the model answers from documents your code finds first — Lab 08), a tool-using agent (Lab 10), a summarizer, or a tool that pulls structured facts out of text.
+Build a small LLM-based helper: a **retrieval-augmented generation (RAG)** assistant (the model answers from documents your code finds first — Lab 4), a tool-using agent (Lab 5), a summarizer, or a tool that pulls structured facts out of text.
 *Example:* an OSHA excavation-rules assistant that answers with citations.
 
 **A strong Assist project:**
@@ -112,13 +112,13 @@ Your proposal, notebook, report, and presentation must all cover these. The rubr
 
 | Element | What it means | Where you saw or practiced it |
 |---|---|---|
-| **Problem statement and users** | The question, who would use the answer, and what decision it supports. | Lab 11 engineering memo |
-| **Data and its limits** | Source, license, size, what one row/image/document is, units, and what the data does *not* represent (region, years, building types, missing values, bias). | Labs 02, 11 |
-| **Method** | What you did and why it fits the problem. Enough detail that another team could repeat it. | Labs 04–06, 08, 10 |
-| **A baseline** | The simplest reasonable approach that your method must beat or be compared with (the average, a rule of thumb, a formula, the tool with no help). Without a baseline, a number like "MAE = 5 MPa" means nothing. | Labs 06, 11 |
-| **Evaluation with appropriate metrics** | Metrics that fit the task and how serious a mistake would be: MAE/RMSE in units, recall for rare failures, correctness rate for an assistant. Reported on unseen test data. | Labs 04, 11, 12 |
-| **Verification** | The course's five checks applied to your own results: **Restate, Units & magnitude, Independent check, Sources, Test & document.** | Lab 12 |
-| **Responsible-AI analysis** | Risks, bias, failure modes, and **who is accountable** if someone relies on your result. Use the NIST AI RMF ideas (Govern, Map, Measure, Manage) and a short model card. | Labs 13, 14 |
+| **Problem statement and users** | The question, who would use the answer, and what decision it supports. | Practice 4 engineering memo |
+| **Data and its limits** | Source, license, size, what one row/image/document is, units, and what the data does *not* represent (region, years, building types, missing values, bias). | Practice 1 and 4 |
+| **Method** | What you did and why it fits the problem. Enough detail that another team could repeat it. | Labs 2–5, and Practice 3 |
+| **A baseline** | The simplest reasonable approach that your method must beat or be compared with (the average, a rule of thumb, a formula, the tool with no help). Without a baseline, a number like "MAE = 5 MPa" means nothing. | Lab 3 and Practice 4 |
+| **Evaluation with appropriate metrics** | Metrics that fit the task and how serious a mistake would be: MAE/RMSE in units, recall for rare failures, correctness rate for an assistant. Reported on unseen test data. | Lab 2, and Practice 4 and 5 |
+| **Verification** | The course's five checks applied to your own results: **Restate, Units & magnitude, Independent check, Sources, Test & document.** | Practice 5 |
+| **Responsible-AI analysis** | Risks, bias, failure modes, and **who is accountable** if someone relies on your result. Use the NIST AI RMF ideas (Govern, Map, Measure, Manage) and a short model card. | Lab 6 and Practice 6 |
 | **AI-use statement** | Which AI tools you used, for what, what you checked, and confirmation that you are responsible for every line. | [Template](templates/ai-use-statement.md) |
 
 **The five verification checks** (from Week 12):
@@ -151,11 +151,11 @@ The project is **25% of your course grade**. Inside the project, the milestones 
 | Week | What happens | What you hand in |
 |---|---|---|
 | **10** | Project assigned at the project kickoff (the second class of Week 10). Read this guide and the ideas list. Form a team. | Team registration (Sunday of Week 10) |
-| **11** | Lab 11 (Arizona bridges), shown at the Week 10 kickoff, is a full worked example of the project workflow — use it as a model. The instructor posts the **check-in wave list** (A or B). | [Proposal canvas](templates/proposal-canvas.md) (2 pages, PDF) + [team charter](templates/team-charter.md) (Sunday of Week 11) |
+| **11** | Practice 4 (Arizona bridges), shown at the Week 10 kickoff, is a full worked example of the project workflow — use it as a model. The instructor posts the **check-in wave list** (A or B). | [Proposal canvas](templates/proposal-canvas.md) (2 pages, PDF) + [team charter](templates/team-charter.md) (Sunday of Week 11) |
 | **12** | Proposal feedback returned (wave A teams first, by class 1 of Week 12). Load your data and build the baseline. **Wave A check-ins** in the last 25 minutes of the second class of Week 12. | Wave A: [check-in form](templates/check-in.md) + notebook link, before the second class of Week 12 starts |
 | **13** | **Wave B check-ins** during the Week 13 lab. The **Week 16 presentation schedule** is posted. | Wave B: check-in form + notebook link, before the Week 13 lab starts |
-| **14** | AI Policy Workshop in the second class (the Lab 14 activity). The Lab 14 notebook ends with a project checklist for your team to work through on its own time. | – |
-| **15** | Lab 15: 5-minute **dry run** (a practice talk) with structured peer feedback ([Lab 15 page](../labs/lab15-project-dry-runs/)). | Draft slides (PDF) before the Week 15 lab starts; peer-feedback forms in the lab |
+| **14** | AI Policy Workshop in the second class (the Practice 6 activity). The Practice 6 notebook ends with a project checklist for your team to work through on its own time. | – |
+| **15** | Lab 7: 5-minute **dry run** (a practice talk) with structured peer feedback ([Lab 7 page](../labs/lab7-project-dry-runs/)). | Draft slides (PDF) before the Week 15 lab starts; peer-feedback forms in the lab |
 | **16** | Final presentations: 10 minutes + 3–5 minutes of questions. | Slides before your session; notebook, report, AI-use statement (team); reflection + peer evaluation (individual) |
 
 **Check-in waves.** Each check-in is a ~5-minute conversation with the instructor or TA at your laptop. Half the teams check in during the last 25 minutes of the second class of Week 12 (wave A); the rest during the Week 13 lab (wave B). The wave list is posted by Sunday of Week 11. Two teams may swap waves if both agree — tell the instructor. The requirement is the same in both waves: **your data loads and your baseline runs.**
@@ -173,7 +173,7 @@ The project is **25% of your course grade**. Inside the project, the milestones 
 | Proposal canvas | PDF, ≤ 2 pages | Sunday of Week 11, 11:59 pm | Use the [canvas template](templates/proposal-canvas.md). |
 | Check-in form | PDF or Markdown + a link to your notebook | Before your check-in class starts (Week 12 or 13) | Use the [check-in template](templates/check-in.md). Data loads and baseline runs. |
 | Dry-run slides | Draft slides (PDF) | Before the Week 15 lab starts | Graded on readiness, not polish. |
-| Peer-feedback forms | Paper or Brightspace form | In the Week 15 lab | Each student completes forms for the two teams they are assigned in Lab 15. |
+| Peer-feedback forms | Paper or Brightspace form | In the Week 15 lab | Each student completes forms for the two teams they are assigned in Lab 7. |
 | **Final slides** | PDF (and .pptx/Google Slides link if you like) | Before your Week 16 session starts | See the [presentation guide](templates/presentation-guide.md). |
 | **Final notebook** | `.ipynb` | Week 16 deadline on Brightspace | Start from the [starter notebook](Project_Starter_Notebook.ipynb). Must run top-to-bottom with **Runtime → Restart session and run all** in Colab, ideally in under 10 minutes on a CPU. |
 | **Cached outputs** (if your method is slow) | CSV files | With the notebook | Any model or AI tool that is slow to run (LLM answers, image features, a long training run): save its outputs to CSV and have the notebook **load them if the file exists** (the starter notebook shows how). **Graders run your notebook from the cached outputs** — they do not regenerate them. |
@@ -195,7 +195,7 @@ The project is **25% of your course grade**. Inside the project, the milestones 
 - Every team member must be able to explain any AI-generated code in your notebook. If nobody on the team understands a block, rewrite it or remove it.
 - In the **Assist** and **Evaluate** tracks, testing an AI model is part of the method: that part is **AI-Required**. Record the prompts, settings, dates, and outputs you analyze.
 - Use tools the university has approved for course work when you can (the approved list changes; check the current UA guidance). No one should have to pay for a tool to do this project. If you use a paid tool you already have, say so and make sure your main results can be reproduced with free tools.
-- The Lab 15 peer-feedback forms, the individual reflection, and the peer evaluation are **AI-Free** — your own words.
+- The Lab 7 peer-feedback forms, the individual reflection, and the peer evaluation are **AI-Free** — your own words.
 
 ### Data you **may** use
 - Any dataset in the course [`data/`](../data/) folder (CC BY 4.0 or U.S. Government public domain — give credit as in [`data/README.md`](../data/README.md)).
@@ -262,7 +262,7 @@ Small changes are normal — describe them at your check-in. A completely new to
 
 <details><summary><b>Can we reuse code from the labs?</b></summary>
 
-Yes, and you should. Lab 11 is a complete example of the project workflow. Say which lab the code came from and what you changed.
+Yes, and you should. Practice 4 is a complete example of the project workflow. Say which lab the code came from and what you changed.
 </details>
 
 <details><summary><b>Does every team member have to present?</b></summary>

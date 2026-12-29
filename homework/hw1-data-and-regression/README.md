@@ -14,14 +14,14 @@ Everything is done in the starter notebook (Open in Colab above). Written answer
 
 | Part | When you can start | Time | Optional practice |
 |---|---|---|---|
-| A — Explore the data | Right away. It uses the pandas and plotting steps shown live in class in Week 1. | about 1 hour | [Lab 02 — Working with Data](../../labs/lab02-working-with-data/) |
-| B — By hand (B1, B2) | After the Week 3 lecture (the cost function) | about 30 minutes | [Lab 03 — Model Representation and Cost](../../labs/lab03-model-and-cost/) |
+| A — Explore the data | Right away. It uses the pandas and plotting steps shown live in class in Week 1. | about 1 hour | [Practice 1 — Working with Data](../../practice/practice1-working-with-data/) |
+| B — By hand (B1, B2) | After the Week 3 lecture (the cost function) | about 30 minutes | [Practice 2 — Model Representation and Cost](../../practice/practice2-model-and-cost/) |
 | B — By hand (B3, B4) | After the Week 4 lecture (gradient descent) | about 30 minutes | — |
-| C — From scratch | After Lab 04 (Week 4) | about 1 hour 45 minutes | — |
-| D — scikit-learn | After Lab 04 (Week 4) | about 1 hour | — |
+| C — From scratch | After Lab 2 (Week 4) | about 1 hour 45 minutes | — |
+| D — scikit-learn | After Lab 2 (Week 4) | about 1 hour | — |
 | E — Memo | After Part D | about 30–45 minutes | — |
 
-Labs 02 and 03 are shown live in class. Their notebooks are not collected or graded, but working through them is the best practice for Parts A and B.
+Practice 1 and 2 are shown live in class. Their notebooks are not collected or graded, but working through them is the best practice for Parts A and B.
 
 ## Learning goals
 

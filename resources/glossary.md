@@ -55,7 +55,7 @@ Every key term from the weekly lecture pages, in alphabetical order. The week li
 | **Digital twin** | A digital model of a specific real asset, updated with its data and used to make decisions about it | [W11](../lectures/week11-ai-across-ce-arce/) |
 | **Distribution shift** | The data a model meets in use differ from the data it learned from, so its test score no longer applies | [W13](../lectures/week13-responsible-ai/) |
 | **Domain tool** | AI features built into engineering software (BIM, CAD, structural or energy analysis) | [W12](../lectures/week12-ai-tools/) |
-| **Dry run** | A practice talk. In Lab 15 each team gives a 5-minute version of its final talk and gets feedback | [W15](../lectures/week15-synthesis/) |
+| **Dry run** | A practice talk. In Lab 7 each team gives a 5-minute version of its final talk and gets feedback | [W15](../lectures/week15-synthesis/) |
 | **Early stopping** | Stopping training when the validation error stops improving | [W5](../lectures/week05-neural-networks-1/) |
 | **Embedding** | A vector (list of numbers) that represents a token; similar meanings → nearby vectors | [W7](../lectures/week07-generative-ai-1/) |
 | **Engineer of record (EOR)** | The licensed engineer responsible for a project's design, whose seal is on the design documents | [W14](../lectures/week14-ai-policy-ethics/) |
@@ -105,7 +105,7 @@ Every key term from the weekly lecture pages, in alphabetical order. The week li
 | **Logistic regression** | A classification model: weighted sum → sigmoid → probability → threshold | [W4](../lectures/week04-how-machines-learn-2/) |
 | **Logit** | The model's raw score for a token, before it is turned into a probability | [W7](../lectures/week07-generative-ai-1/) |
 | **Loss** | The error measure training tries to reduce (the cost J from Weeks 3–4) | [W5](../lectures/week05-neural-networks-1/) |
-| **Low deck (this week)** | A bridge deck rated 5 or lower on the 0–9 scale; Lab 11's "poor" is 4 or lower | [W13](../lectures/week13-responsible-ai/) |
+| **Low deck (this week)** | A bridge deck rated 5 or lower on the 0–9 scale; Practice 4's "poor" is 4 or lower | [W13](../lectures/week13-responsible-ai/) |
 | **m** | The number of examples in the dataset | [W3](../lectures/week03-how-machines-learn-1/) |
 | **Machine learning (ML)** | AI methods that learn patterns from data instead of following hand-written rules | [W1](../lectures/week01-what-is-ai/) |
 | **MAE** | Mean absolute error: the average size of a miss, in the target's units | [W3](../lectures/week03-how-machines-learn-1/) |

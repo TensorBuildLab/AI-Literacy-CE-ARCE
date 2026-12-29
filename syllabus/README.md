@@ -112,20 +112,20 @@ All assignments are weighted equally, although it is acknowledged they may be of
 | Wk. | Lecture day | Lab day |
 |---|---|---|
 | 1 | [Course Introduction; What AI Is (and Isn't)](../lectures/week01-what-is-ai/) |  |
-| 2 | [Zooming In: Machine Learning, Deep Learning, and Generative AI](../lectures/week02-ml-dl-genai/) | [Python On-Ramp](../labs/lab01-python-onramp/) |
+| 2 | [Zooming In: Machine Learning, Deep Learning, and Generative AI](../lectures/week02-ml-dl-genai/) | [Python On-Ramp](../labs/lab1-python-onramp/) |
 | 3 | [How Machines Learn, Part 1: Linear Regression and the Cost Function](../lectures/week03-how-machines-learn-1/) |  |
-| 4 | [How Machines Learn, Part 2: Gradient Descent and Generalization](../lectures/week04-how-machines-learn-2/) | [Gradient Descent](../labs/lab04-gradient-descent/) |
+| 4 | [How Machines Learn, Part 2: Gradient Descent and Generalization](../lectures/week04-how-machines-learn-2/) | [Gradient Descent](../labs/lab2-gradient-descent/) |
 | 5 | [Neural Networks, Part 1: Neurons, Layers, and Training](../lectures/week05-neural-networks-1/) |  |
-| 6 | [Neural Networks, Part 2: CNNs and Sequence Models](../lectures/week06-neural-networks-2/) | [Crack Detection with a CNN](../labs/lab06-cnn-crack-detection/) |
+| 6 | [Neural Networks, Part 2: CNNs and Sequence Models](../lectures/week06-neural-networks-2/) | [Crack Detection with a CNN](../labs/lab3-cnn-crack-detection/) |
 | 7 | [Generative AI, Part 1: How Large Language Models Work](../lectures/week07-generative-ai-1/) | [Midterm Exam (covers Weeks 1–6)](../exams/) |
-| 8 | [Generative AI, Part 2: Prompting, Retrieval, and Images](../lectures/week08-generative-ai-2/) | [Inside an LLM, and RAG](../labs/lab08-inside-llms-and-rag/) |
+| 8 | [Generative AI, Part 2: Prompting, Retrieval, and Images](../lectures/week08-generative-ai-2/) | [Inside an LLM, and RAG](../labs/lab4-inside-llms-and-rag/) |
 | 9 | Spring Break, no class |  |
 | 10 | [AI Agents: From Answering to Acting](../lectures/week10-ai-agents/) |  |
-| 11 | [AI Across Civil and Architectural Engineering: The Big Picture](../lectures/week11-ai-across-ce-arce/) | [Build a Simple Engineering Agent](../labs/lab10-engineering-agent/) |
+| 11 | [AI Across Civil and Architectural Engineering: The Big Picture](../lectures/week11-ai-across-ce-arce/) | [Build a Simple Engineering Agent](../labs/lab5-engineering-agent/) |
 | 12 | [AI Tools for Engineers: Choosing, Using, and Verifying](../lectures/week12-ai-tools/) |  |
-| 13 | [Responsible AI: Reliability, Bias, and Transparency](../lectures/week13-responsible-ai/) | [Stress-Testing Models](../labs/lab13-stress-testing-models/) |
+| 13 | [Responsible AI: Reliability, Bias, and Transparency](../lectures/week13-responsible-ai/) | [Stress-Testing Models](../labs/lab6-stress-testing-models/) |
 | 14 | [AI Policy, Ethics, and Professional Practice](../lectures/week14-ai-policy-ethics/) |  |
-| 15 | [Synthesis: The Big Picture, Revisited](../lectures/week15-synthesis/) | [Project Dry Runs](../labs/lab15-project-dry-runs/) |
+| 15 | [Synthesis: The Big Picture, Revisited](../lectures/week15-synthesis/) | [Project Dry Runs](../labs/lab7-project-dry-runs/) |
 | 16 | [Final Project Presentations](../project/) |  |
 
 ## Classroom Behavior Policy

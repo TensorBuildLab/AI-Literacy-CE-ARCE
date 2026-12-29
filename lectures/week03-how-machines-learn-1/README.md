@@ -1,7 +1,7 @@
 # Week 3 — How Machines Learn, Part 1: Linear Regression and the Cost Function
 
 - **Class 1 (lecture) — slides:** [PDF](Week03_How-Machines-Learn-1.pdf) · [PowerPoint](Week03_How-Machines-Learn-1.pptx)
-- **Class 2 (live demonstration):** *Fit a Line and Measure the Error, Shown Live* — slides [PDF](Week03b_Fit-a-Line-Live.pdf) · [PowerPoint](Week03b_Fit-a-Line-Live.pptx) · built from the optional-practice notebook [Lab 03 — Model Representation and Cost](../../labs/lab03-model-and-cost/)
+- **Class 2 (live demonstration):** *Fit a Line and Measure the Error, Shown Live* — slides [PDF](Week03b_Fit-a-Line-Live.pdf) · [PowerPoint](Week03b_Fit-a-Line-Live.pptx) · built from the optional-practice notebook [Practice 2 — Model Representation and Cost](../../practice/practice2-model-and-cost/)
 - **Homework:** [HW1 — Data and Regression](../../homework/hw1-data-and-regression/) (posted this week, due end of Week 5)
 
 ## Learning objectives
@@ -59,6 +59,6 @@ By the end of this week you can:
    <details><summary>Answer</summary>No. An average miss of about 12 MPa is large compared with typical specified strengths of roughly 20–40 MPa, and the line explains only about a quarter of the variation. It ignores age and other ingredients, misses the curved (Abrams' law) shape, and is based on laboratory data. Acceptance should rely on standard tests; the model could at most help screen ideas.</details>
 
 ## Coming up
-- **Second class this week (live demonstration):** *Fit a Line and Measure the Error, Shown Live*. It follows the [Lab 03 — Model Representation and Cost](../../labs/lab03-model-and-cost/) notebook: write `predict` and `compute_cost`, plot the cost bowl and contour map, search for the best (w, b), and compare with `numpy.polyfit`. A laptop is optional, and nothing is collected. Lab 03 is optional practice.
+- **Second class this week (live demonstration):** *Fit a Line and Measure the Error, Shown Live*. It follows the [Practice 2 — Model Representation and Cost](../../practice/practice2-model-and-cost/) notebook: write `predict` and `compute_cost`, plot the cost bowl and contour map, search for the best (w, b), and compare with `numpy.polyfit`. A laptop is optional, and nothing is collected. Practice 2 is optional practice.
 - **HW1 — Data and Regression** is posted: Part B (by hand) is AI-Free; the other parts are AI-Assisted. **Due end of Week 5, Sunday 11:59 pm** on Brightspace.
-- **Next week:** How Machines Learn, Part 2 — gradient descent, the learning rate, more features, train/test splits, and overfitting. Short quiz on this week at the start of class 1 of Week 4. Lab 04 is in the second class of Week 4: bring a charged laptop.
+- **Next week:** How Machines Learn, Part 2 — gradient descent, the learning rate, more features, train/test splits, and overfitting. Short quiz on this week at the start of class 1 of Week 4. Lab 2 is in the second class of Week 4: bring a charged laptop.

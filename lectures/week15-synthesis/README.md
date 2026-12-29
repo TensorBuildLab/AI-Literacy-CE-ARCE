@@ -1,7 +1,7 @@
 # Week 15 — Synthesis: The Big Picture, Revisited
 
 - **Class 1 (lecture) — slides:** [PDF](Week15_Synthesis.pdf) · [PowerPoint](Week15_Synthesis.pptx)
-- **Class 2 (lab day):** [Lab 15 — Project Dry Runs](../../labs/lab15-project-dry-runs/)
+- **Class 2 (lab day):** [Lab 7 — Project Dry Runs](../../labs/lab7-project-dry-runs/)
 - **Homework:** none — focus on your [final project](../../project/)
 
 ## Learning objectives
@@ -38,7 +38,7 @@ By the end of this week, you can:
 | PE license | Professional Engineer license; lets you seal engineering work and makes you responsible for it |
 | Hype | Claims about a technology that go beyond the evidence |
 | AI-use statement | A short, specific note saying which AI tools you used, for what, and how you checked their output |
-| Dry run | A practice talk. In Lab 15 each team gives a 5-minute version of its final talk and gets feedback |
+| Dry run | A practice talk. In Lab 7 each team gives a 5-minute version of its final talk and gets feedback |
 | RFI | Request for information: a contractor's written question to the design team during construction |
 
 ## Read / watch
@@ -64,7 +64,7 @@ By the end of this week, you can:
    <details><summary>Answer</summary>A "model" that always says "no crack" also scores 97%. Compare against that baseline and check recall (the share of real cracks found) on the cracked class — missing cracks is the costly error.</details>
 
 3. Which model in this course did NOT learn by gradient descent on a cost function, and how did it work instead?
-   <details><summary>Answer</summary>The Week 10 agent did no new training: it wrapped an already-trained LLM in a loop with tools. (Random forests from Lab 11 also learn differently — by splitting the data — not by gradient descent.)</details>
+   <details><summary>Answer</summary>The Week 10 agent did no new training: it wrapped an already-trained LLM in a loop with tools. (Random forests from Practice 4 also learn differently — by splitting the data — not by gradient descent.)</details>
 
 4. Give the four questions to ask before relying on an AI tool at work.
    <details><summary>Answer</summary>(1) Is this data allowed in this tool? (2) Can I verify the answer on my own? (3) What happens if it is wrong? (4) Who needs to know AI was used? If all four are handled: use it, verify it, own it.</details>
@@ -74,6 +74,6 @@ By the end of this week, you can:
 
 ## Coming up
 
-- **Lab day — Lab 15:** each team gives a 5-minute practice talk (dry run) and gets structured feedback from classmates and the instructor. The dry run is 5% of the project grade; it is not one of the graded labs. If you must miss it for an excused reason, reschedule with the instructor within one week.
+- **Lab day — Lab 7:** each team gives a 5-minute practice talk (dry run) and gets structured feedback from classmates and the instructor. The dry run is 5% of the project grade; it is not one of the graded labs. If you must miss it for an excused reason, reschedule with the instructor within one week.
 - **Course evaluations:** please complete the university course survey before its deadline. Specific comments help most.
 - **Week 16 (finals week):** final project presentations — 10 minutes plus 3–5 minutes of questions (8-minute talks if the section uses that option; check the schedule on Brightspace). Due at the same time: the final notebook, the report (≤ 6 pages) with the AI-use statement, and your individual reflection and peer evaluation. See the [project guide](../../project/) for the official rubric.

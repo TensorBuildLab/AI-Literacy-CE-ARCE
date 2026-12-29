@@ -1,8 +1,8 @@
 # Week 1 — What AI Is (and Isn't)
 
 - **Class 1 (lecture) — slides:** [PDF](Week01_What-AI-Is-and-Isnt.pdf) · [PowerPoint](Week01_What-AI-Is-and-Isnt.pptx) · in-class quiz (printable): [PDF](Week01_Is-It-AI_Quiz.pdf) · [Word](Week01_Is-It-AI_Quiz.docx)
-- **Class 2 (live demonstration):** *Python and Engineering Data, Shown Live* — slides [PDF](Week01b_Python-and-Data-Live.pdf) · [PowerPoint](Week01b_Python-and-Data-Live.pptx) · built from the optional-practice notebook [Lab 02 — Working with Data](../../labs/lab02-working-with-data/)
-- **Lab:** none this week. The first lab, [Lab 01 — Python On-Ramp](../../labs/lab01-python-onramp/), is in the second class of Week 2.
+- **Class 2 (live demonstration):** *Python and Engineering Data, Shown Live* — slides [PDF](Week01b_Python-and-Data-Live.pdf) · [PowerPoint](Week01b_Python-and-Data-Live.pptx) · built from the optional-practice notebook [Practice 1 — Working with Data](../../practice/practice1-working-with-data/)
+- **Lab:** none this week. The first lab, [Lab 1 — Python On-Ramp](../../labs/lab1-python-onramp/), is in the second class of Week 2.
 
 ## Learning objectives
 By the end of this week you can:
@@ -35,7 +35,7 @@ By the end of this week you can:
 
 ## Read / watch
 - **Elements of AI, Chapter 1 "What is AI?"** — <https://www.elementsofai.com/> (free; about 1 hour). It matches this week's definitions and the autonomy/adaptivity idea.
-- **Google Colab: "Welcome to Colaboratory"** — <https://colab.research.google.com/> (10 minutes). Sign in with a Google account before Lab 01 (Week 2).
+- **Google Colab: "Welcome to Colaboratory"** — <https://colab.research.google.com/> (10 minutes). Sign in with a Google account before Lab 1 (Week 2).
 
 ## Check yourself
 1. Give one example of AI in civil engineering and one in architectural engineering.
@@ -50,5 +50,5 @@ By the end of this week you can:
    <details><summary>Answer</summary>Artificial intelligence ⊃ machine learning ⊃ deep learning ⊃ generative AI.</details>
 
 ## Coming up
-- **Second class this week (live demonstration):** *Python and Engineering Data, Shown Live* — a first look at Google Colab, Python, and a real dataset, on the projector. A laptop is optional, and nothing is collected. The notebook it is built from, [Lab 02 — Working with Data](../../labs/lab02-working-with-data/), is optional practice.
-- **Next week:** zoom into machine learning, deep learning, and generative AI. Short quiz on this week at the start of class 1. The first lab is in the second class of Week 2 — **Lab 01:** open Google Colab, learn just enough Python, and run a vision model and a small language model. Bring a charged laptop.
+- **Second class this week (live demonstration):** *Python and Engineering Data, Shown Live* — a first look at Google Colab, Python, and a real dataset, on the projector. A laptop is optional, and nothing is collected. The notebook it is built from, [Practice 1 — Working with Data](../../practice/practice1-working-with-data/), is optional practice.
+- **Next week:** zoom into machine learning, deep learning, and generative AI. Short quiz on this week at the start of class 1. The first lab is in the second class of Week 2 — **Lab 1:** open Google Colab, learn just enough Python, and run a vision model and a small language model. Bring a charged laptop.

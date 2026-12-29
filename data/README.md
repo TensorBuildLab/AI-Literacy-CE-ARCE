@@ -1,6 +1,6 @@
 # Course Datasets
 
-All datasets used in labs, homework, and suggested final projects live in this folder, so notebooks keep working even if an outside website changes. Each one is either licensed **CC BY 4.0** (free to reuse with credit) or a **U.S. Government work** (public domain). We cleaned them lightly: renamed columns to plain English with units and converted units where noted. Other cleaning is described per file. (The concrete file keeps 25 exact duplicate rows from the original — finding them is part of Lab 02.)
+All datasets used in labs, homework, and suggested final projects live in this folder, so notebooks keep working even if an outside website changes. Each one is either licensed **CC BY 4.0** (free to reuse with credit) or a **U.S. Government work** (public domain). We cleaned them lightly: renamed columns to plain English with units and converted units where noted. Other cleaning is described per file. (The concrete file keeps 25 exact duplicate rows from the original — finding them is part of Practice 1.)
 
 **Loading a file in Colab:**
 
@@ -12,13 +12,13 @@ df = pd.read_csv(BASE + "concrete_strength.csv")
 
 | File | Discipline | Rows | What one row is | Used in |
 |---|---|---|---|---|
-| `concrete_strength.csv` | Structures / materials | 1,030 | One concrete mix tested at one age | Weeks 2–5, Labs 02–04 & 10, HW2–HW3, midterm, project starter |
-| `building_energy_efficiency.csv` | Building energy (ARCE) | 768 | One simulated building shape | Weeks 3, 5 & 13, Labs 05 & 13, HW1 |
-| `concrete_cracks_sample.zip` | Inspection / computer vision | 1,200 images | One 227×227 photo of a concrete surface | Week 6, Labs 01, 06 & 13 |
-| `metro_traffic_volume.csv` | Transportation | 40,575 | One hour of traffic on I‑94 | Week 6, Lab 06 (bonus), projects |
+| `concrete_strength.csv` | Structures / materials | 1,030 | One concrete mix tested at one age | Weeks 2–5, Labs 2 and 5, and Practice 1 and 2, HW2–HW3, midterm, project starter |
+| `building_energy_efficiency.csv` | Building energy (ARCE) | 768 | One simulated building shape | Weeks 3, 5 & 13, Lab 6 and Practice 3, HW1 |
+| `concrete_cracks_sample.zip` | Inspection / computer vision | 1,200 images | One 227×227 photo of a concrete surface | Week 6, Labs 1, 3 and 6 |
+| `metro_traffic_volume.csv` | Transportation | 40,575 | One hour of traffic on I‑94 | Week 6, Lab 3 (bonus), projects |
 | `house_energy_hourly.csv` | Building operation (ARCE) | 3,290 | One hour in a low-energy house | Projects |
-| `arizona_bridges_nbi2024.csv` | Infrastructure asset management | 8,573 | One Arizona bridge | Weeks 11 & 13, Labs 11 & 13, projects |
-| `osha/` | Construction safety (text) | 2 documents | OSHA excavation and fall-protection rules | Week 8, Labs 08, 10 & 12, HW2–HW3 |
+| `arizona_bridges_nbi2024.csv` | Infrastructure asset management | 8,573 | One Arizona bridge | Weeks 11 & 13, Lab 6 and Practice 4, projects |
+| `osha/` | Construction safety (text) | 2 documents | OSHA excavation and fall-protection rules | Week 8, Labs 4 and 5, and Practice 5, HW2–HW3 |
 
 ---
 

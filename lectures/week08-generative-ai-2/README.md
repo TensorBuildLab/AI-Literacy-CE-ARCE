@@ -1,7 +1,7 @@
 # Week 8 — Generative AI, Part 2: Prompting, Retrieval, and Images
 
 - **Class 1 (lecture) — slides:** [PDF](Week08_Generative-AI-2.pdf) · [PowerPoint](Week08_Generative-AI-2.pptx) · **Quiz:** Week 7 quiz at the start of class 1
-- **Class 2 (lab day):** [Lab 08 — Inside an LLM, and RAG](../../labs/lab08-inside-llms-and-rag/). Bring a charged laptop.
+- **Class 2 (lab day):** [Lab 4 — Inside an LLM, and RAG](../../labs/lab4-inside-llms-and-rag/). Bring a charged laptop.
 - **Homework:** [HW2 — Neural Networks and Language Models](../../homework/hw2-neural-networks-and-llms/) (posted in Week 6, due Sunday 11:59 pm at the end of Week 10; Week 9 is spring break)
 
 ## Learning objectives
@@ -19,7 +19,7 @@ By the end of this week, you can:
 - **A prompt is a specification.** Like the scope of work you would give an intern: anything you leave out, the model fills with a guess — silently. Give a role, the context it can't know (project, code edition, units), one clear task, constraints, an output format you can check, examples if useful ("few-shot"), and ask it to list assumptions and show steps with units.
 - **Good prompts make errors visible, not impossible.** Written steps are not proof; a model can show tidy steps and still be wrong.
 - **Four failure modes to expect:** hallucinated citations (code sections, tables, papers), unit mistakes (psi vs. MPa, kN·m vs. kip·ft), overconfidence (wrong answers sound as sure as right ones), and **sycophancy** (it changes a correct answer when you push back — e.g., agreeing that 1:1 is fine for Type C soil, when 1:1 is the Type B limit).
-- **Retrieval-augmented generation (RAG)** turns a closed-book exam into an open-book exam: split documents into chunks, turn each into a vector, retrieve the chunks most similar to the question (cosine similarity), and have the model answer **only from them, with citations**. For the Lab 08 question — *maximum allowable slope for an excavation in Type C soil less than 20 ft deep* — the grounded answer is **1½H:1V (34°)**, from OSHA 29 CFR 1926 Subpart P, Appendix B, Table B-1. RAG suits codes, specs, and project documents such as RFIs (requests for information), submittals, and O&M (operation and maintenance) manuals.
+- **Retrieval-augmented generation (RAG)** turns a closed-book exam into an open-book exam: split documents into chunks, turn each into a vector, retrieve the chunks most similar to the question (cosine similarity), and have the model answer **only from them, with citations**. For the Lab 4 question — *maximum allowable slope for an excavation in Type C soil less than 20 ft deep* — the grounded answer is **1½H:1V (34°)**, from OSHA 29 CFR 1926 Subpart P, Appendix B, Table B-1. RAG suits codes, specs, and project documents such as RFIs (requests for information), submittals, and O&M (operation and maintenance) manuals.
 - **RAG fails when retrieval fails:** word-matching misses meaning ("really soft clay" finds soil definitions, not the slope table), chunks lose their headings (a "3/4:1" line that belongs to Type A soil), tables stored as images can't be searched (in the eCFR, Table B-1 is a picture), and old documents stay in the index. Always look at *what was retrieved*.
 - **Multimodal models** read photos, drawings, and charts — useful for first passes, unreliable for dimensions, scales, and small text.
 - **Diffusion models** generate images by starting from pure noise and removing predicted noise step by step, steered by the text prompt. A concept image has mood and massing, but no structure, code compliance, dimensions, MEP (mechanical, electrical, plumbing) space, or physics — it is a quick rough sketch, not a design.
@@ -51,7 +51,7 @@ By the end of this week, you can:
 **Required (≈ 30 min total)** — HW2 is open, so the list is short:
 
 - **DAIR.AI Prompt Engineering Guide — [Introduction](https://www.promptingguide.ai/introduction)** and **[Few-shot prompting](https://www.promptingguide.ai/techniques/fewshot)** (≈ 20 min). Free, vendor-neutral.
-- **DAIR.AI — [Retrieval Augmented Generation (RAG)](https://www.promptingguide.ai/techniques/rag)** (≈ 10 min). A short overview of the pipeline you build in Lab 08.
+- **DAIR.AI — [Retrieval Augmented Generation (RAG)](https://www.promptingguide.ai/techniques/rag)** (≈ 10 min). A short overview of the pipeline you build in Lab 4.
 
 **Optional:**
 
@@ -78,6 +78,6 @@ By the end of this week, you can:
 
 ## Coming up
 
-- **Lab day:** [Lab 08 — Inside an LLM, and RAG](../../labs/lab08-inside-llms-and-rag/): tokens, next-token probabilities, temperature, embeddings, and a mini-RAG over OSHA Subpart P.
+- **Lab day:** [Lab 4 — Inside an LLM, and RAG](../../labs/lab4-inside-llms-and-rag/): tokens, next-token probabilities, temperature, embeddings, and a mini-RAG over OSHA Subpart P.
 - **Week 9:** spring break — no class. HW2 is due at the end of Week 10. The Week 8 quiz is at the start of class 1 of Week 10.
-- **Week 10:** AI agents — from answering to acting: model + tools + memory + loop. You will reuse your Lab 08 retriever as an agent tool in Lab 10 (Week 11). The second class of Week 10 is the project kickoff: the final project is assigned and teams form.
+- **Week 10:** AI agents — from answering to acting: model + tools + memory + loop. You will reuse your Lab 4 retriever as an agent tool in Lab 5 (Week 11). The second class of Week 10 is the project kickoff: the final project is assigned and teams form.

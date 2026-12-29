@@ -2,7 +2,7 @@
 
 Everything here appears in the labs. Keep this page open while you work.
 
-## Basics (Lab 01)
+## Basics (Lab 1)
 ```python
 w = 12.0                      # variable (kN/m); text after # is a comment
 L = 6.0
@@ -40,7 +40,7 @@ np.sqrt(x), np.exp(x), np.log(x)
 W @ x                         # matrix times vector (neural networks, Week 5)
 ```
 
-## pandas — tables of data (Lab 02)
+## pandas — tables of data (Practice 1)
 ```python
 import pandas as pd
 df = pd.read_csv(get_data("concrete_strength.csv"))   # get_data() is in every setup cell
@@ -69,7 +69,7 @@ plt.show()
 # also: plt.plot(x, y), plt.hist(values, bins=30), plt.legend(), plt.grid(True)
 ```
 
-## scikit-learn — machine learning (Labs 04–06, 11–13)
+## scikit-learn — machine learning (Labs 2, 3 and 6, and Practice 3–5)
 ```python
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
@@ -87,7 +87,7 @@ pred = model.predict(scaler.transform(X_test))
 mean_absolute_error(y_test, pred), r2_score(y_test, pred)
 ```
 
-## Language models with transformers (Labs 01, 08, 10, 12)
+## Language models with transformers (Labs 1, 4 and 5, and Practice 5)
 ```python
 from transformers import pipeline
 chat = pipeline("text-generation", model="Qwen/Qwen2.5-0.5B-Instruct")

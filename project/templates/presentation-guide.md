@@ -30,7 +30,7 @@ Backup slides (after the last slide, not presented): extra results, model settin
 
 **8-minute talks:** keep every row, and shorten each one by about 20% (for example, Results 1:15, Data 1:00). Do not cut Verification or Responsible AI.
 
-This is the same outline the Week 15 lecture shows. The Lab 15 dry run uses a 5-minute version of it.
+This is the same outline the Week 15 lecture shows. The Lab 7 dry run uses a 5-minute version of it.
 
 ---
 

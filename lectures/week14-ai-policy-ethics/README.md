@@ -1,12 +1,12 @@
 # Week 14 — AI Policy, Ethics, and Professional Practice
 
 - **Class 1 (lecture) — slides:** [PDF](Week14_AI-Policy-Ethics.pdf) · [PowerPoint](Week14_AI-Policy-Ethics.pptx)
-- **Class 2 (workshop):** *AI Policy Workshop* — slides [PDF](Week14b_AI-Policy-Workshop.pdf) · [PowerPoint](Week14b_AI-Policy-Workshop.pptx) · workshop material: [Lab 14 — AI Policy Workshop](../../labs/lab14-policy-workshop/) (a team activity in class; nothing is submitted)
+- **Class 2 (workshop):** *AI Policy Workshop* — slides [PDF](Week14b_AI-Policy-Workshop.pdf) · [PowerPoint](Week14b_AI-Policy-Workshop.pptx) · workshop material: [Practice 6 — AI Policy Workshop](../../practice/practice6-policy-workshop/) (a team activity in class; nothing is submitted)
 - **Homework:** [HW3 — Responsible AI in Practice](../../homework/hw3-responsible-ai-in-practice/) (due Sunday 11:59 pm, Arizona time, at the end of this week)
 
 > Policy changes fast. The facts in this lecture were checked in November 2026. Before you rely on any date or rule, check the current version of the source.
 
-**Before class 1:** read the three appendix slides (A1–A3) at the end of the slide deck. They cover intellectual property, the data-classification table, and the course's AI-use labels. The lecture only summarizes them, and the AI Policy Workshop (Lab 14) starts from the data table.
+**Before class 1:** read the three appendix slides (A1–A3) at the end of the slide deck. They cover intellectual property, the data-classification table, and the course's AI-use labels. The lecture only summarizes them, and the AI Policy Workshop (Practice 6) starts from the data table.
 
 ## Learning objectives
 
@@ -110,6 +110,6 @@ By the end of this week, you can:
 
 ## Coming up
 
-- **Second class this week — AI Policy Workshop (the Lab 14 activity):** teams write a one-page AI-use policy for a small CE/ARCE firm from a nine-part template and test it on five scenarios. The workshop takes the whole class. It is a team activity in class: nothing is submitted, and participation is noted.
+- **Second class this week — AI Policy Workshop (the Practice 6 activity):** teams write a one-page AI-use policy for a small CE/ARCE firm from a nine-part template and test it on five scenarios. The workshop takes the whole class. It is a team activity in class: nothing is submitted, and participation is noted.
 - **Sunday 11:59 pm (Arizona time):** HW3 is due.
-- **Next week (Week 15):** synthesis — how the whole course connects, AI in your career, and final-presentation logistics. A quiz on this week opens class 1 of Week 15. Lab 15 (project dry runs) is in the second class of Week 15.
+- **Next week (Week 15):** synthesis — how the whole course connects, AI in your career, and final-presentation logistics. A quiz on this week opens class 1 of Week 15. Lab 7 (project dry runs) is in the second class of Week 15.

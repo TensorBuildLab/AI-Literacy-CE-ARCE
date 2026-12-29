@@ -17,8 +17,8 @@ Everything happens in the starter notebook (Colab link above). Written answers g
 
 | Part | You need | Optional practice |
 |---|---|---|
-| A | The Week 12 lecture (the 5 checks). You also see the checks used live in the second class of Week 12. | [Lab 12 — Trust but Verify](../../labs/lab12-trust-but-verify/) (not collected or graded) |
-| B | The Week 13 lecture (distribution shift, subgroups) and Lab 13, which you do in class in Week 13 | — |
+| A | The Week 12 lecture (the 5 checks). You also see the checks used live in the second class of Week 12. | [Practice 5 — Trust but Verify](../../practice/practice5-trust-but-verify/) (not collected or graded) |
+| B | The Week 13 lecture (distribution shift, subgroups) and Lab 6, which you do in class in Week 13 | — |
 | C | The Week 13 lecture (NIST AI RMF) and the Week 14 lecture (professional ethics, responsible charge) | — |
 
 ## Learning goals
@@ -98,8 +98,8 @@ The notebook runs top to bottom, and plots have titles and axis labels with unit
 Late work: see the syllabus late-work table (two grace days per semester, then −10% per day, up to 3 days). Academic-integrity rules follow the syllabus. Remember: Part A must be your own work without AI tools.
 
 ## Helpful references
-- The 5-check workflow: the Week 12 lecture ([slides](../../lectures/week12-ai-tools/)) and the live demonstration in the second class of Week 12. [Lab 12 — Trust but Verify](../../labs/lab12-trust-but-verify/) is the optional practice notebook for it.
-- [Lab 13 — Stress-Testing Models](../../labs/lab13-stress-testing-models/) (stress tests, subgroups, model cards), done in class in Week 13.
+- The 5-check workflow: the Week 12 lecture ([slides](../../lectures/week12-ai-tools/)) and the live demonstration in the second class of Week 12. [Practice 5 — Trust but Verify](../../practice/practice5-trust-but-verify/) is the optional practice notebook for it.
+- [Lab 6 — Stress-Testing Models](../../labs/lab6-stress-testing-models/) (stress tests, subgroups, model cards), done in class in Week 13.
 - NIST, *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*, 2023: <https://www.nist.gov/itl/ai-risk-management-framework>
 - NSPE Code of Ethics for Engineers: <https://www.nspe.org/career-growth/nspe-code-ethics-engineers>
 - ASCE Code of Ethics: <https://www.asce.org/career-growth/ethics/code-of-ethics>

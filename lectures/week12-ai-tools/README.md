@@ -1,10 +1,10 @@
 # Week 12 — AI Tools for Engineers: Choosing, Using, and Verifying
 
 - **Class 1 (lecture) — slides:** [PDF](Week12_AI-Tools-for-Engineers.pdf) · [PowerPoint](Week12_AI-Tools-for-Engineers.pptx)
-- **Class 2 (live demonstration):** *Trust but Verify, Together* — slides [PDF](Week12b_Trust-but-Verify-Together.pdf) · [PowerPoint](Week12b_Trust-but-Verify-Together.pptx) · built from the optional-practice notebook [Lab 12 — Trust but Verify](../../labs/lab12-trust-but-verify/) · project check-ins, wave 1, in the last 25 minutes
+- **Class 2 (live demonstration):** *Trust but Verify, Together* — slides [PDF](Week12b_Trust-but-Verify-Together.pdf) · [PowerPoint](Week12b_Trust-but-Verify-Together.pptx) · built from the optional-practice notebook [Practice 5 — Trust but Verify](../../practice/practice5-trust-but-verify/) · project check-ins, wave 1, in the last 25 minutes
 - **Homework:** [HW3 — Responsible AI in Practice](../../homework/hw3-responsible-ai-in-practice/) (posted this week, due end of Week 14, Sunday 11:59 pm)
 
-*Project:* proposal feedback is returned this week. Progress check-ins run in two waves: half the teams in the last 25 minutes of the second class this week, the rest in Lab 13 (Week 13). Before your check-in, have your data loading and a **baseline** model running (the simplest reasonable model a real model must beat), and upload the check-in form and your notebook link on Brightspace.
+*Project:* proposal feedback is returned this week. Progress check-ins run in two waves: half the teams in the last 25 minutes of the second class this week, the rest in Lab 6 (Week 13). Before your check-in, have your data loading and a **baseline** model running (the simplest reasonable model a real model must beat), and upload the check-in form and your notebook link on Brightspace.
 
 ## Learning objectives
 
@@ -22,14 +22,14 @@ By the end of this week, you can:
 - **Five questions before you use a tool:** Is it the right kind of tool for the task (sometimes a spreadsheet or formula is better)? How accurate is it on *your* kind of problem — test it on cases you know? What data will it see, store, or train on? What does it cost, including your time to check it? What do its terms and license allow?
 - **Classify data before you paste it.** The course uses one scheme: **Public** (published codes, course datasets) can go into most tools. **Internal** work needs a university- or firm-approved tool. **Confidential (client)** data under a contract or NDA goes only where the contract and policy allow — often nowhere. **Restricted** data (personal information and security-sensitive infrastructure details): don't paste. Deleting a client's name does not make a report public.
 - **Match your reliance on AI to the risk.** Where an undetected error is costly and hard to check (a final foundation design), avoid AI or require expert review. Where errors are costly but easy to check (a beam calculation), use AI and verify every result.
-- **The 5-check verification workflow** — use these names in Lab 12, HW3, and your project:
+- **The 5-check verification workflow** — use these names in Practice 5, HW3, and your project:
   1. **Restate** — restate the problem, inputs, and assumptions. Did the AI solve *your* problem?
   2. **Units & magnitude** — check units and whether the size of the answer is reasonable.
   3. **Independent check** — a hand calculation, Python, or a different method (not the same chatbot again).
   4. **Sources** — confirm that cited codes and papers exist and actually say that.
   5. **Test & document** — test generated code with known cases, and document your AI use.
 - **Worked examples.** An AI used the cantilever formula wL²/2 (w = load, kN/m) for a *simply supported* beam (6 m, 10 kN/m) and got 180 kN·m; Restate and an Independent check (statics) give wL²/8 = 45 kN·m. Another entered a 0.5 % channel slope as 0.5 in Manning's equation and got about 51 m³/s; the Units & magnitude check (velocity ≈ 32 m/s, highway speed) exposes it — the right answer is about 5.1 m³/s. And an AI quoted OSHA as allowing 1:1 slopes in Type C soil; only the Sources check catches that Table B‑1 says 1½H:1V (34°).
-- **AI-written code is a draft.** Read every line, check units and imports (AI sometimes names packages that don't exist), never paste secrets, and test it with `assert` against cases worked by hand. In the lecture-only example, a rational-method function that divided by 3600 instead of 360 looked right until one known case failed. In Lab 12 (Part 4), an AI-written Manning function uses R^(3/2) instead of R^(2/3) — and still passes a test with R = 1 m, because 1 raised to any power is 1. Choose tests that a wrong function would fail.
+- **AI-written code is a draft.** Read every line, check units and imports (AI sometimes names packages that don't exist), never paste secrets, and test it with `assert` against cases worked by hand. In the lecture-only example, a rational-method function that divided by 3600 instead of 360 looked right until one known case failed. In Practice 5 (Part 4), an AI-written Manning function uses R^(3/2) instead of R^(2/3) — and still passes a test with R = 1 m, because 1 raised to any power is 1. Choose tests that a wrong function would fail.
 - **Document AI use** with the course template (from the [AI-use guide](../../resources/ai-use-guide.md)): *I acknowledge the use of [tool and version] to [specific use]. Prompts I used included [paste or summarize]. I checked the output by [how I verified it].* You remain responsible for everything you submit. Template and examples: the course [AI-use guide](../../resources/ai-use-guide.md).
 
 ## Key terms
@@ -56,7 +56,7 @@ By the end of this week, you can:
 ### Required (≈ 37 min total)
 
 - **OSHA excavation rules, 29 CFR 1926 Subpart P (eCFR)** — <https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-P>. Open Appendix B and find Table B‑1 (maximum allowable slopes). 5 minutes. This is what "go to the primary source" looks like.
-- **Python documentation: the `assert` statement** — <https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement>. 2 minutes; you will see `assert` at work in the second class this week (Lab 12).
+- **Python documentation: the `assert` statement** — <https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement>. 2 minutes; you will see `assert` at work in the second class this week (Practice 5).
 - **Course AI-use guide** — [resources/ai-use-guide.md](../../resources/ai-use-guide.md). The acknowledgment template and the 5 checks. 10 minutes.
 - **NIST AI 600-1, Generative AI Profile (2024)** — <https://doi.org/10.6028/NIST.AI.600-1>. Skim Section 2, its list of 12 risks of generative AI (confabulation, data privacy, information security, intellectual property, and more). About 20 minutes; it previews Week 13.
 
@@ -83,7 +83,7 @@ By the end of this week, you can:
 
 ## Coming up
 
-- **Second class this week (live demonstration):** *Trust but Verify, Together*. It follows the [Lab 12 — Trust but Verify](../../labs/lab12-trust-but-verify/) notebook: ask a small LLM eight CE/ARCE questions (beam moment, unit conversions, Manning's equation, wall heat loss Q = U·A·ΔT, w/c ratio, OSHA slope, trip generation, rational method Q = CiA), check every answer in Python with the 5 checks, and catch a bug in an AI-written Manning function with `assert` (Part 4). A laptop is optional, and nothing is collected. Lab 12 is optional practice.
-- **Project check-in, wave 1:** half the teams meet the instructor in the last 25 minutes of the second class this week (the rest in Lab 13, Week 13). Upload the check-in form and notebook link on Brightspace before your check-in.
+- **Second class this week (live demonstration):** *Trust but Verify, Together*. It follows the [Practice 5 — Trust but Verify](../../practice/practice5-trust-but-verify/) notebook: ask a small LLM eight CE/ARCE questions (beam moment, unit conversions, Manning's equation, wall heat loss Q = U·A·ΔT, w/c ratio, OSHA slope, trip generation, rational method Q = CiA), check every answer in Python with the 5 checks, and catch a bug in an AI-written Manning function with `assert` (Part 4). A laptop is optional, and nothing is collected. Practice 5 is optional practice.
+- **Project check-in, wave 1:** half the teams meet the instructor in the last 25 minutes of the second class this week (the rest in Lab 6, Week 13). Upload the check-in form and notebook link on Brightspace before your check-in.
 - **HW3 — Responsible AI in Practice:** posted now, due end of Week 14 (Sunday 11:59 pm).
 - **Week 13 — Responsible AI:** what can go wrong with a whole model even when its test score looks good — distribution shift, bias, uncertainty, explainability, privacy, security, environmental footprint — and the NIST AI Risk Management Framework. The Week 13 lab holds the second wave of project check-ins.

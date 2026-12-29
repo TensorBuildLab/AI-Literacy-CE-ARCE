@@ -81,4 +81,4 @@ By the end of this week, you can:
 ## Coming up
 
 - **Second class this week: midterm exam** on Weeks 1–6 — 75 min, closed book, AI-Free, formula sheet provided, calculator allowed. Study guide and practice exam in [`exams/`](../../exams/).
-- **Week 8:** using generative AI well — prompting as specification, failure modes, retrieval-augmented generation (RAG), image generation, and evaluating outputs. Lab 08 builds a mini-RAG over the OSHA excavation rules. The Week 7 quiz (this lecture) is at the start of class 1 of Week 8.
+- **Week 8:** using generative AI well — prompting as specification, failure modes, retrieval-augmented generation (RAG), image generation, and evaluating outputs. Lab 4 builds a mini-RAG over the OSHA excavation rules. The Week 7 quiz (this lecture) is at the start of class 1 of Week 8.

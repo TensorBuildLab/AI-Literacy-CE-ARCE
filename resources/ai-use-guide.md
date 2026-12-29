@@ -8,7 +8,7 @@ Every lab, homework part, quiz, and project milestone shows one label.
 | Label | What it means | Typical examples |
 |---|---|---|
 | ✕ **AI-Free** | Do not use AI tools to produce what you submit. (You may use AI earlier to study the ideas.) | Quizzes, the midterm, lab exit tickets, homework parts done by hand |
-| ~ **AI-Assisted** | AI help is allowed — explanations, debugging, brainstorming, feedback on your writing. Add an acknowledgment. You own every line. | All lab work (including Labs 08 and 12, where the lab's own code runs a small model), most homework, the final project |
+| ~ **AI-Assisted** | AI help is allowed — explanations, debugging, brainstorming, feedback on your writing. Add an acknowledgment. You own every line. | All lab work (including Lab 4 and Practice 5, where the lab's own code runs a small model), most homework, the final project |
 | ✓ **AI-Required** | Using an AI model *is* the task. Follow the instructions and record prompts and outputs. | HW2 Part 2 (testing an LLM's answers); the model-testing parts of Assist and Evaluate projects |
 
 The symbol is always written next to the label's name, so the meaning never depends on color.
@@ -37,7 +37,7 @@ See also the UA Libraries guide [Citing generative AI](https://libguides.library
 A useful test: **could you explain and defend every line to your instructor without the AI?** If not, keep working.
 
 ## The 5-check verification workflow
-AI tools can be fluent and wrong. Before you use an AI answer in engineering work, run these five checks (you'll practice them in Week 12; the Lab 12 notebook has more practice):
+AI tools can be fluent and wrong. Before you use an AI answer in engineering work, run these five checks (you'll practice them in Week 12; the Practice 5 notebook has more practice):
 
 1. **Restate** — restate the problem, the inputs, and the assumptions. Did the AI answer the question you actually asked?
 2. **Units & magnitude** — are the units consistent? Is the size of the answer reasonable (e.g., a beam moment of 54 kN·m, not 54,000)?

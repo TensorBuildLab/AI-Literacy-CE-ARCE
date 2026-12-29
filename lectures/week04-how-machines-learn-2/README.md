@@ -1,7 +1,7 @@
 # Week 4 — How Machines Learn, Part 2: Gradient Descent and Generalization
 
 - **Class 1 (lecture) — slides:** [PDF](Week04_How-Machines-Learn-2.pdf) · [PowerPoint](Week04_How-Machines-Learn-2.pptx)
-- **Class 2 (lab day):** [Lab 04 — Gradient Descent](../../labs/lab04-gradient-descent/). Bring a charged laptop.
+- **Class 2 (lab day):** [Lab 2 — Gradient Descent](../../labs/lab2-gradient-descent/). Bring a charged laptop.
 - **Homework:** [HW1 — Data and Regression](../../homework/hw1-data-and-regression/) (posted in Week 3, due end of Week 5)
 
 ## Learning objectives
@@ -64,6 +64,6 @@ By the end of this week you can:
    <details><summary>Answer</summary>Reasons to say no (any two): an average miss of ~8 MPa (and larger worst cases) is big compared with specified strengths of roughly 20–40 MPa; the training data are laboratory mixes from one 1998 study, not this supplier's materials and site conditions; the engineer of record remains responsible and acceptance testing is required. Good uses: screening trial mixes before testing, flagging suspicious test results, planning.</details>
 
 ## Coming up
-- **Lab 04 (this week's lab day):** code gradient descent from scratch, compare learning rates (0.001, 0.01, 0.1, 1.0, and a diverging 1.3), scale features, then use scikit-learn on all 8 concrete inputs with a train/test split. It ends with an **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab.
+- **Lab 2 (this week's lab day):** code gradient descent from scratch, compare learning rates (0.001, 0.01, 0.1, 1.0, and a diverging 1.3), scale features, then use scikit-learn on all 8 concrete inputs with a train/test split. It ends with an **exit ticket**: 3 short questions you answer alone, without AI (AI-Free), during the last 10 minutes of lab.
 - **HW1 — Data and Regression** (posted in Week 3) is open: Part B (by hand) is AI-Free; the other parts are AI-Assisted. **Due end of Week 5, Sunday 11:59 pm** on Brightspace.
 - **Next week:** Neural Networks, Part 1 — from a line to a neuron. The model changes; the recipe (model + cost + gradient descent) does not. Short quiz on this week at the start of class 1 of Week 5.
