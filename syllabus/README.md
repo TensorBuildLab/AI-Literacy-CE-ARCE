@@ -93,7 +93,7 @@ The instructor will assess the student outcomes by grading the following coursew
 
 All assignments are weighted equally, although it is acknowledged they may be of varying difficulty. Students will evaluate the course and instructor at the end of the semester to provide feedback on the perceived quality of the course and the effectiveness of the instructor. Grades will be assigned as follows, although a curve may be applied: A = 90% and above; B = 80% to 89.99%; C = 70% to 79.99%; D = 60 to 69.99%; E = below 60%. Please note that there is a very clear cut between grades. For example, 89.99% is a B.
 
-*Computer Lab:* The weekly computer lab sessions, using Python and Google Colab, are evaluated on participation and completion, including saving and submitting the lab notebook and completing the end-of-class exit task.
+*Computer Lab:* The computer lab sessions, held every other week and using Python and Google Colab, are evaluated on participation and completion, including saving and submitting the lab notebook and completing the end-of-class exit task.
 
 *Homework:* Homework is completed and submitted individually. Each person must turn in their own work, including any code, output, and written responses prepared by their own hand. The lowest homework grade will not be included in the final grade calculation. Extra-credit opportunities may arise throughout the semester.
 
@@ -111,20 +111,20 @@ All assignments are weighted equally, although it is acknowledged they may be of
 
 | Wk. | Lecture day | Lab day |
 |---|---|---|
-| 1 | [Course Introduction; What AI Is (and Isn't)](../lectures/week01-what-is-ai/) | [Python On-Ramp](../labs/lab01-python-onramp/) |
-| 2 | [Zooming In: Machine Learning, Deep Learning, and Generative AI](../lectures/week02-ml-dl-genai/) | [Working with Data](../labs/lab02-working-with-data/) |
-| 3 | [How Machines Learn, Part 1: Linear Regression and the Cost Function](../lectures/week03-how-machines-learn-1/) | [Model Representation and Cost](../labs/lab03-model-and-cost/) |
+| 1 | [Course Introduction; What AI Is (and Isn't)](../lectures/week01-what-is-ai/) |  |
+| 2 | [Zooming In: Machine Learning, Deep Learning, and Generative AI](../lectures/week02-ml-dl-genai/) | [Python On-Ramp](../labs/lab01-python-onramp/) |
+| 3 | [How Machines Learn, Part 1: Linear Regression and the Cost Function](../lectures/week03-how-machines-learn-1/) |  |
 | 4 | [How Machines Learn, Part 2: Gradient Descent and Generalization](../lectures/week04-how-machines-learn-2/) | [Gradient Descent](../labs/lab04-gradient-descent/) |
-| 5 | [Neural Networks, Part 1: Neurons, Layers, and Training](../lectures/week05-neural-networks-1/) | [Your First Neural Network](../labs/lab05-first-neural-network/) |
+| 5 | [Neural Networks, Part 1: Neurons, Layers, and Training](../lectures/week05-neural-networks-1/) |  |
 | 6 | [Neural Networks, Part 2: CNNs and Sequence Models](../lectures/week06-neural-networks-2/) | [Crack Detection with a CNN](../labs/lab06-cnn-crack-detection/) |
 | 7 | [Generative AI, Part 1: How Large Language Models Work](../lectures/week07-generative-ai-1/) | [Midterm Exam (covers Weeks 1–6)](../exams/) |
 | 8 | [Generative AI, Part 2: Prompting, Retrieval, and Images](../lectures/week08-generative-ai-2/) | [Inside an LLM, and RAG](../labs/lab08-inside-llms-and-rag/) |
 | 9 | Spring Break, no class |  |
-| 10 | [AI Agents: From Answering to Acting](../lectures/week10-ai-agents/) | [Build a Simple Engineering Agent](../labs/lab10-engineering-agent/) |
-| 11 | [AI Across Civil and Architectural Engineering: The Big Picture](../lectures/week11-ai-across-ce-arce/) | [End-to-End ML Workflow on Arizona Bridges](../labs/lab11-bridges-end-to-end/) |
-| 12 | [AI Tools for Engineers: Choosing, Using, and Verifying](../lectures/week12-ai-tools/) | [Trust but Verify](../labs/lab12-trust-but-verify/) |
+| 10 | [AI Agents: From Answering to Acting](../lectures/week10-ai-agents/) |  |
+| 11 | [AI Across Civil and Architectural Engineering: The Big Picture](../lectures/week11-ai-across-ce-arce/) | [Build a Simple Engineering Agent](../labs/lab10-engineering-agent/) |
+| 12 | [AI Tools for Engineers: Choosing, Using, and Verifying](../lectures/week12-ai-tools/) |  |
 | 13 | [Responsible AI: Reliability, Bias, and Transparency](../lectures/week13-responsible-ai/) | [Stress-Testing Models](../labs/lab13-stress-testing-models/) |
-| 14 | [AI Policy, Ethics, and Professional Practice](../lectures/week14-ai-policy-ethics/) | [AI Policy Workshop](../labs/lab14-policy-workshop/) |
+| 14 | [AI Policy, Ethics, and Professional Practice](../lectures/week14-ai-policy-ethics/) |  |
 | 15 | [Synthesis: The Big Picture, Revisited](../lectures/week15-synthesis/) | [Project Dry Runs](../labs/lab15-project-dry-runs/) |
 | 16 | [Final Project Presentations](../project/) |  |
 
